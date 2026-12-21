@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 72 1200 276" role="img">
 <!-- Drawn for the Deskweave wiki. The pointer shape is the Octicons "cursor" icon (Octicons 19.44.0, MIT licence, (c) GitHub Inc. https://github.com/primer/octicons). -->
 <style>
 .ptr { animation: cross 7s ease-in-out infinite; }
@@ -12,7 +12,7 @@
 <defs>
 <clipPath id="over"><rect x="430" y="270" width="280" height="40"/><rect x="1060" y="230" width="84" height="60"/></clipPath>
 </defs>
-<rect width="1200" height="360" fill="#FFFFFF"/>
+<rect y="72" width="1200" height="276" fill="#FFFFFF"/>
 <text x="0" y="132" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" fill="#1F2328">Deskweave</text>
 <text x="2" y="178" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="24" fill="#59636E">All your devices. One desk.</text>
 <path d="M300 312 C 420 312, 480 300, 570 288 C 660 276, 680 258, 730 258 C 800 258, 850 288, 885 290 C 920 292, 950 318, 990 316 C 1040 314, 1060 270, 1102 262 C 1140 255, 1170 250, 1200 250" fill="none" stroke="#0969DA" stroke-width="3" stroke-linecap="round"/>
