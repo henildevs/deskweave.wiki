@@ -1,73 +1,51 @@
-<h1 align="center">Deskweave</h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/hero-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/hero-light.svg" width="100%" alt="Deskweave. All your devices. One desk. Line drawings of a Linux laptop, a Mac monitor and an Android phone, woven together by one blue thread, with a pointer moving from the laptop screen to the monitor."></picture>
 
-<p align="center"><b>All your devices. One desk.</b><br/>
-Your computers and your phone working together, in one tiny app.</p>
+[![CI](https://img.shields.io/github/actions/workflow/status/henildevs/deskweave/ci.yml?branch=main&label=CI)](https://github.com/henildevs/deskweave/actions/workflows/ci.yml)
+[![Foundations milestone](https://img.shields.io/github/milestones/progress/henildevs/deskweave/1?color=0969DA)](https://github.com/henildevs/deskweave/milestone/1)
+
+Deskweave is one small Rust app that makes your computers and your Android phone work as one
+desk. It is not ready to use yet: pairing works, and the rest is being built.
+
+## What it will do
+
+| | Feature | What you get |
+|---|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-pointer-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-pointer-light.svg" width="24" alt=""></picture> | One mouse and keyboard | Move the pointer off one screen and keep going on the next computer. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-clipboard-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-clipboard-light.svg" width="24" alt=""></picture> | One clipboard | Copy on one device, paste on another. Text and pictures. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-files-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-files-light.svg" width="24" alt=""></picture> | Files | Drag a file across the screen edge, or send it to your phone. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-phone-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-phone-light.svg" width="24" alt=""></picture> | Your phone on your computer | Notifications, texts, calls, and the phone's own screen. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-screens-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-screens-light.svg" width="24" alt=""></picture> | More screens | Use another device as a second monitor, or see and control it. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-sound-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/feature-sound-light.svg" width="24" alt=""></picture> | Sound | Play audio or use a microphone across devices. |
+
+## Runs on Linux, Intel Macs and Android
+
+| | Platform | Details |
+|---|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-linux-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-linux-light.svg" width="24" alt="Linux"></picture> | Linux | X11 and Wayland |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-macos-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-macos-light.svg" width="24" alt="macOS"></picture> | macOS 13 or newer | Intel Macs |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-android-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-android-light.svg" width="24" alt="Android"></picture> | Android | including LineageOS |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-fdroid-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-fdroid-light.svg" width="24" alt="F-Droid"></picture> | KDE Connect app | the phone side; free from F-Droid, no Google services, nothing else to install |
+
+## Uses under 4 MB of memory while idle
 
 ```mermaid
-flowchart LR
-    L["Linux laptop"]
-    M["Mac"]
-    P["Android phone"]
-    L <-->|"one mouse and keyboard<br/>shared clipboard<br/>drag files across"| M
-    M <-->|"notifications, texts, calls<br/>phone screen on your Mac"| P
-    P <-->|"same on Linux"| L
-    style L fill:#1240e0,color:#fff,stroke:#1240e0
-    style M fill:#1240e0,color:#fff,stroke:#1240e0
-    style P fill:#1240e0,color:#fff,stroke:#1240e0
-```
-
-## What it does
-
-| | |
-|---|---|
-| **One mouse and keyboard** | Push the pointer off the edge of one screen and keep going on the next computer. |
-| **One clipboard** | Copy on one device, paste on another. Text and pictures. |
-| **Files** | Drag a file across the screen edge, or send it to your phone. |
-| **Your phone, on your computer** | Notifications, texts, calls, photos, and the phone's own screen. |
-| **More screens** | Use another device as a second monitor, or see and control it. |
-| **Sound** | Play audio or use a microphone across devices. |
-
-## Featherweight
-
-```mermaid
-%%{init: {"xyChart": {"height": 280}, "themeVariables": {"xyChart": {"plotColorPalette": "#1240e0"}}}}%%
-xychart-beta
-    title "Memory used while idle (MB)"
+%%{init: {"theme": "base", "xyChart": {"width": 760, "height": 240}, "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+xychart-beta horizontal
     x-axis ["TwinDesk (Electron)", "Deskweave on Linux", "Deskweave on Mac"]
-    y-axis "MB" 0 --> 160
+    y-axis "Memory while idle, MB" 0 --> 160
     bar [150, 3.9, 1.5]
 ```
 
-A background program that sleeps when nothing happens: **0 ms of CPU while idle, one thread,
-2 MB to download.** Extra parts load only while you use them. Every change is measured, and one
-that makes it heavier is rejected automatically.
+While idle it uses 0 ms of CPU and one thread, and the background program is about 2.2 MB on
+disk. CI measures every change and rejects one that makes it heavier. The TwinDesk figure is
+from its own README.
 
-## Works with
+## No account and no cloud
 
-| Linux | Mac | Android |
-|---|---|---|
-| X11 and Wayland | macOS 13 or newer, Intel | including LineageOS, no Google services needed |
+Devices talk directly over your own network, encrypted. A device joins only after you pair it
+and both screens show the same 8-character code.
 
-Phones use the free **KDE Connect** app from F-Droid. Nothing extra to install on the phone.
+## Follow the work
 
-## Private by design
-
-No account. No cloud. Devices talk directly over your own network, encrypted, and only after
-you pair them by comparing the same 8-character code on both screens.
-
-## Where it is
-
-```mermaid
-flowchart LR
-    A["Pairing<br/>done"] --> B["Networks<br/>being built"] --> C["Clipboard"] --> D["Mouse and keyboard"] --> E["Files, phone,<br/>screens, sound"] --> F["Release"]
-    style A fill:#2e7d32,color:#fff,stroke:#2e7d32
-    style B fill:#f9a825,color:#000,stroke:#f9a825
-```
-
-Not ready to use yet. See the [Roadmap](Roadmap) and [Status](Status).
-
----
-
-[How it is built](Workflow) · [Roadmap](Roadmap) · [Status](Status) · [Testing](Testing-checkpoints) · [Source code](https://github.com/henildevs/deskweave)
-
-Open source under GPL-3.0. Inspired by [TwinDesk](https://github.com/InukaAsith/TwinDesk).
+See [Status](Status) for this week and [Roadmap](Roadmap) for every milestone. How it works
+inside: [Architecture](Architecture). How it gets made: [Workflow](Workflow).
