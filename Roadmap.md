@@ -33,7 +33,7 @@ flowchart TB
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class M01,M02,M02b,M02c,M03 done
     class M04 wip
-    class M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
 Green is done, amber is in progress, the blue outline is next.
