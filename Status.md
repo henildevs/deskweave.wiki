@@ -2,7 +2,7 @@
      one new row at the top of "Merged so far". Put the next plan's issue in its GitHub milestone
      so the badges move by themselves. Milestone statuses live only on the Roadmap page. -->
 
-Last updated 2026-12-22, after plan 02b merged.
+Last updated 2026-12-22, after plan 02c merged.
 
 [![CI on main](https://img.shields.io/github/actions/workflow/status/henildevs/deskweave/ci.yml?branch=main&label=CI%20on%20main)](https://github.com/henildevs/deskweave/actions/workflows/ci.yml)
 [![Foundations](https://img.shields.io/github/milestones/progress-percent/henildevs/deskweave/1?color=0969DA)](https://github.com/henildevs/deskweave/milestone/1)
@@ -10,13 +10,13 @@ Last updated 2026-12-22, after plan 02b merged.
 [![Open pull requests](https://img.shields.io/github/issues-pr/henildevs/deskweave?color=59636E)](https://github.com/henildevs/deskweave/pulls)
 [![Last commit](https://img.shields.io/github/last-commit/henildevs/deskweave/main?color=59636E)](https://github.com/henildevs/deskweave/commits/main)
 
-## Right now: 02c, the real Android app in CI
+## Right now: 03, clipboard
 
 | | Details |
 |---|---|
-| Building | 02c: CI runs the real KDE Connect Android app in an emulator. Issue [#7](https://github.com/henildevs/deskweave/issues/7) |
+| Building | 03: copy on one device, paste on another. The plan is being researched and written. |
 | Who | Antigravity cloud agent with Gemini Helium High; Claude reviews |
-| Next | 03: clipboard |
+| Next | 04: one mouse and keyboard across computers |
 | Due now | [Checkpoint 1](Testing-checkpoints): pairing over real Wi-Fi, with the 02b builds |
 | Open decisions | Apple Developer ID, before 04: Mac permissions that survive updates, the Mac webcam, notarized releases. Install options, by 18: GitHub releases only, or also `.deb` and Homebrew. Final name and icon, before any public release: "Deskweave" is a working name. |
 
@@ -24,6 +24,7 @@ Last updated 2026-12-22, after plan 02b merged.
 
 | PR | Milestone | Review notes |
 |---|---|---|
+| [#8](https://github.com/henildevs/deskweave/pull/8) | 02c Android app in an emulator | the real KDE Connect app pairs, pings, reconnects and unpairs on every PR; passed three runs in a row |
 | [#6](https://github.com/henildevs/deskweave/pull/6) | 02b Every network, mDNS, downloadable builds | CI got faster: interop about 65 s (was 126 s), macos-intel about 205 s (was 249 s) |
 | [#4](https://github.com/henildevs/deskweave/pull/4) | 02 Identity, connection, pairing | attack tests proven by breaking the code on purpose; one cancel-safety bug fixed in review |
 | [#2](https://github.com/henildevs/deskweave/pull/2) | 01 Skeleton, control socket, CI, budgets | two small requested changes |
