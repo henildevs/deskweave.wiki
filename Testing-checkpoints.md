@@ -17,7 +17,7 @@ flowchart LR
 
 ## Checkpoint 1 pairs every device and pings both ways
 
-Exact copy-paste steps are posted here when 02b is merged. In short:
+02b is merged, so this checkpoint is due now. Exact copy-paste steps will be posted here. In short:
 
 1. Download the Linux and Intel Mac builds from the merged PR's CI run.
 2. Start `deskweaved` on both. `deskweave status` shows the addresses.

@@ -6,13 +6,12 @@ and [`docs/protocol.md`](https://github.com/henildevs/deskweave/blob/main/docs/p
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart LR
-    B["built<br/>merged in 01 and 02"] ~~~ W["in progress<br/>02b"] ~~~ P["proposed<br/>later milestones"]
+    B["built<br/>merged in 01, 02 and 02b"] ~~~ P["proposed<br/>later milestones"]
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class W wip
     class P proposed
 ```
 
@@ -29,7 +28,7 @@ flowchart TB
     LX <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764"| PH
     MAC <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764"| PH
     LX -.->|"payloads (07): TCP 1739-1764<br/>ADB and scrcpy-server (10)"| PH
-    DISC[["Discovery on the local network<br/>UDP 1716 broadcast<br/>mDNS _kdeconnect._udp, port 5353 (02b)"]]
+    DISC[["Discovery on the local network<br/>UDP 1716 broadcast<br/>mDNS _kdeconnect._udp, port 5353"]]
     PH ~~~ DISC
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
@@ -102,7 +101,6 @@ flowchart TB
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class TLS focus
-    class NETIF,NW,MDNS wip
     class FEAT proposed
 ```
 
@@ -200,7 +198,7 @@ flowchart LR
         MCD["config and data folder<br/>~/Library/Application Support/deskweave"]
         MR["runtime folder<br/>$TMPDIR/deskweave"]
     end
-    CFG["config.json<br/>device name<br/>announceTo, mdns (02b)"]
+    CFG["config.json<br/>device name<br/>announceTo, mdns"]
     IDF["identity/<br/>key.pem, cert.pem"]
     TRU["trusted/<br/>one .json per paired device"]
     SOCK["ctl.sock<br/>control socket"]
@@ -309,9 +307,9 @@ Every feature is off until you switch it on. CI enforces these limits on every p
 
 | Measured in CI | Limit | Linux | Intel Mac |
 |---|---|---|---|
-| Memory while idle, after 10 s | 6 MB on Linux, 8 MB on Mac | 3.9 MB | 1.5 MB |
-| CPU used over 30 s idle | 20 ms | 0 ms | 0 ms |
+| Memory while idle, after 10 s | 6 MB on Linux, 8 MB on Mac | 4.1 MB | 1.7 MB |
+| CPU used over 30 s idle | 20 ms | 0 ms | 10 ms |
 | Threads | exactly 1 | 1 | not checked |
-| Background program size | 4 MB | 2.2 MB | 2.1 MB |
+| Background program size | 4 MB | 2.5 MB | 2.3 MB |
 
-A change that goes over a limit fails CI. Numbers measured after plan 02.
+A change that goes over a limit fails CI. Numbers measured after plan 02b.

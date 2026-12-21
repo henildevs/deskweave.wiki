@@ -31,10 +31,10 @@ flowchart TB
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class M01,M02 done
-    class M02b wip
-    class M02c focus
-    class M03,M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M01,M02,M02b done
+    class M02c wip
+    class M03 focus
+    class M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
 Green is done, amber is in progress, the blue outline is next.
@@ -47,9 +47,9 @@ Green is done, amber is in progress, the blue outline is next.
 |---|---|---|---|---|
 | 01 | Skeleton, control socket, CI, budgets | the background program and `deskweave status` | done | issue [#1](https://github.com/henildevs/deskweave/issues/1), PR [#2](https://github.com/henildevs/deskweave/pull/2) |
 | 02 | Identity, connection, pairing | secure pairing with KDE Connect devices | done | issue [#3](https://github.com/henildevs/deskweave/issues/3), PR [#4](https://github.com/henildevs/deskweave/pull/4) |
-| 02b | Every network, mDNS, downloads | finds devices on any network; downloadable builds | in progress | issue [#5](https://github.com/henildevs/deskweave/issues/5), PR [#6](https://github.com/henildevs/deskweave/pull/6) |
-| 02c | Android app in an emulator | every PR tested against the real phone app | next | |
-| 03 | Clipboard | copy on one device, paste on another | later | |
+| 02b | Every network, mDNS, downloads | finds devices on any network; downloadable builds | done | issue [#5](https://github.com/henildevs/deskweave/issues/5), PR [#6](https://github.com/henildevs/deskweave/pull/6) |
+| 02c | Android app in an emulator | every PR tested against the real phone app | in progress | issue [#7](https://github.com/henildevs/deskweave/issues/7) |
+| 03 | Clipboard | copy on one device, paste on another | next | |
 
 ## Computers as one desk: input, files, phone basics
 
