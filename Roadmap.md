@@ -31,9 +31,8 @@ flowchart TB
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class M01,M02,M02b,M02c done
-    class M03 wip
-    class M04 focus
+    class M01,M02,M02b,M02c,M03 done
+    class M04 wip
     class M04,M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
@@ -50,7 +49,7 @@ Green is done, amber is in progress, the blue outline is next.
 | 02b | Every network, mDNS, downloads | finds devices on any network; downloadable builds | done | issue [#5](https://github.com/henildevs/deskweave/issues/5), PR [#6](https://github.com/henildevs/deskweave/pull/6) |
 | 02c | Android app in an emulator | every PR tested against the real phone app | done | issue [#7](https://github.com/henildevs/deskweave/issues/7), PR [#8](https://github.com/henildevs/deskweave/pull/8) |
 | 03 | Clipboard | copy on one device, paste on another (text) | done | issue [#9](https://github.com/henildevs/deskweave/issues/9), PR [#10](https://github.com/henildevs/deskweave/pull/10) |
-| 03b | Clipboard images, payload transfers | pictures across devices; the transfer channel that files reuse | in progress | issue [#11](https://github.com/henildevs/deskweave/issues/11) |
+| 03b | Clipboard images, payload transfers | pictures across devices; the transfer channel that files reuse | done | issue [#11](https://github.com/henildevs/deskweave/issues/11), PR [#12](https://github.com/henildevs/deskweave/pull/12) |
 
 ## Computers as one desk: input, files, phone basics
 
