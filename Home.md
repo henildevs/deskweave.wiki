@@ -1,38 +1,73 @@
-# Deskweave
+<h1 align="center">Deskweave</h1>
 
-**Your computers and your phone, working as one desk, in one light Rust app.**
-
-One mouse and keyboard across computers, a shared clipboard, files, screens, sound and
-notifications, plus Android phones (LineageOS included, no Google services needed) through the
-stock KDE Connect app.
+<p align="center"><b>All your devices. One desk.</b><br/>
+Your computers and your phone working together, in one tiny app.</p>
 
 ```mermaid
 flowchart LR
-    L["Linux laptop<br/>X11 or Wayland"] <-->|"mouse, keyboard,<br/>clipboard, files, screen"| M["Intel Mac<br/>macOS 13+"]
-    L <-->|"notifications, SMS, calls,<br/>files, phone screen"| P["Android / LineageOS<br/>KDE Connect app"]
-    M <-->|"same"| P
+    L["Linux laptop"]
+    M["Mac"]
+    P["Android phone"]
+    L <-->|"one mouse and keyboard<br/>shared clipboard<br/>drag files across"| M
+    M <-->|"notifications, texts, calls<br/>phone screen on your Mac"| P
+    P <-->|"same on Linux"| L
+    style L fill:#1240e0,color:#fff,stroke:#1240e0
+    style M fill:#1240e0,color:#fff,stroke:#1240e0
+    style P fill:#1240e0,color:#fff,stroke:#1240e0
 ```
 
-## Why it exists
+## What it does
 
-| | TwinDesk (the reference) | Deskweave |
+| | |
+|---|---|
+| **One mouse and keyboard** | Push the pointer off the edge of one screen and keep going on the next computer. |
+| **One clipboard** | Copy on one device, paste on another. Text and pictures. |
+| **Files** | Drag a file across the screen edge, or send it to your phone. |
+| **Your phone, on your computer** | Notifications, texts, calls, photos, and the phone's own screen. |
+| **More screens** | Use another device as a second monitor, or see and control it. |
+| **Sound** | Play audio or use a microphone across devices. |
+
+## Featherweight
+
+```mermaid
+%%{init: {"xyChart": {"height": 280}, "themeVariables": {"xyChart": {"plotColorPalette": "#1240e0"}}}}%%
+xychart-beta
+    title "Memory used while idle (MB)"
+    x-axis ["TwinDesk (Electron)", "Deskweave on Linux", "Deskweave on Mac"]
+    y-axis "MB" 0 --> 160
+    bar [150, 3.9, 1.5]
+```
+
+A background program that sleeps when nothing happens: **0 ms of CPU while idle, one thread,
+2 MB to download.** Extra parts load only while you use them. Every change is measured, and one
+that makes it heavier is rejected automatically.
+
+## Works with
+
+| Linux | Mac | Android |
 |---|---|---|
-| Built with | Electron (a bundled browser) | Rust, one tiny background program |
-| Idle memory | about 150 MB | **3.9 MB** on Linux, **1.5 MB** on an Intel Mac (measured) |
-| Phone side | its own Android app | the stock KDE Connect app from F-Droid |
-| Licence | GPL-3.0 | GPL-3.0-only |
+| X11 and Wayland | macOS 13 or newer, Intel | including LineageOS, no Google services needed |
 
-TwinDesk defines **what** Deskweave must do and how it is tested; Deskweave is a new
-implementation, not a fork.
+Phones use the free **KDE Connect** app from F-Droid. Nothing extra to install on the phone.
 
-## Pages
+## Private by design
 
-- [Workflow](Workflow): how it gets built, in diagrams
-- [Roadmap](Roadmap): every milestone and where we are
-- [Status](Status): what is happening right now, and the measured numbers
-- [Testing checkpoints](Testing-checkpoints): when and how to test on real machines and phones
+No account. No cloud. Devices talk directly over your own network, encrypted, and only after
+you pair them by comparing the same 8-character code on both screens.
 
-The contracts that the coding agent and CI follow live in the repository, next to the code:
-[`AGENTS.md`](https://github.com/henildevs/deskweave/blob/main/AGENTS.md),
-[`docs/architecture.md`](https://github.com/henildevs/deskweave/blob/main/docs/architecture.md),
-[`docs/plan/`](https://github.com/henildevs/deskweave/tree/main/docs/plan).
+## Where it is
+
+```mermaid
+flowchart LR
+    A["Pairing<br/>done"] --> B["Networks<br/>being built"] --> C["Clipboard"] --> D["Mouse and keyboard"] --> E["Files, phone,<br/>screens, sound"] --> F["Release"]
+    style A fill:#2e7d32,color:#fff,stroke:#2e7d32
+    style B fill:#f9a825,color:#000,stroke:#f9a825
+```
+
+Not ready to use yet. See the [Roadmap](Roadmap) and [Status](Status).
+
+---
+
+[How it is built](Workflow) · [Roadmap](Roadmap) · [Status](Status) · [Testing](Testing-checkpoints) · [Source code](https://github.com/henildevs/deskweave)
+
+Open source under GPL-3.0. Inspired by [TwinDesk](https://github.com/InukaAsith/TwinDesk).
