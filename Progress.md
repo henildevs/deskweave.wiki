@@ -28,7 +28,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#38](https://github.com/henildevs/deskweave/pull/38) | Plan 06 (the window) | in work | passing |
 | [#37](https://github.com/henildevs/deskweave/pull/37) | 05c: A choice of features for each device | in work | failing |
 
 ## Every step
