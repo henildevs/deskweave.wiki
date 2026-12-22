@@ -319,13 +319,36 @@
   "tests": 462
  },
  "37": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5351336,
+    5767168
+   ],
+   "rss": [
+    6556,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 37,
   "id": "05c",
   "title": "05c: A choice of features for each device",
   "opened": "2026-12-22T13:43:41Z",
   "merged": "2026-12-22T16:01:11Z",
   "tests": 503
+ },
+ "39": {
+  "main": null,
+  "budget": {},
+  "number": 39,
+  "id": "05d",
+  "title": "05d: Each device is offered what fits it",
+  "opened": "2026-12-22T16:01:41Z",
+  "merged": "2026-12-22T16:13:12Z",
+  "tests": 516
  }
 }
