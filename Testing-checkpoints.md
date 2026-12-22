@@ -19,46 +19,8 @@ flowchart LR
 
 One computer and one phone are enough to start. All devices must be in the same network.
 
-### Get it running
-
-1. Download the build for [Linux](https://github.com/henildevs/deskweave/actions/runs/50986126068/artifacts/17516718151)
-   or [Intel Mac](https://github.com/henildevs/deskweave/actions/runs/50986126068/artifacts/17516134232)
-   (sign in to GitHub first) and unpack it.
-2. In a terminal, in that folder:
-
-   ```sh
-   chmod +x deskweave deskweaved
-   xattr -d com.apple.quarantine deskweave deskweaved   # Mac only
-   ./deskweaved
-   ```
-
-   Leave it open. If the Mac asks about incoming connections, allow them.
-3. Open a second terminal in the same folder for the commands below.
-
-### Try this
-
-| Step | Do | Expect |
-|---|---|---|
-| 1 | `./deskweave status` | it is running, with your address |
-| 2 | Phone: open KDE Connect, pick the computer, *Request pairing*. Then `./deskweave devices` and `./deskweave accept <id>` | the same 8-character code on both, then `paired` |
-| 3 | `./deskweave ping <id>`, and *Send ping* in the app | the phone shows the ping |
-| 4 | `./deskweave clipboard on` | it names a backend, not `none` |
-| 5 | Copy text on the computer, paste on the phone | the same text |
-| 6 | Copy text on the phone, tap *Send clipboard* in the app, paste on the computer | the same text |
-| 7 | Phone: Wi-Fi off, wait, and on again. `./deskweave devices` | `offline`, then `connected` by itself |
-| 8 | `./deskweave feature off clipboard`, then copy something | nothing arrives |
-| 9 | `./deskweave feature on clipboard-images` | the clipboard is on again, with images |
-
-With a second computer: start it there too, then `./deskweave pair <id>` on one and
-`./deskweave accept <id>` on the other. Repeat 4 to 9, and copy an image both ways.
-
-`./deskweave stop` ends it.
-
-### If something fails
-
-Note the step, and what `./deskweave status` and the first terminal say. Remove device names and
-addresses before you post it in public. If a device does not show up, check the firewall: TCP and
-UDP port 1716.
+Steps to tick off, downloads, and a place for problems:
+**[Hands-on test 1](https://github.com/henildevs/deskweave/issues/21)**.
 
 ## Five kinds of device cover the platforms
 
