@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 04:38 UTC, after every CI run.
+Updated by itself on 2026-12-22 05:02 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,9 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#18](https://github.com/henildevs/deskweave/pull/18) | 05a: Feature switches, build layer | in work | running |
-| [#16](https://github.com/henildevs/deskweave/pull/16) | Progress page: speed and quality, updated by CI | in review | running |
-| [#15](https://github.com/henildevs/deskweave/pull/15) | 04-ci: Faster CI, and Apple Silicon | in work | running |
+| [#18](https://github.com/henildevs/deskweave/pull/18) | 05a: Feature switches, build layer | in work | none yet |
 
 ## Every step
 
