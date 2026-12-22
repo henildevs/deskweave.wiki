@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#33](https://github.com/henildevs/deskweave/pull/33) | A phone with its screen off comes back too | in work | none yet |
+| [#33](https://github.com/henildevs/deskweave/pull/33) | A phone with its screen off comes back too | in work | running |
 | [#32](https://github.com/henildevs/deskweave/pull/32) | 08b: Phone notifications pop up on Linux | in work | failing |
 
 ## Every step
