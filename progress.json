@@ -225,5 +225,15 @@
   "opened": "2026-12-22T07:44:09Z",
   "merged": "2026-12-22T07:52:40Z",
   "tests": 355
+ },
+ "28": {
+  "main": null,
+  "budget": {},
+  "number": 28,
+  "id": "07b",
+  "title": "07b: Send files from the command line and the file manager",
+  "opened": "2026-12-22T08:40:21Z",
+  "merged": "2026-12-22T09:07:35Z",
+  "tests": 378
  }
 }
