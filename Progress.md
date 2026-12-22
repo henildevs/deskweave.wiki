@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 07:48 UTC, after every CI run.
+Updated by itself on 2026-12-22 07:52 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#26](https://github.com/henildevs/deskweave/pull/26) | 04b: One mouse and keyboard for two computers (Linux) | in work | failing |
+| [#26](https://github.com/henildevs/deskweave/pull/26) | 04b: One mouse and keyboard for two computers (Linux) | in review | passing |
 
 ## Every step
 
