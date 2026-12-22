@@ -457,8 +457,21 @@
   "tests": 614
  },
  "46": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5492752,
+    5767168
+   ],
+   "rss": [
+    6836,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 46,
   "id": "06b",
   "title": "06b: The window is connected to Deskweave",

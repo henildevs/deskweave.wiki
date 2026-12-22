@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 22:32 UTC, after every CI run.
+Updated by itself on 2026-12-22 22:40 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -16,9 +16,9 @@ Updated by itself on 2026-12-22 22:32 UTC, after every CI run.
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **6.8 MB** of 7.9 MB |
+| Memory while idle | **7.0 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
-| Size of the program | **5.4 MB** of 5.8 MB |
+| Size of the program | **5.5 MB** of 5.8 MB |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
 
@@ -34,7 +34,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | not measured | not measured | not measured | no result yet |
+| [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | 7.0 MB | 0 ms | 5.5 MB | replaced |
 | [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | 6.8 MB | 0 ms | 5.4 MB | passed |
 | [06a: A pairing counts only after both have said yes](https://github.com/henildevs/deskweave/pull/44) | 22 Dec 19:54 | 1.0 h | 561 | 6.8 MB | 0 ms | 5.4 MB | replaced |
 | [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 546 | 6.9 MB | 0 ms | 5.4 MB | replaced |
