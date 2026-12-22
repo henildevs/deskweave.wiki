@@ -1,35 +1,48 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 04:31 UTC, after every CI run.
+Updated by itself on 2026-12-22 04:37 UTC, after every CI run.
 
-| Speed | | Quality | |
-|---|---|---|---|
-| Steps merged | **7** | Main branch healthy after a merge | **5 of 7** |
-| Steps per day, on average | **7.0** | Automated tests | **190** |
-| Usual time from pull request to merge | **0.6 h** | Size of the program, of 6.3 MB allowed | **5.2 MB** |
-| Roadmap | **6 of 21** done, 1 started | | |
+| Speed | |
+|---|---|
+| Steps merged | **7** |
+| Steps per day, on average | **7.0** |
+| Usual time from pull request to merge | **0.6 h** |
+| Roadmap | **6 of 21** done, 1 started |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
+| Quality | |
+|---|---|
+| Main branch passed at the first try after a merge | **5 of 7** |
+| Automated tests | **190** |
 
-Quality holds if tests grow with the steps and the size stays under its limit.
+| Lightness, on Linux | Now, and the limit |
+|---|---|
+| Memory while idle | **6.1 MB** of 7.3 MB |
+| Processor time used in 30 s of idling | **0 ms** of 20 ms |
+| Size of the program | **5.2 MB** of 6.3 MB |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
+
+Quality holds if tests grow with the steps, and memory and size stay under their limits. CI rejects a change that goes over a limit. The dashed line shows each limit as it was at that step.
 
 ## Being worked on
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
+| [#18](https://github.com/henildevs/deskweave/pull/18) | 05a: Feature switches, build layer | in work | running |
+| [#16](https://github.com/henildevs/deskweave/pull/16) | Progress page: speed and quality, updated by CI | in review | passing |
 | [#15](https://github.com/henildevs/deskweave/pull/15) | 04-ci: Faster CI, and Apple Silicon | in work | running |
 
 ## Every step
 
-| Step | Merged (UTC) | Time to merge | Tests | Size, Linux | Main after the merge |
-|---|---|---|---|---|---|
-| [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 5.2 MB | passed |
-| [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 3.0 MB | passed |
-| [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | not measured | failed |
-| [02c: Interop with the real KDE Connect Android app, in an emulator](https://github.com/henildevs/deskweave/pull/8) | 21 Dec 19:10 | 0.3 h | 102 | 2.5 MB | passed |
-| [02b: Every network, network changes, mDNS, downloadable builds](https://github.com/henildevs/deskweave/pull/6) | 21 Dec 18:47 | 0.6 h | 102 | 2.5 MB | passed |
-| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | not measured | failed |
-| [01: Workspace, daemon skeleton, control socket, CI and budgets](https://github.com/henildevs/deskweave/pull/2) | 21 Dec 16:50 | 0.4 h | 18 | 0.6 MB | passed |
+| Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
+|---|---|---|---|---|---|---|---|
+| [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
+| [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
+| [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | not measured | not measured | not measured | failed |
+| [02c: Interop with the real KDE Connect Android app, in an emulator](https://github.com/henildevs/deskweave/pull/8) | 21 Dec 19:10 | 0.3 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
+| [02b: Every network, network changes, mDNS, downloadable builds](https://github.com/henildevs/deskweave/pull/6) | 21 Dec 18:47 | 0.6 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
+| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | not measured | not measured | not measured | failed |
+| [01: Workspace, daemon skeleton, control socket, CI and budgets](https://github.com/henildevs/deskweave/pull/2) | 21 Dec 16:50 | 0.4 h | 18 | 2.4 MB | 0 ms | 0.6 MB | passed |
 
 ## Roadmap
 
