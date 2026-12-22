@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 11:04 UTC, after every CI run.
+Updated by itself on 2026-12-22 11:26 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#32](https://github.com/henildevs/deskweave/pull/32) | 08b: Phone notifications pop up on Linux | in work | failing |
+| [#32](https://github.com/henildevs/deskweave/pull/32) | 08b: Phone notifications pop up on Linux | in work | passing |
 
 ## Every step
 
