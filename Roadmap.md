@@ -31,9 +31,9 @@ flowchart TB
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class M01,M02,M02b,M02c,M03 done
-    class M04,M05,M07 wip
-    class M06,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M01,M02,M02b,M02c,M03,M05 done
+    class M04,M07,M08 wip
+    class M06,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
 Green is done, amber is in progress, the blue outline is next.
@@ -57,11 +57,11 @@ Green is done, amber is in progress, the blue outline is next.
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux first, then the Mac |
-| 05 | X11 capture | X11 machines can control others | in progress, as part of 04 |
+| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux drives Linux and the Mac; the Mac driving others comes later |
+| 05 | X11 capture | X11 machines can control others | done, as part of 04 |
 | 06 | Tray, settings window, autostart | usable every day | later |
-| 07 | Files | send, receive, drag across the edge | in progress: receiving works |
-| 08 | Notifications and small phone features | phone notifications, find my phone, media | later |
+| 07 | Files | send, receive, drag across the edge | in progress: sending and receiving work |
+| 08 | Notifications and small phone features | phone notifications, find my phone, media | in progress: notifications in the terminal, pop-ups on Linux next |
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |
 
 ## Phone via ADB: the phone screen on your computer
