@@ -227,8 +227,21 @@
   "tests": 355
  },
  "28": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    6071000,
+    6291456
+   ],
+   "rss": [
+    6008,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 28,
   "id": "07b",
   "title": "07b: Send files from the command line and the file manager",
