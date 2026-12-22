@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 19:16 UTC, after every CI run.
+Updated by itself on 2026-12-22 19:20 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | running |
+| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | passing |
 | [#44](https://github.com/henildevs/deskweave/pull/44) | 06a: A pairing counts only after both have said yes | in work | passing |
 | [#41](https://github.com/henildevs/deskweave/pull/41) | 06b: The window, drawn, with made-up devices | in work | running |
 
