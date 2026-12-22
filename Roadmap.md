@@ -61,7 +61,7 @@ Green is done, amber is in progress, the blue outline is next.
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
 | 06 | Tray, settings window, autostart | usable every day | later |
 | 07 | Files | send, receive, drag across the edge | in progress: sending and receiving work |
-| 08 | Notifications and small phone features | phone notifications, find my phone, media | in progress: notifications in the terminal, pop-ups on Linux next |
+| 08 | Notifications and small phone features | phone notifications, find my phone, media | in progress: notifications work in the terminal, pop-ups on Linux are in review; battery, ring, media, commands and touchpad are planned |
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |
 
 ## Phone via ADB: the phone screen on your computer
