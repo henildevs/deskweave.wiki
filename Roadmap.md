@@ -59,9 +59,10 @@ Green is done, amber is in progress, the blue outline is next.
 |---|---|---|---|
 | 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux drives Linux and the Mac; the Mac driving others comes later |
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
-| 06 | Tray, settings window, autostart | usable every day | later |
+| 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | in progress |
+| 06 | Tray, settings window, autostart | usable every day | the window is being designed |
 | 07 | Files | send, receive, drag across the edge | in progress: sending and receiving work |
-| 08 | Notifications and small phone features | phone notifications, find my phone, media | in progress: notifications work in the terminal, pop-ups on Linux are in review; battery, ring, media, commands and touchpad are planned |
+| 08 | Notifications and small phone features | phone notifications, find my phone, media | notifications work, with pop-ups on Linux; battery, ring, media, commands and touchpad are planned and come last |
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |
 
 ## Phone via ADB: the phone screen on your computer
