@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 05:08 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **7** |
-| Of these, in the last 7 days | **7** |
+| Steps merged | **8** |
+| Of these, in the last 7 days | **8** |
 | Usual time from pull request to merge | **0.6 h** |
-| Roadmap | **6 of 21** done, 1 started |
+| Roadmap | **6 of 21** done, 2 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **5 of 6** |
-| Automated tests | **190** |
+| Automated tests | **198** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -29,12 +29,12 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#19](https://github.com/henildevs/deskweave/pull/19) | 05b: Feature switches, runtime and policy | in work | failing |
-| [#18](https://github.com/henildevs/deskweave/pull/18) | 05a: Feature switches, build layer | in work | passing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | not measured | not measured | not measured | no result yet |
 | [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
 | [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
 | [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | not measured | not measured | not measured | failed |
@@ -54,7 +54,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 03 | Clipboard, text | done |
 | 03b | Clipboard images, and payload transfers | done |
 | 04 | Mouse and keyboard (KVM) | started |
-| 05 | Feature switches | open |
+| 05 | Feature switches | started |
 | 06 | Tray, settings window, autostart | open |
 | 07 | Files | open |
 | 08 | Notifications and small phone features | open |

@@ -133,5 +133,15 @@
   "opened": "2026-12-22T01:50:48Z",
   "merged": "2026-12-22T04:15:38Z",
   "tests": 190
+ },
+ "18": {
+  "main": null,
+  "budget": {},
+  "number": 18,
+  "id": "05a",
+  "title": "05a: Feature switches, build layer",
+  "opened": "2026-12-22T04:33:07Z",
+  "merged": "2026-12-22T05:08:40Z",
+  "tests": 198
  }
 }
