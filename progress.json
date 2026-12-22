@@ -1,13 +1,6 @@
 {
  "2": {
   "main": "passed",
-  "size": 558400,
-  "number": 2,
-  "id": "01",
-  "title": "01: Workspace, daemon skeleton, control socket, CI and budgets",
-  "opened": "2026-12-21T16:26:42Z",
-  "merged": "2026-12-21T16:50:37Z",
-  "tests": 18,
   "budget": {
    "size": [
     558400,
@@ -21,28 +14,26 @@
     0,
     20
    ]
-  }
+  },
+  "number": 2,
+  "id": "01",
+  "title": "01: Workspace, daemon skeleton, control socket, CI and budgets",
+  "opened": "2026-12-21T16:26:42Z",
+  "merged": "2026-12-21T16:50:37Z",
+  "tests": 18
  },
  "4": {
-  "main": "failed",
-  "size": null,
+  "main": "replaced",
+  "budget": {},
   "number": 4,
   "id": "02",
   "title": "02: Identity, connection and pairing (KDE Connect protocol 8)",
   "opened": "2026-12-21T17:31:11Z",
   "merged": "2026-12-21T18:03:13Z",
-  "tests": 87,
-  "budget": {}
+  "tests": 87
  },
  "6": {
   "main": "passed",
-  "size": 2536024,
-  "number": 6,
-  "id": "02b",
-  "title": "02b: Every network, network changes, mDNS, downloadable builds",
-  "opened": "2026-12-21T18:11:59Z",
-  "merged": "2026-12-21T18:47:45Z",
-  "tests": 102,
   "budget": {
    "size": [
     2536024,
@@ -56,17 +47,16 @@
     0,
     20
    ]
-  }
+  },
+  "number": 6,
+  "id": "02b",
+  "title": "02b: Every network, network changes, mDNS, downloadable builds",
+  "opened": "2026-12-21T18:11:59Z",
+  "merged": "2026-12-21T18:47:45Z",
+  "tests": 102
  },
  "8": {
   "main": "passed",
-  "size": 2536024,
-  "number": 8,
-  "id": "02c",
-  "title": "02c: Interop with the real KDE Connect Android app, in an emulator",
-  "opened": "2026-12-21T18:50:45Z",
-  "merged": "2026-12-21T19:10:19Z",
-  "tests": 102,
   "budget": {
    "size": [
     2536024,
@@ -80,28 +70,26 @@
     0,
     20
    ]
-  }
+  },
+  "number": 8,
+  "id": "02c",
+  "title": "02c: Interop with the real KDE Connect Android app, in an emulator",
+  "opened": "2026-12-21T18:50:45Z",
+  "merged": "2026-12-21T19:10:19Z",
+  "tests": 102
  },
  "10": {
   "main": "failed",
-  "size": null,
+  "budget": {},
   "number": 10,
   "id": "03",
   "title": "03: Clipboard, text",
   "opened": "2026-12-21T19:36:00Z",
   "merged": "2026-12-21T21:21:58Z",
-  "tests": 124,
-  "budget": {}
+  "tests": 124
  },
  "12": {
   "main": "passed",
-  "size": 3013832,
-  "number": 12,
-  "id": "03b",
-  "title": "03b: Clipboard images, and payload transfers",
-  "opened": "2026-12-21T21:33:52Z",
-  "merged": "2026-12-21T22:54:51Z",
-  "tests": 149,
   "budget": {
    "size": [
     3013832,
@@ -115,17 +103,16 @@
     0,
     20
    ]
-  }
+  },
+  "number": 12,
+  "id": "03b",
+  "title": "03b: Clipboard images, and payload transfers",
+  "opened": "2026-12-21T21:33:52Z",
+  "merged": "2026-12-21T22:54:51Z",
+  "tests": 149
  },
  "14": {
   "main": "passed",
-  "size": 5186840,
-  "number": 14,
-  "id": "04a",
-  "title": "04a: Mouse and keyboard, receiving side and the wire",
-  "opened": "2026-12-22T01:50:48Z",
-  "merged": "2026-12-22T04:15:38Z",
-  "tests": 190,
   "budget": {
    "size": [
     5186840,
@@ -139,6 +126,12 @@
     0,
     20
    ]
-  }
+  },
+  "number": 14,
+  "id": "04a",
+  "title": "04a: Mouse and keyboard, receiving side and the wire",
+  "opened": "2026-12-22T01:50:48Z",
+  "merged": "2026-12-22T04:15:38Z",
+  "tests": 190
  }
 }

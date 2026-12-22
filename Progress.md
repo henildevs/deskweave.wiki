@@ -1,17 +1,17 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 04:37 UTC, after every CI run.
+Updated by itself on 2026-12-22 04:38 UTC, after every CI run.
 
 | Speed | |
 |---|---|
 | Steps merged | **7** |
-| Steps per day, on average | **7.0** |
+| Of these, in the last 7 days | **7** |
 | Usual time from pull request to merge | **0.6 h** |
 | Roadmap | **6 of 21** done, 1 started |
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a merge | **5 of 7** |
+| Main branch passed at the first try after a step was merged | **5 of 6** |
 | Automated tests | **190** |
 
 | Lightness, on Linux | Now, and the limit |
@@ -29,7 +29,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#18](https://github.com/henildevs/deskweave/pull/18) | 05a: Feature switches, build layer | in work | running |
-| [#16](https://github.com/henildevs/deskweave/pull/16) | Progress page: speed and quality, updated by CI | in review | passing |
+| [#16](https://github.com/henildevs/deskweave/pull/16) | Progress page: speed and quality, updated by CI | in review | running |
 | [#15](https://github.com/henildevs/deskweave/pull/15) | 04-ci: Faster CI, and Apple Silicon | in work | running |
 
 ## Every step
@@ -41,7 +41,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | not measured | not measured | not measured | failed |
 | [02c: Interop with the real KDE Connect Android app, in an emulator](https://github.com/henildevs/deskweave/pull/8) | 21 Dec 19:10 | 0.3 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
 | [02b: Every network, network changes, mDNS, downloadable builds](https://github.com/henildevs/deskweave/pull/6) | 21 Dec 18:47 | 0.6 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
-| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | not measured | not measured | not measured | failed |
+| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | not measured | not measured | not measured | replaced |
 | [01: Workspace, daemon skeleton, control socket, CI and budgets](https://github.com/henildevs/deskweave/pull/2) | 21 Dec 16:50 | 0.4 h | 18 | 2.4 MB | 0 ms | 0.6 MB | passed |
 
 ## Roadmap
