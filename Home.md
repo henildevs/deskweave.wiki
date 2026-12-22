@@ -4,7 +4,8 @@
 [![Foundations milestone](https://img.shields.io/github/milestones/progress/henildevs/deskweave/1?color=0969DA)](https://github.com/henildevs/deskweave/milestone/1)
 
 Deskweave is one small Rust app that makes your computers and your Android phone work as one
-desk. It is not ready to use yet: pairing works, and the rest is being built.
+desk. It is still being built. Pairing, the clipboard and receiving files work today, on the
+command line.
 
 ## What it will do
 
@@ -26,19 +27,19 @@ desk. It is not ready to use yet: pairing works, and the rest is being built.
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-android-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-android-light.svg" width="24" alt="Android"></picture> | Android | including LineageOS |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-fdroid-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/platform-fdroid-light.svg" width="24" alt="F-Droid"></picture> | KDE Connect app | the phone side; free from F-Droid, no Google services, nothing else to install |
 
-## Uses about 4 MB of memory while idle
+## Uses about 6 MB of memory while idle
 
 ```mermaid
 %%{init: {"theme": "base", "xyChart": {"width": 760, "height": 240}, "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 xychart-beta horizontal
     x-axis ["TwinDesk (Electron)", "Deskweave on Linux", "Deskweave on Mac"]
     y-axis "Memory while idle, MB" 0 --> 160
-    bar [150, 4.1, 1.7]
+    bar [150, 6.0, 4.0]
 ```
 
-While idle it uses one thread and almost no CPU: 0 ms per 30 s on Linux, 10 ms on a Mac. The
-background program is about 2.5 MB on disk. CI measures every change and rejects one that makes it heavier. The TwinDesk figure is
-from its own README.
+While idle it uses one thread and no measurable CPU time. The background program is 5.4 MB on disk
+on Linux and 2.9 MB on a Mac. CI measures every change and rejects one that goes over the limits. The
+TwinDesk figure is from its own README.
 
 ## No account and no cloud
 

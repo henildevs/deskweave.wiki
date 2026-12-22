@@ -32,8 +32,8 @@ flowchart TB
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class M01,M02,M02b,M02c,M03 done
-    class M04 wip
-    class M05,M06,M07,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M04,M05,M07 wip
+    class M06,M08,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
 Green is done, amber is in progress, the blue outline is next.
@@ -57,10 +57,10 @@ Green is done, amber is in progress, the blue outline is next.
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | later |
-| 05 | X11 capture | X11 machines can control others | later |
+| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux first, then the Mac |
+| 05 | X11 capture | X11 machines can control others | in progress, as part of 04 |
 | 06 | Tray, settings window, autostart | usable every day | later |
-| 07 | Files | send, receive, drag across the edge | later |
+| 07 | Files | send, receive, drag across the edge | in progress: receiving works |
 | 08 | Notifications and small phone features | phone notifications, find my phone, media | later |
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |
 

@@ -307,9 +307,11 @@ Every feature is off until you switch it on. CI enforces these limits on every p
 
 | Measured in CI | Limit | Linux | Intel Mac |
 |---|---|---|---|
-| Memory while idle, after 10 s | 6 MB on Linux, 8 MB on Mac | 4.1 MB | 1.7 MB |
-| CPU used over 30 s idle | 20 ms | 0 ms | 10 ms |
+| Memory while idle, all of it | 7 MiB on Linux, 8 MiB on Mac | 5.7 MiB | 3.8 MiB |
+| Memory while idle, only its own | 1 MiB | 0.4 MiB | not checked |
+| CPU used over 30 s idle | 20 ms | 0 ms | 0 ms |
 | Threads | exactly 1 | 1 | not checked |
-| Background program size | 4 MB | 2.5 MB | 2.3 MB |
+| Background program size | 6 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.8 MiB |
 
-A change that goes over a limit fails CI. Numbers measured after plan 02b.
+A change that goes over a limit fails CI. "All of it" includes the
+program file itself and system libraries that other programs share. Numbers from 22 December 2026.

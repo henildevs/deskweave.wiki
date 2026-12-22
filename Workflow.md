@@ -1,25 +1,25 @@
-An architect writes the plans and reviews. An agent writes the code. CI checks every change.
-The loop repeats once per [Roadmap](Roadmap) milestone.
+Claude plans, writes and reviews the code, with separate agents for each job. CI checks every
+change. The owner decides what matters and tests on real devices.
 
-## Four parties share one GitHub repo
+## Nobody reviews their own work
 
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart LR
     You(["Owner"])
-    Arch(["Claude Opus 5.5<br/>architect and reviewer"])
-    Agent(["Antigravity cloud agent<br/>Gemini Helium High"])
-    CI(["GitHub Actions<br/>CI checks"])
+    Arch(["Architect<br/>Claude"])
+    Dev(["Coding agents<br/>one or two at a time"])
+    Rev(["Review agents<br/>one to four"])
     GH[("GitHub<br/>henildevs/deskweave")]
+    CI(["GitHub Actions<br/>CI checks"])
 
-    You -- "decisions, priorities,<br/>hands-on tests" --> Arch
-    Arch -- "plans and issues<br/>(as henildevs)" --> GH
-    Arch -- "starts each task<br/>(agy CLI)" --> Agent
-    Agent -- "code, tests, PR<br/>(as henildevs)" --> GH
+    You -- "decisions,<br/>hands-on tests" --> Arch
+    Arch -- "reviewed plan" --> Dev
+    Dev -- "code and tests" --> GH
     GH -- "every push" --> CI
-    CI -- "pass or fail, budgets" --> GH
-    GH -- "PR ready" --> Arch
-    Arch -- "review, fixes, merge<br/>(as henilptel)" --> GH
+    GH -- "the changes only" --> Rev
+    Rev -- "findings" --> Arch
+    Arch -- "fixes, approval,<br/>merge" --> GH
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
@@ -28,62 +28,70 @@ flowchart LR
     class GH focus
 ```
 
-| Who | Does | Never does |
-|---|---|---|
-| Owner | Decides priorities, answers what only the owner can, tests on real devices | Pastes prompts or babysits the loop |
-| Claude (Opus 5.5, in Claude Code) | Researches, decides everything technical, writes plans in [`docs/plan/`](https://github.com/henildevs/deskweave/tree/main/docs/plan), starts the agent, reviews, fixes small findings, approves and squash-merges as `henilptel` | Writes the feature code itself |
-| Antigravity agent | Implements a plan exactly, writes and ports tests, gets CI green, opens the PR as `henildevs` | Makes design decisions, merges, touches `main` |
-| GitHub Actions | Builds, lints, tests, measures, talks to real KDE Connect | Lets anything into `main` that fails |
+| Who | Does |
+|---|---|
+| Owner | Decides priorities, answers what only the owner can, tests on real devices |
+| Architect | Writes the plans in [`docs/plan/`](https://github.com/henildevs/deskweave/tree/main/docs/plan), writes or hands out the code, fixes what reviews find, signs off |
+| Coding agents | Each implements one plan in its own copy of the code, so that two features can grow at once |
+| Review agents | Start fresh: they get the plan and the changes, not the author's reasoning |
+| GitHub Actions | Builds, tests, measures, and talks to the real KDE Connect programs |
 
-GitHub does not let an account approve its own pull request, so there are two accounts. `main`
-needs a PR, 1 approval, 5 green checks, an up-to-date branch and resolved conversations, and
-takes squash merges only.
+Code comes from the account `henildevs`. Review fixes, approval and the merge come from `henilptel`,
+because GitHub does not let an account approve its own pull request.
 
-## Each milestone runs the same loop
+## Every change takes the same path
 
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
-flowchart TD
-    A["Research<br/>TwinDesk and KDE Connect sources"] --> B["Write plan<br/>docs/plan/NN-*.md"]
-    B --> C["Open issue"]
-    C --> D{"Quota left?<br/>agy usage"}
-    D -- "no" --> W["Wait for reset<br/>then resume"] --> D
-    D -- "yes" --> E["Start cloud agent<br/>Helium High"]
-    E --> F["Agent codes and tests<br/>draft PR"]
-    F --> G{"CI green?"}
+flowchart LR
+    A["Plan"] --> B["Plan review"] --> C["Code and tests"] --> D["Independent<br/>review"]
+    D --> E{"Findings?"}
+    E -- "yes" --> F["Fix, with a test.<br/>The finder checks it"] --> E
+    E -- "no" --> G{"CI green?"}
     G -- "no" --> F
-    G -- "yes" --> H["Agent marks PR ready"]
-    H --> I["Watcher wakes Claude"]
-    I --> J["Review"]
-    J --> K{"Problems?"}
-    K -- "small" --> L["Claude fixes on the branch<br/>as henilptel"] --> G
-    K -- "big" --> M["Claude sends the agent<br/>exact instructions"] --> F
-    K -- "none" --> N["Approve and squash-merge"]
-    N --> O["Lessons into the next plans"] --> A
+    G -- "yes" --> H["Merge"] --> I["Hands-on test<br/>by the owner"]
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class N done
+    class H done
+    class I focus
 ```
 
-The watcher checks every 5 minutes. It wakes Claude when a PR is marked ready, resumes the same
-cloud conversation when the agent's session ends early or the quota resets, and runs a general
-check every 6 hours.
+Each pull request has a short review page for people: what is new, what was found, what it costs.
+It is on the pull request under *Artifacts*.
+
+## The risk decides how many reviewers look at it
+
+| The change touches | Reviewers |
+|---|---|
+| network, pairing, clipboard, input, files, permissions, or a new feature | all four |
+| other program code | correctness, tests |
+| a dependency, thread, timer or buffer | lightness, security |
+| CI and build scripts | tests, security |
+| only text | none |
+
+| Reviewer | Asks |
+|---|---|
+| Correctness | Does it do what the plan says, also when something fails? |
+| Security | What can a dishonest device or program do with it? |
+| Tests | Break the code on purpose: does a test notice? |
+| Lightness | Does it need this much code, memory and disk? |
+
+The complete rules are in [`docs/review.md`](https://github.com/henildevs/deskweave/blob/main/docs/review.md).
 
 ## CI blocks any change that fails a check
 
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart LR
-    PR(["Pull request"]) --> L["lint<br/>format and clippy"]
-    PR --> D["deny<br/>licences and advisories"]
-    PR --> LX["linux<br/>tests and budgets"]
-    PR --> MX["macos-intel<br/>tests and budgets"]
-    PR --> IO["interop<br/>real KDE Connect desktop"]
-    PR -.-> AN["android<br/>real KDE Connect app<br/>in an emulator (02c)"]
-    L & D & LX & MX & IO --> OK{"all green?"}
+    PR(["Pull request"]) --> P["plan<br/>what changed?"]
+    P --> A["lint, licences,<br/>every feature alone"]
+    P --> B["tests<br/>Linux and Intel Mac"]
+    P --> C["size, memory, CPU<br/>Linux and Intel Mac"]
+    P --> D["real KDE Connect<br/>desktop and Android app"]
+    A & B & C & D --> OK{"all green?"}
     OK -- "yes" --> M(["can be merged"])
     OK -- "no" --> X(["blocked"])
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
@@ -91,27 +99,9 @@ flowchart LR
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class AN proposed
     class M done
 ```
 
-Budgets are hard limits on memory, CPU, threads and size; the numbers are on
+The checks run side by side. One that already passed with exactly the same files is not repeated.
+Apple Silicon is tested after each merge. The limits are on
 [Architecture](Architecture#idle-means-asleep-one-thread-no-polling).
-
-## Reviews break the code on purpose
-
-| Review step | What it checks |
-|---|---|
-| Gates | all checks green, changed files match the plan, exact dependency versions |
-| Read every line | security first |
-| Break it on purpose | each test must catch its own bug |
-| Numbers | memory, CPU, threads, size |
-| Paperwork | TwinDesk tests mapped, the agent's questions answered |
-
-In plan 02 each deliberate break failed exactly the tests meant to catch it:
-
-| Broken on purpose | Tests that failed |
-|---|---|
-| TLS signature check removed | the two stolen-certificate tests |
-| Certificate pinning removed | the changed-certificate test |
-| Unpaired packets accepted | the unpaired-ping test |

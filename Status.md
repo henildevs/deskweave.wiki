@@ -3,7 +3,8 @@ This page holds what needs a person.
 
 ## Due now
 
-[Checkpoint 1](Testing-checkpoints): pairing and clipboard on real devices.
+[Hands-on test 1](https://github.com/henildevs/deskweave/issues/21): pairing, clipboard and files on
+real devices. In progress.
 
 ## Open decisions
 
