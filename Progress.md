@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 06:00 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **8** |
-| Of these, in the last 7 days | **8** |
+| Steps merged | **9** |
+| Of these, in the last 7 days | **9** |
 | Usual time from pull request to merge | **0.6 h** |
-| Roadmap | **6 of 21** done, 2 started |
+| Roadmap | **7 of 21** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **5 of 6** |
-| Automated tests | **198** |
+| Automated tests | **222** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,12 +28,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#19](https://github.com/henildevs/deskweave/pull/19) | 05b: Feature switches, runtime and policy | in work | passing |
+| [#20](https://github.com/henildevs/deskweave/pull/20) | CI and reviews: only what has something new to check | in work | running |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | not measured | not measured | not measured | no result yet |
 | [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
 | [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
 | [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
@@ -54,7 +55,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 03 | Clipboard, text | done |
 | 03b | Clipboard images, and payload transfers | done |
 | 04 | Mouse and keyboard (KVM) | started |
-| 05 | Feature switches | started |
+| 05 | Feature switches | done |
 | 06 | Tray, settings window, autostart | open |
 | 07 | Files | open |
 | 08 | Notifications and small phone features | open |
