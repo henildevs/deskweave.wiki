@@ -135,8 +135,21 @@
   "tests": 190
  },
  "18": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5215808,
+    6291456
+   ],
+   "rss": [
+    5916,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 18,
   "id": "05a",
   "title": "05a: Feature switches, build layer",
