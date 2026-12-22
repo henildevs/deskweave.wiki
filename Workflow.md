@@ -44,19 +44,18 @@ because GitHub does not let an account approve its own pull request.
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart TB
-    A["Plan"] --> B["Plan review"] --> C["Code and tests"] --> D["Independent<br/>review"]
-    D --> E{"Findings?"}
+    A["Plan, and its review"] --> B["Code and tests"]
+    B --> C["Independent review"] & D["CI checks"]
+    C & D --> E("Any problem?")
     E -- "yes" --> F["Fix, with a test.<br/>The finder checks it"] --> E
-    E -- "no" --> G{"CI green?"}
-    G -- "no" --> F
-    G -- "yes" --> H["Merge"] --> I["Hands-on test<br/>by the owner"]
+    E -- "no" --> G["Merge"] --> H["Hands-on test by the owner"]
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class H done
-    class I focus
+    class G done
+    class H focus
 ```
 
 Each pull request has a short review page for people: what is new, what was found, what it costs.
