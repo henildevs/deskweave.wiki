@@ -480,8 +480,21 @@
   "tests": 724
  },
  "47": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5493624,
+    5767168
+   ],
+   "rss": [
+    6860,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 47,
   "id": "06d",
   "title": "06d: say it when this desktop shows no icons in the panel",
