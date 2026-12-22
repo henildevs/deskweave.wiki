@@ -204,8 +204,21 @@
   "tests": 260
  },
  "26": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5998760,
+    6291456
+   ],
+   "rss": [
+    6388,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 26,
   "id": "04b",
   "title": "04b: One mouse and keyboard for two computers (Linux)",
