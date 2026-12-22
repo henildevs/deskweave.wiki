@@ -411,8 +411,21 @@
   "tests": 546
  },
  "44": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5406160,
+    5767168
+   ],
+   "rss": [
+    6676,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 44,
   "id": "06a",
   "title": "06a: A pairing counts only after both have said yes",
