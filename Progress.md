@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 17:24 UTC, after every CI run.
+Updated by itself on 2026-12-22 17:30 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -30,7 +30,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 |---|---|---|---|
 | [#42](https://github.com/henildevs/deskweave/pull/42) | ci: Faster checks, and three tests that failed now and then | in work | running |
 | [#41](https://github.com/henildevs/deskweave/pull/41) | 06b: The window, drawn, with made-up devices | in work | running |
-| [#40](https://github.com/henildevs/deskweave/pull/40) | 06a: The daemon says what changed | in work | failing |
+| [#40](https://github.com/henildevs/deskweave/pull/40) | 06a: The daemon says what changed | in work | running |
 
 ## Every step
 
