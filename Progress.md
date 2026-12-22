@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 12:29 UTC, after every CI run.
+Updated by itself on 2026-12-22 12:52 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,6 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
+| [#36](https://github.com/henildevs/deskweave/pull/36) | Plan 05c (choice per device) | in work | passing |
 | [#35](https://github.com/henildevs/deskweave/pull/35) | Strangers in the network can do less, and peers write nothing odd into the log | in work | passing |
 
 ## Every step
