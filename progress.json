@@ -271,5 +271,15 @@
   "opened": "2026-12-22T08:39:36Z",
   "merged": "2026-12-22T09:19:54Z",
   "tests": 411
+ },
+ "30": {
+  "main": null,
+  "budget": {},
+  "number": 30,
+  "id": "04d",
+  "title": "04d: The way back from a Mac at its edge, and easier crossing",
+  "opened": "2026-12-22T09:19:28Z",
+  "merged": "2026-12-22T09:50:39Z",
+  "tests": 416
  }
 }
