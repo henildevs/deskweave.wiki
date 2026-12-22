@@ -12,7 +12,7 @@ Updated by itself on 2026-12-22 18:30 UTC, after every CI run.
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **9 of 13** |
-| Automated tests | **0** |
+| Automated tests | **546** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -34,7 +34,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 0 | not measured | not measured | not measured | no result yet |
+| [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 546 | not measured | not measured | not measured | no result yet |
 | [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | 6.9 MB | 0 ms | 5.4 MB | failed |
 | [05d: Each device is offered what fits it](https://github.com/henildevs/deskweave/pull/39) | 22 Dec 16:13 | 0.2 h | 516 | 6.7 MB | 0 ms | 5.4 MB | failed |
 | [05c: A choice of features for each device](https://github.com/henildevs/deskweave/pull/37) | 22 Dec 16:01 | 2.3 h | 503 | 6.7 MB | 0 ms | 5.4 MB | replaced |
