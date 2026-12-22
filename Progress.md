@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 17:37 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **17** |
-| Of these, in the last 7 days | **17** |
+| Steps merged | **18** |
+| Of these, in the last 7 days | **18** |
 | Usual time from pull request to merge | **0.6 h** |
-| Roadmap | **8 of 23** done, 2 started |
+| Roadmap | **8 of 23** done, 3 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **9 of 12** |
-| Automated tests | **516** |
+| Automated tests | **531** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -35,6 +35,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | not measured | not measured | not measured | no result yet |
 | [05d: Each device is offered what fits it](https://github.com/henildevs/deskweave/pull/39) | 22 Dec 16:13 | 0.2 h | 516 | 6.7 MB | 0 ms | 5.4 MB | failed |
 | [05c: A choice of features for each device](https://github.com/henildevs/deskweave/pull/37) | 22 Dec 16:01 | 2.3 h | 503 | 6.7 MB | 0 ms | 5.4 MB | replaced |
 | [08b: Phone notifications pop up on Linux](https://github.com/henildevs/deskweave/pull/32) | 22 Dec 12:20 | 2.0 h | 462 | 6.5 MB | 0 ms | 5.3 MB | passed |
@@ -65,7 +66,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 03b | Clipboard images, and payload transfers | done |
 | 04 | Mouse and keyboard (KVM) | started |
 | 05 | Feature switches | done |
-| 06 | Tray, settings window, autostart | open |
+| 06 | Tray, settings window, autostart | started |
 | 07 | Files | started |
 | 08 | Notifications of the phone | done |
 | 09 | Messages, calls and contacts | open |
