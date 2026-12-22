@@ -250,8 +250,21 @@
   "tests": 378
  },
  "27": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    6123504,
+    6291456
+   ],
+   "rss": [
+    6188,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 27,
   "id": "08a",
   "title": "08a: Phone notifications in the terminal",
