@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 20:40 UTC, after every CI run.
+Updated by itself on 2026-12-22 21:12 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,7 +11,7 @@ Updated by itself on 2026-12-22 20:40 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **9 of 13** |
+| Main branch passed at the first try after a step was merged | **10 of 14** |
 | Automated tests | **614** |
 
 | Lightness, on Linux | Now, and the limit |
@@ -35,7 +35,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | not measured | not measured | not measured | no result yet |
+| [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | 6.8 MB | 0 ms | 5.4 MB | passed |
 | [06a: A pairing counts only after both have said yes](https://github.com/henildevs/deskweave/pull/44) | 22 Dec 19:54 | 1.0 h | 561 | 6.8 MB | 0 ms | 5.4 MB | replaced |
 | [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 546 | 6.9 MB | 0 ms | 5.4 MB | replaced |
 | [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | 6.9 MB | 0 ms | 5.4 MB | failed |

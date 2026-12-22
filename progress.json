@@ -434,8 +434,21 @@
   "tests": 561
  },
  "41": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5406160,
+    5767168
+   ],
+   "rss": [
+    6644,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 41,
   "id": "06b",
   "title": "06b: The window, drawn, with made-up devices",
