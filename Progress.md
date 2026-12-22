@@ -28,8 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#25](https://github.com/henildevs/deskweave/pull/25) | Copied images: sent once, and a clear message when images are off on one side | in work | failing |
-| [#24](https://github.com/henildevs/deskweave/pull/24) | Pair with a name and a short code instead of the long IDs | in review | passing |
+| [#25](https://github.com/henildevs/deskweave/pull/25) | Copied images: sent once, and a clear message when images are off on one side | in work | running |
 
 ## Every step
 
