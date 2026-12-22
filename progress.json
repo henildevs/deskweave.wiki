@@ -388,8 +388,21 @@
   "tests": 531
  },
  "43": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5402928,
+    5767168
+   ],
+   "rss": [
+    6696,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 43,
   "id": "06a",
   "title": "06a: Everything off for now, and what the window needs to know",
