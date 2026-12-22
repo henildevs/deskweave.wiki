@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 20:02 UTC, after every CI run.
+Updated by itself on 2026-12-22 20:09 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | running |
+| [#46](https://github.com/henildevs/deskweave/pull/46) | 06b: The window is connected to Deskweave | in work | failing |
+| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | passing |
 | [#41](https://github.com/henildevs/deskweave/pull/41) | 06b: The window, drawn, with made-up devices | in work | running |
 
 ## Every step
