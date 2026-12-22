@@ -1,18 +1,18 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 23:03 UTC, after every CI run.
+Updated by itself on 2026-12-22 23:04 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **22** |
-| Of these, in the last 7 days | **22** |
-| Usual time from pull request to merge | **0.7 h** |
+| Steps merged | **23** |
+| Of these, in the last 7 days | **23** |
+| Usual time from pull request to merge | **0.8 h** |
 | Roadmap | **8 of 23** done, 3 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **10 of 14** |
-| Automated tests | **724** |
+| Automated tests | **727** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -32,6 +32,7 @@ Nothing is open.
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [06d: say it when this desktop shows no icons in the panel](https://github.com/henildevs/deskweave/pull/47) | 22 Dec 23:03 | 0.9 h | 727 | not measured | not measured | not measured | no result yet |
 | [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | 7.0 MB | 0 ms | 5.5 MB | replaced |
 | [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | 6.8 MB | 0 ms | 5.4 MB | passed |
 | [06a: A pairing counts only after both have said yes](https://github.com/henildevs/deskweave/pull/44) | 22 Dec 19:54 | 1.0 h | 561 | 6.8 MB | 0 ms | 5.4 MB | replaced |
