@@ -296,8 +296,21 @@
   "tests": 416
  },
  "32": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5305696,
+    5767168
+   ],
+   "rss": [
+    6320,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 32,
   "id": "08b",
   "title": "08b: Phone notifications pop up on Linux",
