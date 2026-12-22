@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 08:43 UTC, after every CI run.
+Updated by itself on 2026-12-22 08:45 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#28](https://github.com/henildevs/deskweave/pull/28) | 07b: Send files from the command line and the file manager | in work | running |
+| [#28](https://github.com/henildevs/deskweave/pull/28) | 07b: Send files from the command line and the file manager | in work | passing |
 | [#27](https://github.com/henildevs/deskweave/pull/27) | 08a: Phone notifications in the terminal | in work | passing |
 
 ## Every step
