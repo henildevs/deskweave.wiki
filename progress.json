@@ -365,8 +365,21 @@
   "tests": 516
  },
  "40": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    5389392,
+    5767168
+   ],
+   "rss": [
+    6700,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 40,
   "id": "06a",
   "title": "06a: The daemon says what changed",

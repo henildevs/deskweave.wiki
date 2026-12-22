@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 17:54 UTC, after every CI run.
+Updated by itself on 2026-12-22 17:57 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,12 +11,12 @@ Updated by itself on 2026-12-22 17:54 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **9 of 12** |
+| Main branch passed at the first try after a step was merged | **9 of 13** |
 | Automated tests | **531** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **6.7 MB** of 7.3 MB |
+| Memory while idle | **6.9 MB** of 7.3 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **5.4 MB** of 5.8 MB |
 
@@ -29,14 +29,14 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#43](https://github.com/henildevs/deskweave/pull/43) | 06a: Everything off for now, and what the window needs to know | in work | passing |
-| [#42](https://github.com/henildevs/deskweave/pull/42) | ci: Faster checks, and three tests that failed now and then | in work | running |
+| [#42](https://github.com/henildevs/deskweave/pull/42) | ci: Faster checks, and three tests that failed now and then | in work | passing |
 | [#41](https://github.com/henildevs/deskweave/pull/41) | 06b: The window, drawn, with made-up devices | in work | failing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | not measured | not measured | not measured | no result yet |
+| [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | 6.9 MB | 0 ms | 5.4 MB | failed |
 | [05d: Each device is offered what fits it](https://github.com/henildevs/deskweave/pull/39) | 22 Dec 16:13 | 0.2 h | 516 | 6.7 MB | 0 ms | 5.4 MB | failed |
 | [05c: A choice of features for each device](https://github.com/henildevs/deskweave/pull/37) | 22 Dec 16:01 | 2.3 h | 503 | 6.7 MB | 0 ms | 5.4 MB | replaced |
 | [08b: Phone notifications pop up on Linux](https://github.com/henildevs/deskweave/pull/32) | 22 Dec 12:20 | 2.0 h | 462 | 6.5 MB | 0 ms | 5.3 MB | passed |
