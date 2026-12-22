@@ -7,7 +7,7 @@ Updated by itself on 2026-12-22 12:52 UTC, after every CI run.
 | Steps merged | **15** |
 | Of these, in the last 7 days | **15** |
 | Usual time from pull request to merge | **0.6 h** |
-| Roadmap | **7 of 21** done, 3 started |
+| Roadmap | **7 of 23** done, 3 started |
 
 | Quality | |
 |---|---|
@@ -28,7 +28,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#36](https://github.com/henildevs/deskweave/pull/36) | Plan 05c (choice per device) | in work | passing |
 | [#35](https://github.com/henildevs/deskweave/pull/35) | Strangers in the network can do less, and peers write nothing odd into the log | in work | passing |
 
 ## Every step
@@ -62,10 +61,10 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 03 | Clipboard, text | done |
 | 03b | Clipboard images, and payload transfers | done |
 | 04 | Mouse and keyboard (KVM) | started |
-| 05 | Feature switches | done |
+| 05 | Feature switches | started |
 | 06 | Tray, settings window, autostart | open |
 | 07 | Files | started |
-| 08 | Notifications and small phone features | started |
+| 08 | Notifications of the phone | done |
 | 09 | Messages, calls and contacts | open |
 | 10 | Phone screen, apps, camera and mic | open |
 | 11 | Screen sharing and remote screen | open |
@@ -76,3 +75,5 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 16 | Shared folders, terminal, ReZume | open |
 | 17 | Browser page for iPhone and others | open |
 | 18 | Packaging and release | open |
+| 08c | This computer's notifications on other devices | open |
+| 08d | Small phone features | open |
