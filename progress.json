@@ -432,5 +432,15 @@
   "opened": "2026-12-22T18:52:33Z",
   "merged": "2026-12-22T19:54:33Z",
   "tests": 561
+ },
+ "41": {
+  "main": null,
+  "budget": {},
+  "number": 41,
+  "id": "06b",
+  "title": "06b: The window, drawn, with made-up devices",
+  "opened": "2026-12-22T17:10:40Z",
+  "merged": "2026-12-22T20:32:29Z",
+  "tests": 614
  }
 }

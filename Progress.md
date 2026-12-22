@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 20:32 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **20** |
-| Of these, in the last 7 days | **20** |
-| Usual time from pull request to merge | **0.6 h** |
+| Steps merged | **21** |
+| Of these, in the last 7 days | **21** |
+| Usual time from pull request to merge | **0.7 h** |
 | Roadmap | **8 of 23** done, 3 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **9 of 13** |
-| Automated tests | **561** |
+| Automated tests | **614** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -29,12 +29,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#46](https://github.com/henildevs/deskweave/pull/46) | 06b: The window is connected to Deskweave | in work | failing |
-| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | passing |
+| [#45](https://github.com/henildevs/deskweave/pull/45) | Plan: docs/plan/06-window.md (only the part 06d) | in work | none yet |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | not measured | not measured | not measured | no result yet |
 | [06a: A pairing counts only after both have said yes](https://github.com/henildevs/deskweave/pull/44) | 22 Dec 19:54 | 1.0 h | 561 | 6.8 MB | 0 ms | 5.4 MB | replaced |
 | [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 546 | 6.9 MB | 0 ms | 5.4 MB | replaced |
 | [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | 6.9 MB | 0 ms | 5.4 MB | failed |
