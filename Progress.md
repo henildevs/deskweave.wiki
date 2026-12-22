@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 06:09 UTC, after every CI run.
+Updated by itself on 2026-12-22 06:10 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -16,9 +16,9 @@ Updated by itself on 2026-12-22 06:09 UTC, after every CI run.
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **6.1 MB** of 7.3 MB |
+| Memory while idle | **6.2 MB** of 7.3 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
-| Size of the program | **5.2 MB** of 6.3 MB |
+| Size of the program | **5.3 MB** of 6.3 MB |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
 
@@ -26,15 +26,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#20](https://github.com/henildevs/deskweave/pull/20) | CI and reviews: only what has something new to check | in work | passing |
+Nothing is open.
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | not measured | not measured | not measured | no result yet |
+| [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | 6.2 MB | 0 ms | 5.3 MB | replaced |
 | [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
 | [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
 | [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
