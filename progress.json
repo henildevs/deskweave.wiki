@@ -202,5 +202,15 @@
   "opened": "2026-12-22T06:48:15Z",
   "merged": "2026-12-22T07:22:19Z",
   "tests": 260
+ },
+ "26": {
+  "main": null,
+  "budget": {},
+  "number": 26,
+  "id": "04b",
+  "title": "04b: One mouse and keyboard for two computers (Linux)",
+  "opened": "2026-12-22T07:44:09Z",
+  "merged": "2026-12-22T07:52:40Z",
+  "tests": 355
  }
 }

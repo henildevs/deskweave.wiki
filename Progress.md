@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 07:52 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **10** |
-| Of these, in the last 7 days | **10** |
+| Steps merged | **11** |
+| Of these, in the last 7 days | **11** |
 | Usual time from pull request to merge | **0.6 h** |
 | Roadmap | **7 of 21** done, 2 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **6 of 7** |
-| Automated tests | **260** |
+| Automated tests | **355** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -26,14 +26,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#26](https://github.com/henildevs/deskweave/pull/26) | 04b: One mouse and keyboard for two computers (Linux) | in review | passing |
+Nothing is open.
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [04b: One mouse and keyboard for two computers (Linux)](https://github.com/henildevs/deskweave/pull/26) | 22 Dec 07:52 | 0.1 h | 355 | not measured | not measured | not measured | no result yet |
 | [07a: Receive files, links and texts](https://github.com/henildevs/deskweave/pull/23) | 22 Dec 07:22 | 0.6 h | 260 | 6.3 MB | 0 ms | 5.4 MB | passed |
 | [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | 6.2 MB | 0 ms | 5.3 MB | replaced |
 | [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
