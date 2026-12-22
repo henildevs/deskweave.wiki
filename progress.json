@@ -455,5 +455,15 @@
   "opened": "2026-12-22T17:10:40Z",
   "merged": "2026-12-22T20:32:29Z",
   "tests": 614
+ },
+ "46": {
+  "main": null,
+  "budget": {},
+  "number": 46,
+  "id": "06b",
+  "title": "06b: The window is connected to Deskweave",
+  "opened": "2026-12-22T20:06:52Z",
+  "merged": "2026-12-22T22:12:05Z",
+  "tests": 724
  }
 }
