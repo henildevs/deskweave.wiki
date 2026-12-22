@@ -317,5 +317,15 @@
   "opened": "2026-12-22T10:18:28Z",
   "merged": "2026-12-22T12:20:25Z",
   "tests": 462
+ },
+ "37": {
+  "main": null,
+  "budget": {},
+  "number": 37,
+  "id": "05c",
+  "title": "05c: A choice of features for each device",
+  "opened": "2026-12-22T13:43:41Z",
+  "merged": "2026-12-22T16:01:11Z",
+  "tests": 503
  }
 }

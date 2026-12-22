@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 16:01 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **15** |
-| Of these, in the last 7 days | **15** |
+| Steps merged | **16** |
+| Of these, in the last 7 days | **16** |
 | Usual time from pull request to merge | **0.6 h** |
 | Roadmap | **7 of 23** done, 3 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **9 of 11** |
-| Automated tests | **462** |
+| Automated tests | **503** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -26,14 +26,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#37](https://github.com/henildevs/deskweave/pull/37) | 05c: A choice of features for each device | in review | passing |
+Nothing is open.
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [05c: A choice of features for each device](https://github.com/henildevs/deskweave/pull/37) | 22 Dec 16:01 | 2.3 h | 503 | not measured | not measured | not measured | no result yet |
 | [08b: Phone notifications pop up on Linux](https://github.com/henildevs/deskweave/pull/32) | 22 Dec 12:20 | 2.0 h | 462 | 6.5 MB | 0 ms | 5.3 MB | passed |
 | [04d: The way back from a Mac at its edge, and easier crossing](https://github.com/henildevs/deskweave/pull/30) | 22 Dec 09:50 | 0.5 h | 416 | 6.4 MB | 0 ms | 6.1 MB | passed |
 | [08a: Phone notifications in the terminal](https://github.com/henildevs/deskweave/pull/27) | 22 Dec 09:19 | 0.7 h | 411 | 6.3 MB | 0 ms | 6.1 MB | replaced |
