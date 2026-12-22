@@ -5,6 +5,7 @@
 
 **Progress**
 
+- [Progress chart](Progress)
 - [Status](Status)
 - [Roadmap](Roadmap)
 - [Testing checkpoints](Testing-checkpoints)
