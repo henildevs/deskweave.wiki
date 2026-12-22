@@ -294,5 +294,15 @@
   "opened": "2026-12-22T09:19:28Z",
   "merged": "2026-12-22T09:50:39Z",
   "tests": 416
+ },
+ "32": {
+  "main": null,
+  "budget": {},
+  "number": 32,
+  "id": "08b",
+  "title": "08b: Phone notifications pop up on Linux",
+  "opened": "2026-12-22T10:18:28Z",
+  "merged": "2026-12-22T12:20:25Z",
+  "tests": 462
  }
 }

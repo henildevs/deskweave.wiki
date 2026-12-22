@@ -4,15 +4,15 @@ Updated by itself on 2026-12-22 12:20 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **14** |
-| Of these, in the last 7 days | **14** |
+| Steps merged | **15** |
+| Of these, in the last 7 days | **15** |
 | Usual time from pull request to merge | **0.6 h** |
 | Roadmap | **7 of 21** done, 3 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **8 of 10** |
-| Automated tests | **416** |
+| Automated tests | **462** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -29,12 +29,12 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#35](https://github.com/henildevs/deskweave/pull/35) | Strangers in the network can do less, and peers write nothing odd into the log | in work | passing |
-| [#32](https://github.com/henildevs/deskweave/pull/32) | 08b: Phone notifications pop up on Linux | in review | passing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [08b: Phone notifications pop up on Linux](https://github.com/henildevs/deskweave/pull/32) | 22 Dec 12:20 | 2.0 h | 462 | not measured | not measured | not measured | no result yet |
 | [04d: The way back from a Mac at its edge, and easier crossing](https://github.com/henildevs/deskweave/pull/30) | 22 Dec 09:50 | 0.5 h | 416 | 6.4 MB | 0 ms | 6.1 MB | passed |
 | [08a: Phone notifications in the terminal](https://github.com/henildevs/deskweave/pull/27) | 22 Dec 09:19 | 0.7 h | 411 | 6.3 MB | 0 ms | 6.1 MB | replaced |
 | [07b: Send files from the command line and the file manager](https://github.com/henildevs/deskweave/pull/28) | 22 Dec 09:07 | 0.5 h | 378 | 6.2 MB | 0 ms | 6.1 MB | failed |
