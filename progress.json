@@ -342,8 +342,21 @@
   "tests": 503
  },
  "39": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    5356136,
+    5767168
+   ],
+   "rss": [
+    6564,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 39,
   "id": "05d",
   "title": "05d: Each device is offered what fits it",
