@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 07:22 UTC, after every CI run.
+Updated by itself on 2026-12-22 07:29 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,14 +11,14 @@ Updated by itself on 2026-12-22 07:22 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **5 of 6** |
+| Main branch passed at the first try after a step was merged | **6 of 7** |
 | Automated tests | **260** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **6.2 MB** of 7.3 MB |
+| Memory while idle | **6.3 MB** of 7.3 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
-| Size of the program | **5.3 MB** of 6.3 MB |
+| Size of the program | **5.4 MB** of 6.3 MB |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
 
@@ -29,13 +29,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#25](https://github.com/henildevs/deskweave/pull/25) | Copied images: sent once, and a clear message when images are off on one side | in work | failing |
-| [#24](https://github.com/henildevs/deskweave/pull/24) | Pair with a name and a short code instead of the long IDs | in work | failing |
+| [#24](https://github.com/henildevs/deskweave/pull/24) | Pair with a name and a short code instead of the long IDs | in work | running |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [07a: Receive files, links and texts](https://github.com/henildevs/deskweave/pull/23) | 22 Dec 07:22 | 0.6 h | 260 | not measured | not measured | not measured | no result yet |
+| [07a: Receive files, links and texts](https://github.com/henildevs/deskweave/pull/23) | 22 Dec 07:22 | 0.6 h | 260 | 6.3 MB | 0 ms | 5.4 MB | passed |
 | [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | 6.2 MB | 0 ms | 5.3 MB | replaced |
 | [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
 | [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
