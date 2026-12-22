@@ -273,8 +273,21 @@
   "tests": 411
  },
  "30": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    6123784,
+    6291456
+   ],
+   "rss": [
+    6228,
+    7168
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 30,
   "id": "04d",
   "title": "04d: The way back from a Mac at its edge, and easier crossing",

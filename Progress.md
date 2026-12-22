@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-22 09:59 UTC, after every CI run.
+Updated by itself on 2026-12-22 10:00 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,12 +11,12 @@ Updated by itself on 2026-12-22 09:59 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **7 of 9** |
+| Main branch passed at the first try after a step was merged | **8 of 10** |
 | Automated tests | **416** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **6.3 MB** of 7.3 MB |
+| Memory while idle | **6.4 MB** of 7.3 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **6.1 MB** of 6.3 MB |
 
@@ -34,7 +34,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [04d: The way back from a Mac at its edge, and easier crossing](https://github.com/henildevs/deskweave/pull/30) | 22 Dec 09:50 | 0.5 h | 416 | not measured | not measured | not measured | no result yet |
+| [04d: The way back from a Mac at its edge, and easier crossing](https://github.com/henildevs/deskweave/pull/30) | 22 Dec 09:50 | 0.5 h | 416 | 6.4 MB | 0 ms | 6.1 MB | passed |
 | [08a: Phone notifications in the terminal](https://github.com/henildevs/deskweave/pull/27) | 22 Dec 09:19 | 0.7 h | 411 | 6.3 MB | 0 ms | 6.1 MB | replaced |
 | [07b: Send files from the command line and the file manager](https://github.com/henildevs/deskweave/pull/28) | 22 Dec 09:07 | 0.5 h | 378 | 6.2 MB | 0 ms | 6.1 MB | failed |
 | [04b: One mouse and keyboard for two computers (Linux)](https://github.com/henildevs/deskweave/pull/26) | 22 Dec 07:52 | 0.1 h | 355 | 6.5 MB | 0 ms | 6.0 MB | passed |
