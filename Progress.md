@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#91](https://github.com/henildevs/deskweave/pull/91) | Plan 19: Weave on Windows | in work | running |
+| [#91](https://github.com/henildevs/deskweave/pull/91) | Plan 19: Weave on Windows | in work | passing |
 | [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | passing |
 | [#87](https://github.com/henildevs/deskweave/pull/87) | 07c3: The other computer says what happens to dragged files | in work | passing |
 
