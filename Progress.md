@@ -26,9 +26,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#49](https://github.com/henildevs/deskweave/pull/49) | README: the window is here | in work | passing |
+Nothing is open.
 
 ## Every step
 
