@@ -707,8 +707,21 @@
   "tests": 896
  },
  "76": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    5602776,
+    5767168
+   ],
+   "rss": [
+    6908,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 76,
   "id": "03",
   "title": "03: Three small leftovers of the clipboard",
