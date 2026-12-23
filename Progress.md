@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 23:26 UTC, after every CI run.
+Updated by itself on 2026-12-23 23:41 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#94](https://github.com/henildevs/deskweave/pull/94) | 19a1: The private line of Weave on Windows | in work | running |
+| [#94](https://github.com/henildevs/deskweave/pull/94) | 19a1: The private line of Weave on Windows | in work | failing |
 | [#93](https://github.com/henildevs/deskweave/pull/93) | 04e2: Our own capture of mouse and keyboard on GNOME | in work | failing |
 
 ## Every step
