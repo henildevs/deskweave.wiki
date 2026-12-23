@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#93](https://github.com/henildevs/deskweave/pull/93) | 04e2: Our own capture of mouse and keyboard on GNOME | in work | failing |
-| [#92](https://github.com/henildevs/deskweave/pull/92) | Checks: stored builds fit after a change of the build settings | in work | passing |
 
 ## Every step
 
