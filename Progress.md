@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 11:26 UTC, after every CI run.
+Updated by itself on 2026-12-23 11:29 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#74](https://github.com/henildevs/deskweave/pull/74) | 07d: Send folders from the window, by a button or by dropping them on a device | in work | running |
+| [#74](https://github.com/henildevs/deskweave/pull/74) | 07d: Send folders from the window, by a button or by dropping them on a device | in work | passing |
 | [#72](https://github.com/henildevs/deskweave/pull/72) | 03: Stopping Deskweave can no longer crash GNOME | in work | passing |
 
 ## Every step
