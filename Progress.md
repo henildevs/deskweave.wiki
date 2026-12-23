@@ -1,13 +1,13 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 08:38 UTC, after every CI run.
+Updated by itself on 2026-12-23 08:39 UTC, after every CI run.
 
 | Speed | |
 |---|---|
 | Steps merged | **27** |
 | Of these, in the last 7 days | **27** |
 | Usual time from pull request to merge | **0.9 h** |
-| Roadmap | **10 of 23** done, 1 started |
+| Roadmap | **10 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
@@ -28,10 +28,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#69](https://github.com/henildevs/deskweave/pull/69) | Tests that fail only when something is wrong | in work | running |
+| [#69](https://github.com/henildevs/deskweave/pull/69) | Tests that fail only when something is wrong | in review | passing |
 | [#68](https://github.com/henildevs/deskweave/pull/68) | 07d: Send a whole folder: the daemon and the command | in work | failing |
 | [#66](https://github.com/henildevs/deskweave/pull/66) | The Macs code is checked on Linux, so that changes wait less for a Mac | in work | failing |
-| [#64](https://github.com/henildevs/deskweave/pull/64) | New code is our own, and a first release earlier | in work | passing |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | passing |
 
 ## Every step
@@ -86,10 +85,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 11 | Screen sharing and remote screen | open |
 | 12 | Extended display | open |
 | 13 | Sound and microphone between computers | open |
-| 14 | The other computer's apps in their own windows | open |
 | 15 | Three or more devices (mesh) | open |
+| 18a | The first release, for Mac and Linux | open |
+| 18b | More packaging | open |
+| 19 | Windows | open |
+| 20 | Automatic updates | open |
+| 14 | The other computer's apps in their own windows | open |
 | 16 | Shared folders, terminal, ReZume | open |
 | 17 | Browser page for iPhone and others | open |
-| 18 | Packaging and release | open |
 | 08c | This computer's notifications on other devices | open |
 | 08d | Small phone features | open |
