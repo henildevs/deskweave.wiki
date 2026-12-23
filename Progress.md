@@ -1,13 +1,13 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 11:07 UTC, after every CI run.
+Updated by itself on 2026-12-23 11:08 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **30** |
-| Of these, in the last 7 days | **30** |
+| Steps merged | **31** |
+| Of these, in the last 7 days | **31** |
 | Usual time from pull request to merge | **0.9 h** |
-| Roadmap | **10 of 26** done, 1 started |
+| Roadmap | **11 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
@@ -35,6 +35,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
 | [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | not measured | not measured | not measured | no result yet |
 | [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |
 | [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | 7.1 MB | 0 ms | 5.5 MB | replaced |
@@ -87,7 +88,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 12 | Extended display | open |
 | 13 | Sound and microphone between computers | open |
 | 15 | Three or more devices (mesh) | open |
-| 18a | The first release, for Mac and Linux | open |
+| 18a | The first release, for Mac and Linux | done |
 | 18b | More packaging | open |
 | 19 | Windows | open |
 | 20 | Automatic updates | open |

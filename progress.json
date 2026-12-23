@@ -649,5 +649,15 @@
   "opened": "2026-12-23T10:14:27Z",
   "merged": "2026-12-23T10:43:00Z",
   "tests": 871
+ },
+ "73": {
+  "main": null,
+  "budget": {},
+  "number": 73,
+  "id": "18a",
+  "title": "18a: Plan of the first release, and Windows before screen sharing",
+  "opened": "2026-12-23T10:56:24Z",
+  "merged": "2026-12-23T11:07:55Z",
+  "tests": 871
  }
 }
