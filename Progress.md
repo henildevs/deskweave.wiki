@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 10:13 UTC, after every CI run.
+Updated by itself on 2026-12-23 10:14 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -16,7 +16,7 @@ Updated by itself on 2026-12-23 10:13 UTC, after every CI run.
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **7.1 MB** of 7.9 MB |
+| Memory while idle | **7.4 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **5.5 MB** of 5.8 MB |
 
@@ -26,13 +26,15 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#71](https://github.com/henildevs/deskweave/pull/71) | 04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge | in work | running |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | not measured | not measured | not measured | no result yet |
+| [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |
 | [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | 7.1 MB | 0 ms | 5.5 MB | replaced |
 | [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | 7.1 MB | 0 ms | 5.5 MB | failed |
 | [04c: A Mac controls the computer at its edge](https://github.com/henildevs/deskweave/pull/62) | 23 Dec 08:07 | 1.3 h | 790 | 7.0 MB | 0 ms | 5.5 MB | replaced |

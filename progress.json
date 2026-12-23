@@ -618,8 +618,21 @@
   "tests": 849
  },
  "70": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5539360,
+    5767168
+   ],
+   "rss": [
+    7244,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 70,
   "id": "04c",
   "title": "04c: The mouse stays on the other computer after a push from a busy Mac",
