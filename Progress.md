@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 21:01 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **36** |
-| Of these, in the last 7 days | **36** |
+| Steps merged | **37** |
+| Of these, in the last 7 days | **37** |
 | Usual time from pull request to merge | **0.8 h** |
 | Roadmap | **12 of 26** done, 0 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **13 of 19** |
-| Automated tests | **904** |
+| Automated tests | **936** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#90](https://github.com/henildevs/deskweave/pull/90) | The background program gets 130 KB smaller | in work | passing |
-| [#89](https://github.com/henildevs/deskweave/pull/89) | 06: Small repairs in the window, before the first release | in work | passing |
 | [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | failing |
 | [#87](https://github.com/henildevs/deskweave/pull/87) | 07c3: The other computer says what happens to dragged files | in work | passing |
 
@@ -37,6 +36,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | no result yet |
 | [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | 7.2 MB | 0 ms | 5.6 MB | passed |
 | [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
 | [03: Three small leftovers of the clipboard](https://github.com/henildevs/deskweave/pull/76) | 23 Dec 12:41 | 0.5 h | 898 | 7.1 MB | 0 ms | 5.6 MB | failed |

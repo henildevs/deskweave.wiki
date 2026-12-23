@@ -800,5 +800,15 @@
   "opened": "2026-12-23T17:21:07Z",
   "merged": "2026-12-23T18:32:44Z",
   "tests": 904
+ },
+ "89": {
+  "main": null,
+  "budget": {},
+  "number": 89,
+  "id": "06",
+  "title": "06: Small repairs in the window, before the first release",
+  "opened": "2026-12-23T20:16:52Z",
+  "merged": "2026-12-23T21:01:40Z",
+  "tests": 936
  }
 }
