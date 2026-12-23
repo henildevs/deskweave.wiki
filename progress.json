@@ -684,8 +684,21 @@
   "tests": 889
  },
  "72": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5602624,
+    5767168
+   ],
+   "rss": [
+    6924,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 72,
   "id": "03",
   "title": "03: Stopping Weave can no longer crash GNOME",

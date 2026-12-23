@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 12:09 UTC, after every CI run.
+Updated by itself on 2026-12-23 12:34 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -16,7 +16,7 @@ Updated by itself on 2026-12-23 12:09 UTC, after every CI run.
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **7.2 MB** of 7.9 MB |
+| Memory while idle | **7.1 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **5.6 MB** of 5.8 MB |
 
@@ -26,13 +26,16 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#77](https://github.com/henildevs/deskweave/pull/77) | 18a2: Packages for Linux, .deb and .rpm | in work | running |
+| [#76](https://github.com/henildevs/deskweave/pull/76) | 03: Three small leftovers of the clipboard | in work | passing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | not measured | not measured | not measured | no result yet |
+| [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | 7.1 MB | 0 ms | 5.6 MB | replaced |
 | [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | not measured | not measured | not measured | replaced |
 | [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
 | [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | 7.2 MB | 0 ms | 5.6 MB | replaced |
