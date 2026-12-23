@@ -12,7 +12,7 @@ flowchart TB
     end
     subgraph C["3 to 5. More computers, more screens"]
         direction LR
-        M11["11 Screen sharing"] --> M19["19 Windows"] --> M15["15 Three or more devices"]
+        M19["19 Windows"] --> M11["11 Screen sharing"] --> M15["15 Three or more devices"]
     end
     subgraph D["6. The rest"]
         direction LR
@@ -66,8 +66,8 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 11 | Screen sharing | see and control the other computer, in your own network | later |
 | 19 | Windows | the same program on Windows 10 and 11 | later |
+| 11 | Screen sharing | see and control the other computer, in your own network | later |
 | 15 | Three or more devices | a whole desk of computers | later |
 
 ## 6. The rest
