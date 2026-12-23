@@ -595,8 +595,21 @@
   "tests": 806
  },
  "68": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5539360,
+    5767168
+   ],
+   "rss": [
+    6912,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 68,
   "id": "07d",
   "title": "07d: Send a whole folder: the daemon and the command",

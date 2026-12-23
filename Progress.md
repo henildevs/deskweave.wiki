@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 09:46 UTC, after every CI run.
+Updated by itself on 2026-12-23 09:52 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,14 +28,14 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | failing |
+| [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | none yet |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
 | [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | not measured | not measured | not measured | no result yet |
-| [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | not measured | not measured | not measured | no result yet |
+| [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | 7.1 MB | 0 ms | 5.5 MB | replaced |
 | [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | 7.1 MB | 0 ms | 5.5 MB | failed |
 | [04c: A Mac controls the computer at its edge](https://github.com/henildevs/deskweave/pull/62) | 23 Dec 08:07 | 1.3 h | 790 | 7.0 MB | 0 ms | 5.5 MB | replaced |
 | [04c: A Mac is controlled by our own code](https://github.com/henildevs/deskweave/pull/55) | 23 Dec 05:38 | 1.2 h | 752 | 7.1 MB | 0 ms | 5.5 MB | replaced |
