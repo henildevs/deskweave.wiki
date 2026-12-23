@@ -32,8 +32,8 @@ flowchart TB
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class M01,M02,M02b,M02c,M03,M05 done
-    class M04,M07,M08 wip
-    class M06,M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M04,M06,M07,M08 wip
+    class M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
 ```
 
 Green is done, amber is in progress, the blue outline is next.
@@ -59,8 +59,8 @@ Green is done, amber is in progress, the blue outline is next.
 |---|---|---|---|
 | 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux drives Linux and the Mac; the Mac driving others comes later |
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
-| 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | in progress |
-| 06 | Tray, settings window, autostart | usable every day | the window is being designed |
+| 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | in, with its switches in the window |
+| 06 | Tray, settings window, autostart | usable every day | the window, the icon and starting by itself are in; the first test by hand is next |
 | 07 | Files | send, receive, drag across the edge | in progress: sending and receiving work |
 | 08 | Notifications and small phone features | phone notifications, find my phone, media | notifications work, with pop-ups on Linux; battery, ring, media, commands and touchpad are planned and come last |
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |

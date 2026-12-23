@@ -4,8 +4,9 @@
 [![Foundations milestone](https://img.shields.io/github/milestones/progress/henildevs/deskweave/1?color=0969DA)](https://github.com/henildevs/deskweave/milestone/1)
 
 Deskweave is one small Rust app that makes your computers and your Android phone work as one
-desk. It is still being built. Pairing, the clipboard and receiving files work today, on the
-command line.
+desk. It is still being built. Its window is here: connect two computers, then share the
+clipboard, files, and the mouse and keyboard of the Linux one. There are test builds only, no
+release yet.
 
 ## What it will do
 
