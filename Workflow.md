@@ -87,6 +87,7 @@ What saves time, without leaving anything out:
 | All findings are fixed in one round, with one upload | each upload starts the checks again |
 | A change that needs another one is built on top of it | it does not wait for the merge |
 | A reviewed change merges by itself when every check is green | no waiting for somebody to look |
+| After a merge, only what has not passed yet runs again | the Macs are free for the next change |
 | Tests that fail by chance are repaired like any other mistake | a red check should mean a real mistake |
 
 **Where it still waits:** at most five Macs of GitHub work for this project at a time, and the ones with Apple
@@ -136,6 +137,7 @@ flowchart TB
     class M done
 ```
 
-The checks run side by side. One that already passed with exactly the same files is not repeated.
-Apple Silicon is tested after each merge. The limits are on
+The checks run side by side. One that already passed with exactly the same files is not repeated, also not
+after the merge. The full run repeats everything and adds Apple silicon. It is started by hand, and a release
+is only built from a commit that passed it. The limits are on
 [Architecture](Architecture#idle-means-asleep-one-thread-no-polling).
