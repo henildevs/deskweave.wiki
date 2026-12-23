@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 18:32 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **35** |
-| Of these, in the last 7 days | **35** |
+| Steps merged | **36** |
+| Of these, in the last 7 days | **36** |
 | Usual time from pull request to merge | **0.8 h** |
 | Roadmap | **12 of 26** done, 0 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 18** |
-| Automated tests | **901** |
+| Automated tests | **904** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,13 +28,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#85](https://github.com/henildevs/deskweave/pull/85) | 18a: Small things people meet when they install or update | in work | passing |
 | [#84](https://github.com/henildevs/deskweave/pull/84) | 07c1: Files dragged over the edge, from a Mac | in work | running |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | not measured | not measured | not measured | no result yet |
 | [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
 | [03: Three small leftovers of the clipboard](https://github.com/henildevs/deskweave/pull/76) | 23 Dec 12:41 | 0.5 h | 898 | 7.1 MB | 0 ms | 5.6 MB | failed |
 | [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | 7.1 MB | 0 ms | 5.6 MB | replaced |
