@@ -54,7 +54,7 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
 | 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | done |
 | 06 | Window, icon, autostart | usable every day | all parts are in; tests by hand are next |
-| 07 | Files | send, receive, drag across the edge | files and whole folders work, by a button or by dropping them on a device; dragging across the edge is next |
+| 07 | Files | send, receive, drag across the edge | files and whole folders work, by a button or by dropping them on a device; dragging over the edge works from a Mac (tried on GitHub's Macs, by hand still to come); from Linux is next |
 
 ## 2. First release
 
