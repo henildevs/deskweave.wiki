@@ -593,5 +593,15 @@
   "opened": "2026-12-23T06:52:12Z",
   "merged": "2026-12-23T08:09:41Z",
   "tests": 806
+ },
+ "68": {
+  "main": null,
+  "budget": {},
+  "number": 68,
+  "id": "07d",
+  "title": "07d: Send a whole folder: the daemon and the command",
+  "opened": "2026-12-23T07:52:02Z",
+  "merged": "2026-12-23T09:21:33Z",
+  "tests": 849
  }
 }
