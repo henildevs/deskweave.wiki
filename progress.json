@@ -682,5 +682,15 @@
   "opened": "2026-12-23T10:58:49Z",
   "merged": "2026-12-23T11:29:31Z",
   "tests": 889
+ },
+ "72": {
+  "main": null,
+  "budget": {},
+  "number": 72,
+  "id": "03",
+  "title": "03: Stopping Weave can no longer crash GNOME",
+  "opened": "2026-12-23T10:26:25Z",
+  "merged": "2026-12-23T12:08:10Z",
+  "tests": 896
  }
 }

@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 12:08 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **32** |
-| Of these, in the last 7 days | **32** |
-| Usual time from pull request to merge | **0.8 h** |
+| Steps merged | **33** |
+| Of these, in the last 7 days | **33** |
+| Usual time from pull request to merge | **0.9 h** |
 | Roadmap | **11 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 17** |
-| Automated tests | **889** |
+| Automated tests | **896** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -32,6 +32,7 @@ Nothing is open.
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | not measured | not measured | not measured | no result yet |
 | [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | not measured | not measured | not measured | replaced |
 | [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
 | [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | 7.2 MB | 0 ms | 5.6 MB | replaced |
