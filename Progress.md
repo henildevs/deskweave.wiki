@@ -1,18 +1,18 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 14:11 UTC, after every CI run.
+Updated by itself on 2026-12-23 14:12 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **34** |
-| Of these, in the last 7 days | **34** |
+| Steps merged | **35** |
+| Of these, in the last 7 days | **35** |
 | Usual time from pull request to merge | **0.8 h** |
-| Roadmap | **11 of 26** done, 1 started |
+| Roadmap | **12 of 26** done, 0 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 18** |
-| Automated tests | **898** |
+| Automated tests | **901** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,7 +28,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#80](https://github.com/henildevs/deskweave/pull/80) | 07c: plan for dragging files over the edge | in review | passing |
 | [#79](https://github.com/henildevs/deskweave/pull/79) | CI: faster tests of the window, with every check kept | in work | failing |
 | [#78](https://github.com/henildevs/deskweave/pull/78) | Tests: three tests no longer fail by chance | in work | running |
 
@@ -36,6 +35,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
 | [03: Three small leftovers of the clipboard](https://github.com/henildevs/deskweave/pull/76) | 23 Dec 12:41 | 0.5 h | 898 | 7.1 MB | 0 ms | 5.6 MB | failed |
 | [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | 7.1 MB | 0 ms | 5.6 MB | replaced |
 | [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | not measured | not measured | not measured | replaced |
@@ -84,7 +84,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 04 | Mouse and keyboard (KVM) | done |
 | 05 | Feature switches | done |
 | 06 | Tray, settings window, autostart | done |
-| 07 | Files | started |
+| 07 | Files | done |
 | 08 | Notifications of the phone | done |
 | 09 | Messages, calls and contacts | open |
 | 10 | Phone screen, apps, camera and mic | open |

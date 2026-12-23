@@ -728,5 +728,15 @@
   "opened": "2026-12-23T12:14:01Z",
   "merged": "2026-12-23T12:41:55Z",
   "tests": 898
+ },
+ "80": {
+  "main": null,
+  "budget": {},
+  "number": 80,
+  "id": "07c",
+  "title": "07c: plan for dragging files over the edge",
+  "opened": "2026-12-23T14:03:03Z",
+  "merged": "2026-12-23T14:11:43Z",
+  "tests": 901
  }
 }
