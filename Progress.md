@@ -28,9 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#69](https://github.com/henildevs/deskweave/pull/69) | Tests that fail only when something is wrong | in review | passing |
 | [#68](https://github.com/henildevs/deskweave/pull/68) | 07d: Send a whole folder: the daemon and the command | in work | failing |
-| [#66](https://github.com/henildevs/deskweave/pull/66) | The Macs code is checked on Linux, so that changes wait less for a Mac | in work | failing |
+| [#66](https://github.com/henildevs/deskweave/pull/66) | The Macs code is checked on Linux, so that changes wait less for a Mac | in work | none yet |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | passing |
 
 ## Every step
