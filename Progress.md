@@ -1,22 +1,22 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 08:10 UTC, after every CI run.
+Updated by itself on 2026-12-23 08:20 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **24** |
-| Of these, in the last 7 days | **24** |
-| Usual time from pull request to merge | **0.8 h** |
-| Roadmap | **9 of 23** done, 2 started |
+| Steps merged | **27** |
+| Of these, in the last 7 days | **27** |
+| Usual time from pull request to merge | **0.9 h** |
+| Roadmap | **10 of 23** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 16** |
-| Automated tests | **737** |
+| Automated tests | **806** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **7.2 MB** of 7.9 MB |
+| Memory while idle | **7.0 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **5.5 MB** of 5.8 MB |
 
@@ -28,7 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#68](https://github.com/henildevs/deskweave/pull/68) | Send a whole folder: the daemon and the command | in work | failing |
+| [#69](https://github.com/henildevs/deskweave/pull/69) | Tests that fail only when something is wrong | in work | running |
+| [#68](https://github.com/henildevs/deskweave/pull/68) | 07d: Send a whole folder: the daemon and the command | in work | failing |
 | [#66](https://github.com/henildevs/deskweave/pull/66) | The Macs code is checked on Linux, so that changes wait less for a Mac | in work | failing |
 | [#64](https://github.com/henildevs/deskweave/pull/64) | New code is our own, and a first release earlier | in work | failing |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | passing |
@@ -37,6 +38,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | not measured | not measured | not measured | no result yet |
+| [04c: A Mac controls the computer at its edge](https://github.com/henildevs/deskweave/pull/62) | 23 Dec 08:07 | 1.3 h | 790 | 7.0 MB | 0 ms | 5.5 MB | replaced |
+| [04c: A Mac is controlled by our own code](https://github.com/henildevs/deskweave/pull/55) | 23 Dec 05:38 | 1.2 h | 752 | 7.1 MB | 0 ms | 5.5 MB | replaced |
 | [06c: the last message of a phone, answered in the window](https://github.com/henildevs/deskweave/pull/48) | 23 Dec 01:33 | 1.9 h | 737 | 7.2 MB | 0 ms | 5.5 MB | passed |
 | [06d: say it when this desktop shows no icons in the panel](https://github.com/henildevs/deskweave/pull/47) | 22 Dec 23:03 | 0.9 h | 727 | 7.0 MB | 0 ms | 5.5 MB | passed |
 | [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | 7.0 MB | 0 ms | 5.5 MB | replaced |
@@ -72,7 +76,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 02c | Real KDE Connect Android app in an emulator | done |
 | 03 | Clipboard, text | done |
 | 03b | Clipboard images, and payload transfers | done |
-| 04 | Mouse and keyboard (KVM) | started |
+| 04 | Mouse and keyboard (KVM) | done |
 | 05 | Feature switches | done |
 | 06 | Tray, settings window, autostart | done |
 | 07 | Files | started |

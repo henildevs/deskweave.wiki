@@ -524,5 +524,61 @@
   "opened": "2026-12-22T23:42:36Z",
   "merged": "2026-12-23T01:33:46Z",
   "tests": 737
+ },
+ "55": {
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5493368,
+    5767168
+   ],
+   "rss": [
+    6968,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
+  "number": 55,
+  "id": "04c",
+  "title": "04c: A Mac is controlled by our own code",
+  "opened": "2026-12-23T04:26:52Z",
+  "merged": "2026-12-23T05:38:46Z",
+  "tests": 752
+ },
+ "62": {
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5499440,
+    5767168
+   ],
+   "rss": [
+    6856,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
+  "number": 62,
+  "id": "04c",
+  "title": "04c: A Mac controls the computer at its edge",
+  "opened": "2026-12-23T06:48:17Z",
+  "merged": "2026-12-23T08:07:49Z",
+  "tests": 790
+ },
+ "65": {
+  "main": null,
+  "budget": {},
+  "number": 65,
+  "id": "04c",
+  "title": "04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C",
+  "opened": "2026-12-23T06:52:12Z",
+  "merged": "2026-12-23T08:09:41Z",
+  "tests": 806
  }
 }
