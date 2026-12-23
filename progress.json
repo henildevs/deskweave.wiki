@@ -603,5 +603,15 @@
   "opened": "2026-12-23T07:52:02Z",
   "merged": "2026-12-23T09:21:33Z",
   "tests": 849
+ },
+ "70": {
+  "main": null,
+  "budget": {},
+  "number": 70,
+  "id": "04c",
+  "title": "04c: The mouse stays on the other computer after a push from a busy Mac",
+  "opened": "2026-12-23T09:30:10Z",
+  "merged": "2026-12-23T09:46:24Z",
+  "tests": 850
  }
 }

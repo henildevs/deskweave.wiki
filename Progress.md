@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 09:46 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **28** |
-| Of these, in the last 7 days | **28** |
-| Usual time from pull request to merge | **1.0 h** |
+| Steps merged | **29** |
+| Of these, in the last 7 days | **29** |
+| Usual time from pull request to merge | **0.9 h** |
 | Roadmap | **10 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 17** |
-| Automated tests | **849** |
+| Automated tests | **850** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,13 +28,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#70](https://github.com/henildevs/deskweave/pull/70) | 04c: The mouse stays on the other computer after a push from a busy Mac | in work | passing |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | failing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | not measured | not measured | not measured | no result yet |
 | [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | not measured | not measured | not measured | no result yet |
 | [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | 7.1 MB | 0 ms | 5.5 MB | failed |
 | [04c: A Mac controls the computer at its edge](https://github.com/henildevs/deskweave/pull/62) | 23 Dec 08:07 | 1.3 h | 790 | 7.0 MB | 0 ms | 5.5 MB | replaced |
