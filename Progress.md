@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 22:36 UTC, after every CI run.
+Updated by itself on 2026-12-23 23:00 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#92](https://github.com/henildevs/deskweave/pull/92) | Checks: stored builds fit after a change of the build settings | in work | running |
+| [#93](https://github.com/henildevs/deskweave/pull/93) | 04e2: Our own capture of mouse and keyboard on GNOME | in work | failing |
+| [#92](https://github.com/henildevs/deskweave/pull/92) | Checks: stored builds fit after a change of the build settings | in work | passing |
 
 ## Every step
 
