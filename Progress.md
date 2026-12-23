@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 17:58 UTC, after every CI run.
+Updated by itself on 2026-12-23 18:07 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -29,7 +29,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#85](https://github.com/henildevs/deskweave/pull/85) | 18a: Small things people meet when they install or update | in work | passing |
-| [#84](https://github.com/henildevs/deskweave/pull/84) | 07c1: Files dragged over the edge, from a Mac | in work | running |
+| [#84](https://github.com/henildevs/deskweave/pull/84) | 07c1: Files dragged over the edge, from a Mac | in work | failing |
 
 ## Every step
 
