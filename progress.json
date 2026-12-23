@@ -779,8 +779,21 @@
   "tests": 901
  },
  "85": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5602776,
+    5767168
+   ],
+   "rss": [
+    7032,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 85,
   "id": "18a",
   "title": "18a: Small things people meet when they install or update",
