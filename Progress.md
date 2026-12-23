@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 09:05 UTC, after every CI run.
+Updated by itself on 2026-12-23 09:21 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#68](https://github.com/henildevs/deskweave/pull/68) | 07d: Send a whole folder: the daemon and the command | in work | running |
+| [#68](https://github.com/henildevs/deskweave/pull/68) | 07d: Send a whole folder: the daemon and the command | in review | passing |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | passing |
 
 ## Every step
