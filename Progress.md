@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 09:53 UTC, after every CI run.
+Updated by itself on 2026-12-23 10:13 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -26,9 +26,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | running |
+Nothing is open.
 
 ## Every step
 
