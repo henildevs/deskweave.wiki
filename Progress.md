@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 10:42 UTC, after every CI run.
+Updated by itself on 2026-12-23 10:43 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#72](https://github.com/henildevs/deskweave/pull/72) | 03: Stopping Deskweave can no longer crash GNOME | in work | passing |
-| [#71](https://github.com/henildevs/deskweave/pull/71) | 04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge | in work | running |
 
 ## Every step
 
