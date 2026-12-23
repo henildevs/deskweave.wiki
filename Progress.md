@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 19:30 UTC, after every CI run.
+Updated by itself on 2026-12-23 19:55 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -26,7 +26,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#87](https://github.com/henildevs/deskweave/pull/87) | 07c3: The other computer says what happens to dragged files | in work | passing |
 
 ## Every step
 
