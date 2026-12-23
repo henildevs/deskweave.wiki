@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 01:47 UTC, after every CI run.
+Updated by itself on 2026-12-23 01:50 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#49](https://github.com/henildevs/deskweave/pull/49) | README: the window is here | in work | running |
+| [#49](https://github.com/henildevs/deskweave/pull/49) | README: the window is here | in work | passing |
 
 ## Every step
 
