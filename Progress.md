@@ -7,7 +7,7 @@ Updated by itself on 2026-12-23 22:27 UTC, after every CI run.
 | Steps merged | **37** |
 | Of these, in the last 7 days | **37** |
 | Usual time from pull request to merge | **0.8 h** |
-| Roadmap | **12 of 26** done, 0 started |
+| Roadmap | **11 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#92](https://github.com/henildevs/deskweave/pull/92) | Checks: stored builds fit after a change of the build settings | in work | failing |
-| [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | passing |
 
 ## Every step
 
@@ -83,7 +82,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 02c | Real KDE Connect Android app in an emulator | done |
 | 03 | Clipboard, text | done |
 | 03b | Clipboard images, and payload transfers | done |
-| 04 | Mouse and keyboard (KVM) | done |
+| 04 | Mouse and keyboard (KVM) | started |
 | 05 | Feature switches | done |
 | 06 | Tray, settings window, autostart | done |
 | 07 | Files | done |
