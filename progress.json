@@ -24,7 +24,20 @@
  },
  "4": {
   "main": "replaced",
-  "budget": {},
+  "budget": {
+   "size": [
+    2310520,
+    4194304
+   ],
+   "rss": [
+    3952,
+    6144
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 4,
   "id": "02",
   "title": "02: Identity, connection and pairing (KDE Connect protocol 8)",
@@ -80,7 +93,20 @@
  },
  "10": {
   "main": "failed",
-  "budget": {},
+  "budget": {
+   "size": [
+    2936176,
+    4194304
+   ],
+   "rss": [
+    4624,
+    6144
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 10,
   "id": "03",
   "title": "03: Clipboard, text",
@@ -675,7 +701,20 @@
  },
  "74": {
   "main": "replaced",
-  "budget": {},
+  "budget": {
+   "size": [
+    5585592,
+    5767168
+   ],
+   "rss": [
+    6636,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 74,
   "id": "07d",
   "title": "07d: Send folders from the window, by a button or by dropping them on a device",

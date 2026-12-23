@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#84](https://github.com/henildevs/deskweave/pull/84) | 07c1: Files dragged over the edge, from a Mac | in work | failing |
-| [#83](https://github.com/henildevs/deskweave/pull/83) | CI: main repeats nothing after a merge, and the Mac installer is a job of its own | in review | passing |
 
 ## Every step
 
@@ -38,7 +37,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
 | [03: Three small leftovers of the clipboard](https://github.com/henildevs/deskweave/pull/76) | 23 Dec 12:41 | 0.5 h | 898 | 7.1 MB | 0 ms | 5.6 MB | failed |
 | [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | 7.1 MB | 0 ms | 5.6 MB | replaced |
-| [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | not measured | not measured | not measured | replaced |
+| [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | 6.8 MB | 0 ms | 5.6 MB | replaced |
 | [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
 | [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | 7.2 MB | 0 ms | 5.6 MB | replaced |
 | [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |
@@ -65,10 +64,10 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
 | [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
 | [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
-| [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | not measured | not measured | not measured | failed |
+| [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | 4.7 MB | 0 ms | 2.9 MB | failed |
 | [02c: Interop with the real KDE Connect Android app, in an emulator](https://github.com/henildevs/deskweave/pull/8) | 21 Dec 19:10 | 0.3 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
 | [02b: Every network, network changes, mDNS, downloadable builds](https://github.com/henildevs/deskweave/pull/6) | 21 Dec 18:47 | 0.6 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
-| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | not measured | not measured | not measured | replaced |
+| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | 4.0 MB | 0 ms | 2.3 MB | replaced |
 | [01: Workspace, daemon skeleton, control socket, CI and budgets](https://github.com/henildevs/deskweave/pull/2) | 21 Dec 16:50 | 0.4 h | 18 | 2.4 MB | 0 ms | 0.6 MB | passed |
 
 ## Roadmap
