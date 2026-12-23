@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 10:43 UTC, after every CI run.
+Updated by itself on 2026-12-23 10:57 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,6 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
+| [#73](https://github.com/henildevs/deskweave/pull/73) | 18a: Plan of the first release, and Windows before screen sharing | in work | running |
 | [#72](https://github.com/henildevs/deskweave/pull/72) | 03: Stopping Deskweave can no longer crash GNOME | in work | passing |
 
 ## Every step
