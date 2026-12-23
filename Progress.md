@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 04:31 UTC, after every CI run.
+Updated by itself on 2026-12-23 04:36 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,8 +28,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
+| [#56](https://github.com/henildevs/deskweave/pull/56) | What the first test of the Mac app found | in work | failing |
 | [#55](https://github.com/henildevs/deskweave/pull/55) | A Mac is controlled by our own code | in work | running |
-| [#53](https://github.com/henildevs/deskweave/pull/53) | Build the Mac app on the Mac it is for | in work | running |
+| [#53](https://github.com/henildevs/deskweave/pull/53) | Build the Mac app on the Mac it is for | in work | passing |
 
 ## Every step
 
