@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 22:08 UTC, after every CI run.
+Updated by itself on 2026-12-23 22:15 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -30,7 +30,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 |---|---|---|---|
 | [#92](https://github.com/henildevs/deskweave/pull/92) | Checks: stored builds fit after a change of the build settings | in work | failing |
 | [#91](https://github.com/henildevs/deskweave/pull/91) | Plan 19: Weave on Windows | in work | passing |
-| [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | running |
+| [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | passing |
 
 ## Every step
 
