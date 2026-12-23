@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 11:46 UTC, after every CI run.
+Updated by itself on 2026-12-23 11:47 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#75](https://github.com/henildevs/deskweave/pull/75) | 18a1: The program is called Weave | in work | running |
 | [#72](https://github.com/henildevs/deskweave/pull/72) | 03: Stopping Deskweave can no longer crash GNOME | in work | running |
 
 ## Every step
