@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 07:06 UTC, after every CI run.
+Updated by itself on 2026-12-23 07:12 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -32,8 +32,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | [#65](https://github.com/henildevs/deskweave/pull/65) | Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and Comman | in work | running |
 | [#64](https://github.com/henildevs/deskweave/pull/64) | New code is our own, and three changes to the plan | in work | failing |
 | [#63](https://github.com/henildevs/deskweave/pull/63) | The window on a Mac gives a third of its memory back | in work | failing |
-| [#62](https://github.com/henildevs/deskweave/pull/62) | A Mac controls the computer at its edge | in work | running |
-| [#57](https://github.com/henildevs/deskweave/pull/57) | What the test report found: folders, damaged files, wrong words | in work | failing |
+| [#62](https://github.com/henildevs/deskweave/pull/62) | A Mac controls the computer at its edge | in work | failing |
+| [#57](https://github.com/henildevs/deskweave/pull/57) | What the test report found: folders, damaged files, wrong words | in work | running |
 
 ## Every step
 
