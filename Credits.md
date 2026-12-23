@@ -14,7 +14,7 @@ breaks if another site changes. Each file has a light and a dark version.
 
 The Simple Icons collection is CC0, but some logos inside it carry their own licence; the table
 gives each one. Logos and names belong to their owners and are used only to say which platforms
-Deskweave runs on. The Apple logo is not used because its licence could not be confirmed.
+Weave runs on. The Apple logo is not used because its licence could not be confirmed.
 
 Colours and type follow GitHub's [Primer](https://primer.style) design system.
 

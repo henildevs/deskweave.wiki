@@ -10,5 +10,4 @@ window: clipboard, files, mouse and keyboard. In progress.
 
 | Decision | Needed by |
 |---|---|
-| Install options: GitHub releases only, or also Homebrew | 18a, first release |
-| The icon. The final name is Weave; it replaces "Deskweave" in the program and here before the first release | 18a, first release |
+| The icon | 18a, first release |

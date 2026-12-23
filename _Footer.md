@@ -1,1 +1,1 @@
-Deskweave is open source under [GPL-3.0-only](https://github.com/henildevs/deskweave/blob/main/LICENSE). It is inspired by [TwinDesk](https://github.com/InukaAsith/TwinDesk): a new implementation, not a fork. Image licences: [Credits](Credits).
+Weave is open source under [GPL-3.0-only](https://github.com/henildevs/deskweave/blob/main/LICENSE). It is inspired by [TwinDesk](https://github.com/InukaAsith/TwinDesk): a new implementation, not a fork. Image licences: [Credits](Credits).

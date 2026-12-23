@@ -17,7 +17,7 @@ flowchart LR
 
 ## Now: two computers, in the window
 
-Open Deskweave on both, connect them, turn on what you want, and use it. All devices must be in the same
+Open Weave on both, connect them, turn on what you want, and use it. All devices must be in the same
 network. Problems go into
 **[Hands-on test 1](https://github.com/henildevs/deskweave/issues/21)**.
 

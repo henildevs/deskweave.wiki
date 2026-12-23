@@ -237,8 +237,8 @@ flowchart LR
     class AD proposed
 ```
 
-There is no Deskweave phone app. Built so far: ping, clipboard, files and notifications. The rest comes last:
-Deskweave is first of all for computers.
+There is no Weave phone app. Built so far: ping, clipboard, files and notifications. The rest comes last:
+Weave is first of all for computers.
 
 ## Screens and sound will stream over WebRTC (proposed, 11 to 13)
 
