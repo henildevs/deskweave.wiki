@@ -572,8 +572,21 @@
   "tests": 790
  },
  "65": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    5503432,
+    5767168
+   ],
+   "rss": [
+    6952,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 65,
   "id": "04c",
   "title": "04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C",
