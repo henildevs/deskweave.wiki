@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 20:29 UTC, after every CI run.
+Updated by itself on 2026-12-23 20:52 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#89](https://github.com/henildevs/deskweave/pull/89) | 06: Small repairs in the window, before the first release | in work | passing |
+| [#90](https://github.com/henildevs/deskweave/pull/90) | The background program gets 130 KB smaller | in work | passing |
+| [#89](https://github.com/henildevs/deskweave/pull/89) | 06: Small repairs in the window, before the first release | in work | running |
 | [#88](https://github.com/henildevs/deskweave/pull/88) | 04e1: A held window stays at home (GNOME) | in work | failing |
 | [#87](https://github.com/henildevs/deskweave/pull/87) | 07c3: The other computer says what happens to dragged files | in work | passing |
 
