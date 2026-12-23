@@ -1,40 +1,39 @@
-Eighteen milestones in five phases.
+The order of the work. The numbers are only names: they stay the same when the order changes.
 
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart TB
-    subgraph F["Foundations"]
+    subgraph A["1. Finish what is started"]
         direction LR
-        M01["01 Skeleton"] --> M02["02 Pairing"] --> M02b["02b Every network"] --> M02c["02c Android test"] --> M03["03 Clipboard"]
+        M04["04 Mouse and keyboard"] --> M03["03 Clipboard"] --> M07["07 Files"] --> M06["06 Window"]
     end
-    subgraph D["Computers as one desk"]
+    subgraph B["2. First release"]
+        M18a["18a Mac and Linux"]
+    end
+    subgraph C["3 to 5. More computers, more screens"]
         direction LR
-        M04["04 Mouse and keyboard"] --> M05["05 X11 capture"] --> M06["06 Tray and settings"] --> M07["07 Files"] --> M08["08 Notifications"] --> M09["09 SMS and calls"]
+        M11["11 Screen sharing"] --> M19["19 Windows"] --> M15["15 Three or more devices"]
     end
-    subgraph P["Phone via ADB"]
+    subgraph D["6. The rest"]
         direction LR
-        M10["10 Phone screen, apps, camera, mic"]
+        M09["09 SMS and calls"] --> M10["10 Phone screen"] --> M12["12 Extended display"] --> M13["13 Sound"] --> M18b["18b More packaging"] --> M08["08 Phone extras"]
     end
-    subgraph S["Screens and sound"]
+    subgraph E["Only when users ask"]
         direction LR
-        M11["11 Screen sharing"] --> M12["12 Extended display"] --> M13["13 Sound"] --> M14["14 Remote apps"]
+        M14["14 Remote apps"] ~~~ M16["16 Shared folders, terminal"] ~~~ M17["17 Browser page"]
     end
-    subgraph L["Later"]
-        direction LR
-        M15["15 Three or more devices"] --> M16["16 Folders, terminal"] --> M17["17 iPhone web page"] --> M18["18 Release"]
-    end
-    F --> D --> P --> S --> L
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
+    A --> B --> C --> D ~~~ E
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class M01,M02,M02b,M02c,M03,M05 done
-    class M04,M06,M07,M08 wip
-    class M09,M10,M11,M12,M13,M14,M15,M16,M17,M18 later
+    class M03,M04,M06,M07 wip
+    class M18a focus
+    class M08,M09,M10,M11,M12,M13,M15,M18b,M19 later
+    class M14,M16,M17 proposed
 ```
 
-Green is done, amber is in progress, the blue outline is next.
+Amber is in progress, the blue outline is next, a dashed outline waits until users ask for it.
 
 ## Foundations: pairing, networks, clipboard
 
@@ -47,41 +46,51 @@ Green is done, amber is in progress, the blue outline is next.
 | 03 | Clipboard | copy on one device, paste on another (text) | done | issue [#9](https://github.com/henildevs/deskweave/issues/9), PR [#10](https://github.com/henildevs/deskweave/pull/10) |
 | 03b | Clipboard images, payload transfers | pictures across devices; the transfer channel that files reuse | done | issue [#11](https://github.com/henildevs/deskweave/issues/11), PR [#12](https://github.com/henildevs/deskweave/pull/12) |
 
-## Computers as one desk: input, files, phone basics
+## 1. Finish what is started
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | in progress: Linux drives Linux and the Mac; the Mac driving others comes later |
+| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | Linux and the Mac control each other; tests by hand are next |
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
-| 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | in, with its switches in the window |
-| 06 | Tray, settings window, autostart | usable every day | the window, the icon and starting by itself are in; the first test by hand is next |
-| 07 | Files | send, receive, drag across the edge | in progress: sending and receiving work |
-| 08 | Notifications and small phone features | phone notifications, find my phone, media | notifications work, with pop-ups on Linux; battery, ring, media, commands and touchpad are planned and come last |
+| 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | done |
+| 06 | Window, icon, autostart | usable every day | all parts are in; tests by hand are next |
+| 07 | Files | send, receive, drag across the edge | files work; whole folders are in review; dragging is being planned |
+
+## 2. First release
+
+| # | Milestone | What you get | Status |
+|---|---|---|---|
+| 18a | First release for Mac and Linux | installers for Linux and for both kinds of Mac, short instructions | next |
+
+## 3 to 5. More computers, more screens
+
+| # | Milestone | What you get | Status |
+|---|---|---|---|
+| 11 | Screen sharing | see and control the other computer, in your own network | later |
+| 19 | Windows | the same program on Windows 10 and 11 | later |
+| 15 | Three or more devices | a whole desk of computers | later |
+
+## 6. The rest
+
+| # | Milestone | What you get | Status |
+|---|---|---|---|
 | 09 | SMS, calls, contacts | texts and calls from the computer | later |
-
-## Phone via ADB: the phone screen on your computer
-
-| # | Milestone | What you get | Status |
-|---|---|---|---|
 | 10 | Phone screen, apps, camera, mic | phone on your screen, phone as webcam | later |
-
-## Screens and sound between computers
-
-| # | Milestone | What you get | Status |
-|---|---|---|---|
-| 11 | Screen sharing | see and control the other computer | later |
 | 12 | Extended display | a second monitor from another device | later |
 | 13 | Sound and mic | audio between computers | later |
-| 14 | Remote apps in windows | the other computer's apps here | later |
+| 18b | More packaging | what the first release shows to be missing | later |
+| 08 | Notifications and small phone features | phone notifications, find my phone, media | notifications work; the rest comes last |
+| 20 | Automatic updates | new versions by themselves | later, without a plan yet |
 
-## Later: more devices, iPhone, release
+## Only when users ask
 
-| # | Milestone | What you get | Status |
-|---|---|---|---|
-| 15 | Three or more devices | mesh | later |
-| 16 | Shared folders, terminal, ReZume | | later |
-| 17 | Browser page | iPhone and others without an app | later |
-| 18 | Packaging and release | installers, signing | later |
+| # | Milestone | What you get |
+|---|---|---|
+| 14 | Remote apps in windows | the other computer's apps here |
+| 16 | Shared folders, terminal | the other computer's files and shell |
+| 17 | Browser page | iPhone and others without an app |
+
+They are large, and mouse, clipboard, files and screens do not need them.
 
 Each milestone gets a detailed plan in
 [`docs/plan/`](https://github.com/henildevs/deskweave/tree/main/docs/plan) just before work starts, so it uses

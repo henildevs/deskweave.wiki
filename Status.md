@@ -10,5 +10,6 @@ window: clipboard, files, mouse and keyboard. In progress.
 
 | Decision | Needed by |
 |---|---|
-| Install options: GitHub releases only, or also `.deb` and Homebrew | 18, packaging |
+| A paid Apple account, so that a Mac opens the app without a warning | 18a, first release |
+| Install options: GitHub releases only, or also Homebrew | 18a, first release |
 | Final name and icon. "Deskweave" is a working name | before any public release |
