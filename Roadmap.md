@@ -54,7 +54,7 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
 | 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | done |
 | 06 | Window, icon, autostart | usable every day | all parts are in; tests by hand are next |
-| 07 | Files | send, receive, drag across the edge | files and whole folders work, by a button or by dropping them on a device; dragging over the edge works from a Mac (tried on GitHub's Macs, by hand still to come); from Linux is next |
+| 07 | Files | send, receive, drag across the edge | files and whole folders work, by a button or by dropping them on a device; dragging over the edge works from a Mac (tried on GitHub's Macs, by hand still to come), and a computer with Linux says what happens to the files; dragging from Linux is being built |
 
 ## 2. First release
 
@@ -68,7 +68,7 @@ There is no paid Apple account, so a Mac warns when the downloaded app is opened
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 19 | Windows | the same program on Windows 10 and 11 | later |
+| 19 | Windows | the same program on Windows 11 | the [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md) is ready, the first part is being built; it comes out after the first release |
 | 11 | Screen sharing | see and control the other computer, in your own network | later |
 | 15 | Three or more devices | a whole desk of computers | later |
 
