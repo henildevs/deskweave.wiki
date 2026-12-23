@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 11:29 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **31** |
-| Of these, in the last 7 days | **31** |
-| Usual time from pull request to merge | **0.9 h** |
+| Steps merged | **32** |
+| Of these, in the last 7 days | **32** |
+| Usual time from pull request to merge | **0.8 h** |
 | Roadmap | **11 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 17** |
-| Automated tests | **871** |
+| Automated tests | **889** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,13 +28,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#74](https://github.com/henildevs/deskweave/pull/74) | 07d: Send folders from the window, by a button or by dropping them on a device | in work | passing |
 | [#72](https://github.com/henildevs/deskweave/pull/72) | 03: Stopping Deskweave can no longer crash GNOME | in work | passing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | not measured | not measured | not measured | no result yet |
 | [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
 | [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | 7.2 MB | 0 ms | 5.6 MB | replaced |
 | [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |

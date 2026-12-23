@@ -672,5 +672,15 @@
   "opened": "2026-12-23T10:56:24Z",
   "merged": "2026-12-23T11:07:55Z",
   "tests": 871
+ },
+ "74": {
+  "main": null,
+  "budget": {},
+  "number": 74,
+  "id": "07d",
+  "title": "07d: Send folders from the window, by a button or by dropping them on a device",
+  "opened": "2026-12-23T10:58:49Z",
+  "merged": "2026-12-23T11:29:31Z",
+  "tests": 889
  }
 }
