@@ -501,5 +501,15 @@
   "opened": "2026-12-22T22:12:23Z",
   "merged": "2026-12-22T23:03:42Z",
   "tests": 727
+ },
+ "48": {
+  "main": null,
+  "budget": {},
+  "number": 48,
+  "id": "06c",
+  "title": "06c: the last message of a phone, answered in the window",
+  "opened": "2026-12-22T23:42:36Z",
+  "merged": "2026-12-23T01:33:46Z",
+  "tests": 737
  }
 }
