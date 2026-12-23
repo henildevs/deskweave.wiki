@@ -1,7 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/hero-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/hero-light.svg" width="100%" alt="Deskweave. All your devices. One desk. Line drawings of a Linux laptop, a Mac monitor and an Android phone, woven together by one blue thread, with a pointer moving from the laptop screen to the monitor."></picture>
 
 [![CI](https://img.shields.io/github/actions/workflow/status/henildevs/deskweave/ci.yml?branch=main&label=CI)](https://github.com/henildevs/deskweave/actions/workflows/ci.yml)
-[![Foundations milestone](https://img.shields.io/github/milestones/progress/henildevs/deskweave/1?color=0969DA)](https://github.com/henildevs/deskweave/milestone/1)
 
 Deskweave is one small Rust app that makes your computers and your Android phone work as one
 desk. It is still being built. Its window is here: connect two computers, then share the

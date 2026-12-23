@@ -6,7 +6,7 @@ and [`docs/protocol.md`](https://github.com/henildevs/deskweave/blob/main/docs/p
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart LR
-    B["built<br/>merged in 01, 02 and 02b"] ~~~ P["proposed<br/>later milestones"]
+    B["built<br/>merged"] ~~~ P["proposed<br/>later milestones"]
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
@@ -49,12 +49,12 @@ way as the Linux ones; the diagram draws them once.
 flowchart TB
     subgraph PC["One computer, one user"]
         CLI["deskweave<br/>command line"]
-        SOCK[["control socket ctl.sock<br/>newline JSON, protocol version 2<br/>folder 0700, socket 0600"]]
+        SOCK[["control socket ctl.sock<br/>newline JSON<br/>folder 0700, socket 0600"]]
         DW["deskweaved<br/>always on, one thread"]
         UI["deskweave-ui<br/>Slint, only while open (06)"]
         MD["deskweave-media<br/>only during a session (10-13)"]
         CLI <--> SOCK
-        UI <-.-> SOCK
+        UI <--> SOCK
         MD <-.-> SOCK
         SOCK <--> DW
         DW -.->|"session keys only"| MD
@@ -68,7 +68,7 @@ flowchart TB
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class DW focus
-    class UI,MD proposed
+    class MD proposed
 ```
 
 Slint, wgpu, codecs and WebRTC are never linked into `deskweaved`.
@@ -91,17 +91,16 @@ flowchart TB
         direction LR
         ID["identity<br/>device ID, P-384 key,<br/>certificate"] ~~~ LIM["limits<br/>rate limiter,<br/>pair-failure lockout"] ~~~ DAE["daemon<br/>control socket server"] ~~~ CORE["deskweave-core<br/>ipc, paths"]
     end
-    FEAT["proposed feature modules<br/>input: Lan Mouse crates (04, 05)<br/>clipboard: arboard (03)<br/>files (07)<br/>notifications: notify-rust (08)<br/>tray: tray-icon, ksni (06)"]
+    FEAT["features, only for paired devices you allow<br/>kvm: mouse and keyboard (04)<br/>clipboard (03)<br/>files (07)<br/>notifications (08)<br/>icon in the Linux panel (06)"]
     FIND --> CONN
     CONN --- HELP
-    CONN -.->|"paired links only"| FEAT
+    CONN -->|"paired links only"| FEAT
     classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
     classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class TLS focus
-    class FEAT proposed
 ```
 
 Module names match the files in [`crates/`](https://github.com/henildevs/deskweave/tree/main/crates).
@@ -238,7 +237,8 @@ flowchart LR
     class AD proposed
 ```
 
-There is no Deskweave phone app. Of these, only ping is built so far.
+There is no Deskweave phone app. Built so far: ping, clipboard, files and notifications. The rest comes last:
+Deskweave is first of all for computers.
 
 ## Screens and sound will stream over WebRTC (proposed, 11 to 13)
 
@@ -300,18 +300,20 @@ flowchart TB
     classDef focus stroke:#0969DA,stroke-width:2px
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class UI,MD proposed
+    class MD proposed
 ```
 
-Every feature is off until you switch it on. CI enforces these limits on every pull request:
+A paired device may do nothing until you allow it. CI enforces these limits on every pull request:
 
 | Measured in CI | Limit | Linux | Intel Mac |
 |---|---|---|---|
-| Memory while idle, all of it | 7 MiB on Linux, 8 MiB on Mac | 5.7 MiB | 3.8 MiB |
+| Memory while idle, all of it | 7.5 MiB on Linux, 8 MiB on Mac | 5.7 MiB | 3.8 MiB |
 | Memory while idle, only its own | 1 MiB | 0.4 MiB | not checked |
 | CPU used over 30 s idle | 20 ms | 0 ms | 0 ms |
 | Threads | exactly 1 | 1 | not checked |
-| Background program size | 6 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.8 MiB |
+| Background program size | 5.5 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.8 MiB |
+| Window: size | 9.5 MiB | 9.0 MiB | under the limit |
+| Window: memory while open | 20 MiB | 14.4 MiB | not checked |
 
 A change that goes over a limit fails CI. "All of it" includes the
-program file itself and system libraries that other programs share. Numbers from 22 December 2026.
+program file itself and system libraries that other programs share. Numbers from 23 December 2026.
