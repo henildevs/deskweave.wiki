@@ -641,8 +641,21 @@
   "tests": 850
  },
  "71": {
-  "main": null,
-  "budget": {},
+  "main": "replaced",
+  "budget": {
+   "size": [
+    5584496,
+    5767168
+   ],
+   "rss": [
+    7000,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 71,
   "id": "04b",
   "title": "04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge",
