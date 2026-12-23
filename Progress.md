@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#57](https://github.com/henildevs/deskweave/pull/57) | What the test report found: folders, damaged files, wrong words | in work | failing |
-| [#56](https://github.com/henildevs/deskweave/pull/56) | What the first test of the Mac app found | in review | passing |
 
 ## Every step
 
