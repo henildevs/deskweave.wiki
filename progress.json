@@ -639,5 +639,15 @@
   "opened": "2026-12-23T09:30:10Z",
   "merged": "2026-12-23T09:46:24Z",
   "tests": 850
+ },
+ "71": {
+  "main": null,
+  "budget": {},
+  "number": 71,
+  "id": "04b",
+  "title": "04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge",
+  "opened": "2026-12-23T10:14:27Z",
+  "merged": "2026-12-23T10:43:00Z",
+  "tests": 871
  }
 }

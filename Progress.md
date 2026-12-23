@@ -4,15 +4,15 @@ Updated by itself on 2026-12-23 10:43 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **29** |
-| Of these, in the last 7 days | **29** |
+| Steps merged | **30** |
+| Of these, in the last 7 days | **30** |
 | Usual time from pull request to merge | **0.9 h** |
 | Roadmap | **10 of 26** done, 1 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **12 of 17** |
-| Automated tests | **850** |
+| Automated tests | **871** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -34,6 +34,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | not measured | not measured | not measured | no result yet |
 | [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |
 | [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | 7.1 MB | 0 ms | 5.5 MB | replaced |
 | [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | 7.1 MB | 0 ms | 5.5 MB | failed |
