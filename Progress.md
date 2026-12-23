@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 01:34 UTC, after every CI run.
+Updated by itself on 2026-12-23 01:47 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,12 +11,12 @@ Updated by itself on 2026-12-23 01:34 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **11 of 15** |
+| Main branch passed at the first try after a step was merged | **12 of 16** |
 | Automated tests | **737** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **7.0 MB** of 7.9 MB |
+| Memory while idle | **7.2 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
 | Size of the program | **5.5 MB** of 5.8 MB |
 
@@ -26,13 +26,15 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#49](https://github.com/henildevs/deskweave/pull/49) | README: the window is here | in work | running |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [06c: the last message of a phone, answered in the window](https://github.com/henildevs/deskweave/pull/48) | 23 Dec 01:33 | 1.9 h | 737 | not measured | not measured | not measured | no result yet |
+| [06c: the last message of a phone, answered in the window](https://github.com/henildevs/deskweave/pull/48) | 23 Dec 01:33 | 1.9 h | 737 | 7.2 MB | 0 ms | 5.5 MB | passed |
 | [06d: say it when this desktop shows no icons in the panel](https://github.com/henildevs/deskweave/pull/47) | 22 Dec 23:03 | 0.9 h | 727 | 7.0 MB | 0 ms | 5.5 MB | passed |
 | [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | 7.0 MB | 0 ms | 5.5 MB | replaced |
 | [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | 6.8 MB | 0 ms | 5.4 MB | passed |

@@ -503,8 +503,21 @@
   "tests": 727
  },
  "48": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5493624,
+    5767168
+   ],
+   "rss": [
+    7012,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 48,
   "id": "06c",
   "title": "06c: the last message of a phone, answered in the window",
