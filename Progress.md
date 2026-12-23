@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-23 13:53 UTC, after every CI run.
+Updated by itself on 2026-12-23 14:11 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#78](https://github.com/henildevs/deskweave/pull/78) | Tests: two tests no longer fail by chance | in work | failing |
+| [#80](https://github.com/henildevs/deskweave/pull/80) | 07c: plan for dragging files over the edge | in review | passing |
+| [#79](https://github.com/henildevs/deskweave/pull/79) | CI: faster tests of the window, with every check kept | in work | failing |
+| [#78](https://github.com/henildevs/deskweave/pull/78) | Tests: three tests no longer fail by chance | in work | running |
 
 ## Every step
 
