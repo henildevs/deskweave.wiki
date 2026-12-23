@@ -60,7 +60,7 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 18a | First release for Mac and Linux | installers for Linux and for both kinds of Mac, short instructions | in progress: Linux files done, Mac next |
+| 18a | First release for Mac and Linux | installers for Linux and for both kinds of Mac, short instructions | in progress: the files for Linux and Mac are done, the release itself is next |
 
 There is no paid Apple account, so a Mac warns when the downloaded app is opened for the first time.
 
