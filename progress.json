@@ -12405,5 +12405,13 @@
   "hours": 0.9,
   "lines": 92001,
   "asked": true
+ },
+ "132": {
+  "systems": {},
+  "number": 132,
+  "id": "19f2",
+  "merged": "2026-12-24T21:52:08Z",
+  "hours": 2.0,
+  "lines": 93320
  }
 }
