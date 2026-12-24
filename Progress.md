@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 06:07 UTC, after every CI run.
+Updated by itself on 2026-12-24 06:16 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#102](https://github.com/henildevs/deskweave/pull/102) | 19c1: Weave as a program of Windows: no console, a log, icon and version | in work | running |
+| [#102](https://github.com/henildevs/deskweave/pull/102) | 19c1: Weave as a program of Windows: no console, a log, icon and version | in work | passing |
 
 ## Every step
 
