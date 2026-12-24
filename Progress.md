@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 11:23 UTC, after every CI run.
+Updated by itself on 2026-12-24 12:06 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,8 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#113](https://github.com/henildevs/deskweave/pull/113) | Tests: wait for the call of the daemon, not exactly one second | in work | failing |
+| [#114](https://github.com/henildevs/deskweave/pull/114) | 19e: The clipboard on Windows, text and pictures | in work | running |
+| [#113](https://github.com/henildevs/deskweave/pull/113) | A device that Weave could not reach twice is no longer overlooked | in work | failing |
 
 ## Every step
 
