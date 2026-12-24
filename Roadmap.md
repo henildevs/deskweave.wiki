@@ -41,6 +41,7 @@ They are large, so they wait until somebody needs them. [Do you?](https://github
 | 07 | Files and folders | send, receive, drag over the edge | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/07-files.md) |
 | 08 | Messages of the phone | see them and answer | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/08-notifications.md) |
 | 18a | First release | for Mac and Linux | [0.1.0](https://github.com/henildevs/deskweave/releases/tag/v0.1.0), 24 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/18a-release.md) |
+| | Second release | back sooner after sleep, and the Mac keeps its permission after an update | [0.1.1](https://github.com/henildevs/deskweave/releases/tag/v0.1.1), 24 December 2026 | [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.1.1) |
 
 </details>
 
