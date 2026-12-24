@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 12:43 UTC, after every CI run.
+Updated by itself on 2026-12-24 12:50 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,6 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
+| [#117](https://github.com/henildevs/deskweave/pull/117) | The same text gets through again after a picture | in work | running |
 | [#116](https://github.com/henildevs/deskweave/pull/116) | 19f3: After a short break the rest of the files still arrives | in work | failing |
 | [#115](https://github.com/henildevs/deskweave/pull/115) | 19a3: Weave starts although another program uses its port | in review | running |
 | [#114](https://github.com/henildevs/deskweave/pull/114) | 19e: The clipboard on Windows, text and pictures | in work | failing |
