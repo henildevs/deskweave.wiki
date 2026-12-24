@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 01:04 UTC, after every CI run.
+Updated by itself on 2026-12-24 01:13 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -28,7 +28,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#97](https://github.com/henildevs/deskweave/pull/97) | 07c2: Drag files from GNOME over the edge | in work | running |
+| [#97](https://github.com/henildevs/deskweave/pull/97) | 07c2: Drag files from GNOME over the edge | in work | passing |
 | [#96](https://github.com/henildevs/deskweave/pull/96) | 19a2: Weave runs on Windows, without the window | in work | passing |
 
 ## Every step
