@@ -26,7 +26,9 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#111](https://github.com/henildevs/deskweave/pull/111) | 18a5: The Mac app keeps its permissions after an update | in review | none yet |
 
 ## Every step
 
