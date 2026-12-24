@@ -835,8 +835,21 @@
   "tests": 1013
  },
  "99": {
-  "main": null,
-  "budget": {},
+  "main": "failed",
+  "budget": {
+   "size": [
+    5409312,
+    5767168
+   ],
+   "rss": [
+    6936,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 99,
   "id": "18a",
   "title": "18a: The release says that it is an early version",
