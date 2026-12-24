@@ -6,7 +6,7 @@
 
 ## Are we on the road?
 
-**12 of 26 milestones are built.** Now: Windows, 6 of 16 parts. [The whole road](Roadmap)
+**12 of 26 milestones are built.** Now: Windows, 7 of 16 parts. [The whole road](Roadmap)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
@@ -75,7 +75,7 @@
 
 ## Are we growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 85,426 with tests; Libraries of others: 598 on all systems; Time to merge: 0.6 h last 10 steps" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 88,118 with tests; Libraries of others: 598 on all systems; Time to merge: 0.6 h last 10 steps" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary>What this means</summary>
 
