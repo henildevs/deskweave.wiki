@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 02:49 UTC, after every CI run.
+Updated by itself on 2026-12-24 02:57 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -11,14 +11,14 @@ Updated by itself on 2026-12-24 02:49 UTC, after every CI run.
 
 | Quality | |
 |---|---|
-| Main branch passed at the first try after a step was merged | **14 of 20** |
+| Main branch passed at the first try after a step was merged | **15 of 21** |
 | Automated tests | **1013** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
-| Memory while idle | **7.2 MB** of 7.9 MB |
+| Memory while idle | **7.0 MB** of 7.9 MB |
 | Processor time used in 30 s of idling | **0 ms** of 20 ms |
-| Size of the program | **5.6 MB** of 5.8 MB |
+| Size of the program | **5.4 MB** of 5.8 MB |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
 
@@ -34,7 +34,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
-| [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | not measured | not measured | not measured | no result yet |
+| [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | 7.0 MB | 0 ms | 5.4 MB | passed |
 | [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | passed |
 | [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | 7.2 MB | 0 ms | 5.6 MB | passed |
 | [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |

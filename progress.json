@@ -812,8 +812,21 @@
   "tests": 936
  },
  "98": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5371576,
+    5767168
+   ],
+   "rss": [
+    6880,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 98,
   "id": "19b",
   "title": "19b: Checks and budgets for Windows",
