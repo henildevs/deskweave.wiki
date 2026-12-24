@@ -68,7 +68,7 @@ There is no paid Apple account, so a Mac warns when the downloaded app is opened
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 19 | Windows | the same program on Windows 11 | the [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md) is ready; without a window it already finds and connects with Linux; it comes out after the first release |
+| 19 | Windows | the same program on Windows 11 | the [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md) is in work: the window is there, and it finds and connects with Linux; files and the icon come next, then clipboard, mouse and keyboard; not released yet |
 | 11 | Screen sharing | see and control the other computer, in your own network | later |
 | 15 | Three or more devices | a whole desk of computers | later |
 

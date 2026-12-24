@@ -21,7 +21,7 @@ flowchart LR
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
 flowchart TB
     LX["Linux computer<br/>deskweaved"]
-    MAC["Intel Mac<br/>deskweaved"]
+    MAC["Mac<br/>deskweaved"]
     PH["Android phone<br/>KDE Connect app"]
     LX <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764<br/>plus deskweave.* packets"| MAC
     LX -.->|"fast input lane (04)<br/>UDP, AES-256-GCM<br/>keys from the TLS exporter"| MAC
@@ -307,13 +307,13 @@ A paired device may do nothing until you allow it. CI enforces these limits on e
 
 | Measured in CI | Limit | Linux | Intel Mac |
 |---|---|---|---|
-| Memory while idle, all of it | 7.5 MiB on Linux, 8 MiB on Mac | 5.7 MiB | 3.8 MiB |
-| Memory while idle, only its own | 1 MiB | 0.4 MiB | not checked |
+| Memory while idle, all of it | 7.5 MiB on Linux, 8 MiB on Mac | 6.8 MiB | 3.8 MiB |
+| Memory while idle, only its own | 1 MiB | 0.5 MiB | not checked |
 | CPU used over 30 s idle | 20 ms | 0 ms | 0 ms |
 | Threads | exactly 1 | 1 | not checked |
-| Background program size | 5.5 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.8 MiB |
-| Window: size | 9.5 MiB | 9.0 MiB | under the limit |
-| Window: memory while open | 20 MiB | 14.4 MiB | not checked |
+| Background program size | 5.5 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.5 MiB |
+| Window: size | 9.5 MiB | 9.1 MiB | under the limit |
+| Window: memory while open | 20 MiB | 14.2 MiB | not checked |
 
 A change that goes over a limit fails CI. "All of it" includes the
-program file itself and system libraries that other programs share. Numbers from 23 December 2026.
+program file itself and system libraries that other programs share. Numbers of version 0.1.0, from 24 December 2026.
