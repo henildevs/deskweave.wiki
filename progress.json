@@ -858,8 +858,21 @@
   "tests": 1035
  },
  "105": {
-  "main": null,
-  "budget": {},
+  "main": "passed",
+  "budget": {
+   "size": [
+    5417648,
+    5767168
+   ],
+   "rss": [
+    7000,
+    7680
+   ],
+   "cpu": [
+    0,
+    20
+   ]
+  },
   "number": 105,
   "id": "02e",
   "title": "02e: A lost device is called more than once",
