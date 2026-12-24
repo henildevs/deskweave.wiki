@@ -50,7 +50,7 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | Linux and the Mac control each other; on GNOME a held window, marked text or scroll bar stays at home; tests by hand are next |
+| 04 | Mouse and keyboard | one mouse and keyboard across computers; replaces Deskflow | Linux and the Mac control each other; on GNOME a held window, marked text or scroll bar stays at home; there Weave asks less often for permission, and the mouse comes home when a part of the desktop crashes; tests by hand are next |
 | 05 | X11 capture | X11 machines can control others | done, as part of 04 |
 | 05c | A choice for each device | you decide what each computer or phone may do; you only see what fits | done |
 | 06 | Window, icon, autostart | usable every day | all parts are in; tests by hand are next |
