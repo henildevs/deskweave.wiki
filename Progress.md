@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#101](https://github.com/henildevs/deskweave/pull/101) | 19d0: The icons part of the daemon in one file | in work | running |
-| [#100](https://github.com/henildevs/deskweave/pull/100) | After 0.1.0: the way to the installation, and rules that keep the code simple | in review | passing |
 
 ## Every step
 
