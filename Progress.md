@@ -21,68 +21,41 @@
 
 ## Are we still light?
 
-**Size**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-size-dark.svg"><img alt="Linux: 15.5 MB everything, 5.4 MB background; Mac: 9.0 MB everything, 2.7 MB background; Windows: 8.8 MB everything, 2.5 MB background" src="images/progress-size-light.svg" width="100%"></picture>
-
-**Memory**
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-memory-dark.svg"><img alt="Linux: 22.2 MB app open, 7.2 MB app closed; Mac: 21.3 MB app open, 4.1 MB app closed; Windows: 38.4 MB app open, 12.8 MB app closed" src="images/progress-memory-light.svg" width="100%"></picture>
-
-<details><summary>All 26 measurements on Linux</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-linux-dark.svg"><img alt="App: processor time in 10 s, at rest: 0 ms of 20 ms; App: processor time in 10 s, sending files: 30 ms of 200 ms; App: processor time to start: 30 ms of 200 ms; App: wakeups over 10 s, at rest: 0 of 5; Memory, a connected computer may control this one: 7.3 MB of 7.9 MB; Memory, app: 15.0 MB of 21.0 MB; Memory, at rest: 7.2 MB of 7.9 MB; Memory, clipboard for a device that is away: 7.2 MB of 7.9 MB; Memory, files for a device that is away: 7.5 MB of 7.9 MB; Memory, notifications of a device that is away: 7.2 MB of 7.9 MB; Memory, this one may control a connected neighbour, pointer at home: 7.3 MB of 7.9 MB; Own memory, a connected computer may control this one: 627 KB of 1.0 MB; Own memory, at rest: 537 KB of 1.0 MB; Own memory, clipboard for a device that is away: 565 KB of 1.0 MB; Own memory, files for a device that is away: 569 KB of 1.0 MB; Own memory, notifications of a device that is away: 541 KB of 1.0 MB; Own memory, this one may control a connected neighbour, pointer at home: 639 KB of 1.0 MB; Processor time in 30 s, a connected computer may control this one: 0 ms of 20 ms; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Processor time in 30 s, this one may control a connected neighbour, pointer at home: 0 ms of 20 ms; Size, app: 9.6 MB of 10.0 MB; Size, background part: 5.4 MB of 5.8 MB; Size, command: 444 KB of 2.6 MB" src="images/progress-every-linux-light.svg" width="100%"></picture>
-
-</details>
-
-<details><summary>All 12 measurements on Mac</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-mac-dark.svg"><img alt="Memory, app: 17.1 MB of 18.9 MB; Memory, at rest: 4.1 MB of 8.4 MB; Memory, clipboard for a device that is away: 4.3 MB of 8.4 MB; Memory, files for a device that is away: 4.2 MB of 8.4 MB; Memory, notifications of a device that is away: 4.1 MB of 8.4 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Size, app: 6.0 MB of 10.0 MB; Size, background part: 2.7 MB of 4.2 MB; Size, command: 420 KB of 2.6 MB" src="images/progress-every-mac-light.svg" width="100%"></picture>
-
-</details>
-
-<details><summary>All 20 measurements on Windows</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-windows-dark.svg"><img alt="App: processor time in 30 s, at rest: 0 ms of 35 ms; App: time to start, with the daemon: 60 ms of 250 ms; App: time until it shows: 40 ms of 250 ms; Memory, app: 25.7 MB of 28.3 MB; Memory, at rest: 12.8 MB of 13.6 MB; Memory, clipboard for a device that is away: 10.5 MB of 11.7 MB; Memory, files for a device that is away: 12.3 MB of 13.2 MB; Memory, icon off: 8.5 MB of 10.5 MB; Own memory, app: 7.1 MB of 7.9 MB; Own memory, at rest: 2.3 MB of 2.5 MB; Own memory, clipboard for a device that is away: 2.0 MB of 2.2 MB; Own memory, files for a device that is away: 2.1 MB of 2.4 MB; Own memory, icon off: 1.5 MB of 2.1 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, icon off: 0 ms of 20 ms; Size, app: 5.9 MB of 6.3 MB; Size, background part: 2.5 MB of 2.5 MB; Size, command: 318 KB of 328 KB" src="images/progress-every-windows-light.svg" width="100%"></picture>
-
-</details>
-
-<details><summary>How this is measured</summary>
-
-- By the checks of each step, on fresh computers at GitHub, not on computers that people use. The Mac there has an Intel chip.
-- "Background" is the part that always runs. "Everything" is that, the app and the command.
-- "App open" adds two measurements, the background part and the app. Pages that both share count twice.
-- Each system counts memory in its own way. Compare a system with its own past, not with the others.
-- Processor time comes in small steps, on Linux 10 ms. 0 ms means less than one of them.
-- A change over a limit does not go in. We have raised limits when a feature was worth it; that is a decision, never an accident.
-- The newest logs, for people with an account at GitHub: [Linux](https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638483), [Mac](https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638384), [Windows](https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638523).
-
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-weight-dark.svg"><img alt="Size, everything: Linux 15.5 MB, Mac 9.0 MB, Windows 8.8 MB; Size, background: Linux 5.4 MB, Mac 2.7 MB, Windows 2.5 MB; Memory, app open: Linux 22.2 MB, Mac 21.3 MB, Windows 38.4 MB; Memory, app closed: Linux 7.2 MB, Mac 4.1 MB, Windows 12.8 MB" src="images/progress-weight-light.svg" width="100%"></picture>
 
 ## Does it still work?
 
-**Tests that ran and passed**
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-tests-dark.svg"><img alt="Tests that ran and passed: Linux 1,034, Mac 829, Windows 659" src="images/progress-tests-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-tests-dark.svg"><img alt="Linux: 1,034 passed; Mac: 829 passed; Windows: 659 passed" src="images/progress-tests-light.svg" width="100%"></picture>
+## Growing too fast?
 
-<details><summary>How this is counted</summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 88,118, Changes: 105, Time to merge: 0.6 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
-- Different tests that really ran on that system, read from the logs. A change goes in only if all of them pass.
-- A log can lose pieces. So two runs are read, and the larger number is taken.
-- Tests cannot replace people: real mice, screens and networks are tried by hand.
+<details><summary><b>Every measurement</b></summary>
+
+**Linux, 26 measurements**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-linux-dark.svg"><img alt="App: processor time in 10 s, at rest: 0 ms of 20 ms; App: processor time in 10 s, sending files: 30 ms of 200 ms; App: processor time to start: 30 ms of 200 ms; App: wakeups over 10 s, at rest: 0 of 5; Memory, a connected computer may control this one: 7.3 MB of 7.9 MB; Memory, app: 15.0 MB of 21.0 MB; Memory, at rest: 7.2 MB of 7.9 MB; Memory, clipboard for a device that is away: 7.2 MB of 7.9 MB; Memory, files for a device that is away: 7.5 MB of 7.9 MB; Memory, notifications of a device that is away: 7.2 MB of 7.9 MB; Memory, this one may control a connected neighbour, pointer at home: 7.3 MB of 7.9 MB; Own memory, a connected computer may control this one: 627 KB of 1.0 MB; Own memory, at rest: 537 KB of 1.0 MB; Own memory, clipboard for a device that is away: 565 KB of 1.0 MB; Own memory, files for a device that is away: 569 KB of 1.0 MB; Own memory, notifications of a device that is away: 541 KB of 1.0 MB; Own memory, this one may control a connected neighbour, pointer at home: 639 KB of 1.0 MB; Processor time in 30 s, a connected computer may control this one: 0 ms of 20 ms; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Processor time in 30 s, this one may control a connected neighbour, pointer at home: 0 ms of 20 ms; Size, app: 9.6 MB of 10.0 MB; Size, background part: 5.4 MB of 5.8 MB; Size, command: 444 KB of 2.6 MB" src="images/progress-every-linux-light.svg" width="100%"></picture>
+
+**Mac, 12 measurements**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-mac-dark.svg"><img alt="Memory, app: 17.1 MB of 18.9 MB; Memory, at rest: 4.1 MB of 8.4 MB; Memory, clipboard for a device that is away: 4.3 MB of 8.4 MB; Memory, files for a device that is away: 4.2 MB of 8.4 MB; Memory, notifications of a device that is away: 4.1 MB of 8.4 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Size, app: 6.0 MB of 10.0 MB; Size, background part: 2.7 MB of 4.2 MB; Size, command: 420 KB of 2.6 MB" src="images/progress-every-mac-light.svg" width="100%"></picture>
+
+**Windows, 20 measurements**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-windows-dark.svg"><img alt="App: processor time in 30 s, at rest: 0 ms of 35 ms; App: time to start, with the daemon: 60 ms of 250 ms; App: time until it shows: 40 ms of 250 ms; Memory, app: 25.7 MB of 28.3 MB; Memory, at rest: 12.8 MB of 13.6 MB; Memory, clipboard for a device that is away: 10.5 MB of 11.7 MB; Memory, files for a device that is away: 12.3 MB of 13.2 MB; Memory, icon off: 8.5 MB of 10.5 MB; Own memory, app: 7.1 MB of 7.9 MB; Own memory, at rest: 2.3 MB of 2.5 MB; Own memory, clipboard for a device that is away: 2.0 MB of 2.2 MB; Own memory, files for a device that is away: 2.1 MB of 2.4 MB; Own memory, icon off: 1.5 MB of 2.1 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, icon off: 0 ms of 20 ms; Size, app: 5.9 MB of 6.3 MB; Size, background part: 2.5 MB of 2.5 MB; Size, command: 318 KB of 328 KB" src="images/progress-every-windows-light.svg" width="100%"></picture>
+
 
 </details>
+<details><summary><b>Can I trust these numbers?</b></summary>
 
-## Are we growing too fast?
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 88,118 with tests; Libraries of others: 598 on all systems; Time to merge: 0.6 h last 10 steps" src="images/progress-grows-light.svg" width="100%"></picture>
-
-<details><summary>What this means</summary>
-
-- More code and more libraries mean more to look after. If they grow without a new feature, something is wrong.
-- The lines include tests, comments and empty lines. The libraries include those that are only used to build or to test.
-- The time is the median from the opened to the merged pull request.
-- The files of 0.1.1 were downloaded 0 times, our own trials included.
+- **Nobody types them in.** A script reads them from the logs of our checks and from GitHub. See for yourself: [Linux](https://github.com/henildevs/deskweave/actions/runs/51624261521), [Mac](https://github.com/henildevs/deskweave/actions/runs/51624261521), [Windows](https://github.com/henildevs/deskweave/actions/runs/51624261521) (needs a GitHub account).
+- **On your computer they can differ.** We measure on fresh computers at GitHub. The Mac there has an Intel chip.
+- **On a Mac the installed app takes about twice as much.** It holds two versions, for Intel and for Apple chips. We measure one.
+- **Do not compare the memory of two systems.** Each counts it in its own way. With the app open, two measurements are added, and what both parts share counts twice.
+- **Small print of the measurements.** 0 ms means less than one step of the clock, on Linux 10 ms. "Own memory" leaves out the program file and what is shared with others. On Windows, "Files on" and "Clipboard on" are measured without the icon. In the charts each change takes the same width; under "Every measurement" it is real time.
+- **Tests cannot replace people.** Real mice, screens and networks are tried by hand.
+- **Downloads of 0.1.1:** 0, our own trials included.
 
 </details>
 

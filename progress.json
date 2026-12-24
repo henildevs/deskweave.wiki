@@ -59,8 +59,7 @@
   },
   "asked": true,
   "hours": 0.4,
-  "lines": 1294,
-  "libraries": 40
+  "lines": 1294
  },
  "4": {
   "number": 4,
@@ -122,8 +121,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 6981,
-  "libraries": 103
+  "lines": 6981
  },
  "6": {
   "number": 6,
@@ -185,8 +183,7 @@
   },
   "asked": true,
   "hours": 0.6,
-  "lines": 8960,
-  "libraries": 105
+  "lines": 8960
  },
  "8": {
   "number": 8,
@@ -248,8 +245,7 @@
   },
   "asked": true,
   "hours": 0.3,
-  "lines": 8960,
-  "libraries": 105
+  "lines": 8960
  },
  "10": {
   "number": 10,
@@ -321,8 +317,7 @@
   },
   "asked": true,
   "hours": 1.8,
-  "lines": 12498,
-  "libraries": 122
+  "lines": 12498
  },
  "12": {
   "number": 12,
@@ -394,8 +389,7 @@
   },
   "asked": true,
   "hours": 1.3,
-  "lines": 15918,
-  "libraries": 124
+  "lines": 15918
  },
  "14": {
   "number": 14,
@@ -487,8 +481,7 @@
   },
   "asked": true,
   "hours": 2.4,
-  "lines": 20499,
-  "libraries": 206
+  "lines": 20499
  },
  "18": {
   "number": 18,
@@ -599,8 +592,7 @@
   },
   "asked": true,
   "hours": 0.6,
-  "lines": 20929,
-  "libraries": 206
+  "lines": 20929
  },
  "19": {
   "number": 19,
@@ -711,8 +703,7 @@
   },
   "asked": true,
   "hours": 0.9,
-  "lines": 22217,
-  "libraries": 206
+  "lines": 22217
  },
  "23": {
   "number": 23,
@@ -848,8 +839,7 @@
   },
   "asked": true,
   "hours": 0.6,
-  "lines": 25108,
-  "libraries": 206
+  "lines": 25108
  },
  "26": {
   "number": 26,
@@ -1000,8 +990,7 @@
   },
   "asked": true,
   "hours": 0.1,
-  "lines": 31136,
-  "libraries": 208
+  "lines": 31136
  },
  "28": {
   "number": 28,
@@ -1152,8 +1141,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 33156,
-  "libraries": 208
+  "lines": 33156
  },
  "27": {
   "number": 27,
@@ -1329,8 +1317,7 @@
   },
   "asked": true,
   "hours": 0.7,
-  "lines": 34976,
-  "libraries": 208
+  "lines": 34976
  },
  "30": {
   "number": 30,
@@ -1506,8 +1493,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 35284,
-  "libraries": 208
+  "lines": 35284
  },
  "32": {
   "number": 32,
@@ -1683,8 +1669,7 @@
   },
   "asked": true,
   "hours": 2.0,
-  "lines": 38495,
-  "libraries": 208
+  "lines": 38495
  },
  "37": {
   "number": 37,
@@ -1860,8 +1845,7 @@
   },
   "asked": true,
   "hours": 2.3,
-  "lines": 41126,
-  "libraries": 208
+  "lines": 41126
  },
  "39": {
   "number": 39,
@@ -2037,8 +2021,7 @@
   },
   "asked": true,
   "hours": 0.2,
-  "lines": 41817,
-  "libraries": 208
+  "lines": 41817
  },
  "40": {
   "number": 40,
@@ -2214,8 +2197,7 @@
   },
   "asked": true,
   "hours": 1.1,
-  "lines": 43311,
-  "libraries": 208
+  "lines": 43311
  },
  "43": {
   "number": 43,
@@ -2391,8 +2373,7 @@
   },
   "asked": true,
   "hours": 0.8,
-  "lines": 44613,
-  "libraries": 208
+  "lines": 44613
  },
  "44": {
   "number": 44,
@@ -2568,8 +2549,7 @@
   },
   "asked": true,
   "hours": 1.0,
-  "lines": 45238,
-  "libraries": 208
+  "lines": 45238
  },
  "41": {
   "number": 41,
@@ -2782,8 +2762,7 @@
   },
   "asked": true,
   "hours": 3.4,
-  "lines": 49391,
-  "libraries": 593
+  "lines": 49391
  },
  "46": {
   "number": 46,
@@ -2996,8 +2975,7 @@
   },
   "asked": true,
   "hours": 2.1,
-  "lines": 57121,
-  "libraries": 593
+  "lines": 57121
  },
  "47": {
   "number": 47,
@@ -3210,8 +3188,7 @@
   },
   "asked": true,
   "hours": 0.9,
-  "lines": 57247,
-  "libraries": 593
+  "lines": 57247
  },
  "48": {
   "number": 48,
@@ -3424,8 +3401,7 @@
   },
   "asked": true,
   "hours": 1.9,
-  "lines": 57939,
-  "libraries": 593
+  "lines": 57939
  },
  "55": {
   "number": 55,
@@ -3638,8 +3614,7 @@
   },
   "asked": true,
   "hours": 1.2,
-  "lines": 59451,
-  "libraries": 593
+  "lines": 59451
  },
  "62": {
   "number": 62,
@@ -3852,8 +3827,7 @@
   },
   "asked": true,
   "hours": 1.3,
-  "lines": 62528,
-  "libraries": 593
+  "lines": 62528
  },
  "65": {
   "number": 65,
@@ -4066,8 +4040,7 @@
   },
   "asked": true,
   "hours": 1.3,
-  "lines": 63355,
-  "libraries": 593
+  "lines": 63355
  },
  "68": {
   "number": 68,
@@ -4280,8 +4253,7 @@
   },
   "asked": true,
   "hours": 1.5,
-  "lines": 66414,
-  "libraries": 593
+  "lines": 66414
  },
  "70": {
   "number": 70,
@@ -4494,8 +4466,7 @@
   },
   "asked": true,
   "hours": 0.3,
-  "lines": 66466,
-  "libraries": 593
+  "lines": 66466
  },
  "71": {
   "number": 71,
@@ -4713,8 +4684,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 67557,
-  "libraries": 593
+  "lines": 67557
  },
  "73": {
   "number": 73,
@@ -4769,8 +4739,7 @@
   },
   "asked": true,
   "hours": 0.2,
-  "lines": 67557,
-  "libraries": 593
+  "lines": 67557
  },
  "74": {
   "number": 74,
@@ -4988,8 +4957,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 69348,
-  "libraries": 593
+  "lines": 69348
  },
  "75": {
   "systems": {
@@ -5207,8 +5175,7 @@
   "id": "18a1",
   "merged": "2026-12-23T11:47:45Z",
   "hours": 0.3,
-  "lines": 69568,
-  "libraries": 593
+  "lines": 69568
  },
  "72": {
   "number": 72,
@@ -5426,8 +5393,7 @@
   },
   "asked": true,
   "hours": 1.7,
-  "lines": 70025,
-  "libraries": 593
+  "lines": 70025
  },
  "76": {
   "number": 76,
@@ -5645,8 +5611,7 @@
   },
   "asked": true,
   "hours": 0.5,
-  "lines": 70146,
-  "libraries": 593
+  "lines": 70146
  },
  "77": {
   "systems": {
@@ -5864,8 +5829,7 @@
   "id": "18a2",
   "merged": "2026-12-23T13:16:57Z",
   "hours": 0.8,
-  "lines": 70206,
-  "libraries": 593
+  "lines": 70206
  },
  "80": {
   "number": 80,
@@ -5882,8 +5846,7 @@
   },
   "asked": true,
   "hours": 0.1,
-  "lines": 70206,
-  "libraries": 593
+  "lines": 70206
  },
  "81": {
   "systems": {
@@ -6101,8 +6064,7 @@
   "id": "18a3",
   "merged": "2026-12-23T15:26:15Z",
   "hours": 0.2,
-  "lines": 70329,
-  "libraries": 594
+  "lines": 70329
  },
  "82": {
   "systems": {
@@ -6320,8 +6282,7 @@
   "id": "18a4",
   "merged": "2026-12-23T16:08:06Z",
   "hours": 0.3,
-  "lines": 70329,
-  "libraries": 594
+  "lines": 70329
  },
  "85": {
   "number": 85,
@@ -6539,8 +6500,7 @@
   },
   "asked": true,
   "hours": 1.2,
-  "lines": 70439,
-  "libraries": 594
+  "lines": 70439
  },
  "84": {
   "systems": {
@@ -6758,8 +6718,7 @@
   "id": "07c1",
   "merged": "2026-12-23T18:45:44Z",
   "hours": 2.3,
-  "lines": 72775,
-  "libraries": 594
+  "lines": 72775
  },
  "89": {
   "number": 89,
@@ -6825,8 +6784,7 @@
   },
   "asked": true,
   "hours": 0.7,
-  "lines": 73002,
-  "libraries": 594
+  "lines": 73002
  },
  "87": {
   "systems": {
@@ -7034,8 +6992,7 @@
   "id": "07c3",
   "merged": "2026-12-23T22:07:01Z",
   "hours": 2.3,
-  "lines": 74420,
-  "libraries": 594
+  "lines": 74420
  },
  "88": {
   "systems": {
@@ -7253,8 +7210,7 @@
   "id": "04e1",
   "merged": "2026-12-23T22:27:20Z",
   "hours": 2.2,
-  "lines": 75091,
-  "libraries": 594
+  "lines": 75091
  },
  "94": {
   "systems": {
@@ -7472,8 +7428,7 @@
   "id": "19a1",
   "merged": "2026-12-23T23:52:42Z",
   "hours": 0.8,
-  "lines": 75928,
-  "libraries": 594
+  "lines": 75928
  },
  "93": {
   "systems": {
@@ -7691,8 +7646,7 @@
   "id": "04e2",
   "merged": "2026-12-24T00:38:03Z",
   "hours": 1.7,
-  "lines": 77726,
-  "libraries": 594
+  "lines": 77726
  },
  "96": {
   "systems": {
@@ -7910,8 +7864,7 @@
   "id": "19a2",
   "merged": "2026-12-24T01:59:25Z",
   "hours": 1.2,
-  "lines": 78610,
-  "libraries": 594
+  "lines": 78610
  },
  "98": {
   "number": 98,
@@ -8162,8 +8115,7 @@
   },
   "asked": true,
   "hours": 0.3,
-  "lines": 78612,
-  "libraries": 594
+  "lines": 78612
  },
  "97": {
   "systems": {
@@ -8414,8 +8366,7 @@
   "id": "07c2",
   "merged": "2026-12-24T03:17:31Z",
   "hours": 2.3,
-  "lines": 80348,
-  "libraries": 594
+  "lines": 80348
  },
  "99": {
   "number": 99,
@@ -8666,8 +8617,7 @@
   },
   "asked": true,
   "hours": 0.0,
-  "lines": 80348,
-  "libraries": 594
+  "lines": 80348
  },
  "101": {
   "systems": {
@@ -8908,8 +8858,7 @@
   "id": "19d0",
   "merged": "2026-12-24T05:48:13Z",
   "hours": 0.4,
-  "lines": 80329,
-  "libraries": 594
+  "lines": 80329
  },
  "102": {
   "systems": {
@@ -9160,8 +9109,7 @@
   "id": "19c1",
   "merged": "2026-12-24T06:17:17Z",
   "hours": 0.7,
-  "lines": 80622,
-  "libraries": 598
+  "lines": 80622
  },
  "103": {
   "systems": {
@@ -9412,8 +9360,7 @@
   "id": "19d1",
   "merged": "2026-12-24T06:39:15Z",
   "hours": 0.4,
-  "lines": 80693,
-  "libraries": 598
+  "lines": 80693
  },
  "104": {
   "systems": {
@@ -9690,8 +9637,7 @@
   "id": "19c2",
   "merged": "2026-12-24T07:17:01Z",
   "hours": 0.6,
-  "lines": 81779,
-  "libraries": 598
+  "lines": 81779
  },
  "105": {
   "number": 105,
@@ -9958,8 +9904,7 @@
   },
   "asked": true,
   "hours": 0.6,
-  "lines": 81891,
-  "libraries": 598
+  "lines": 81891
  },
  "106": {
   "systems": {
@@ -10251,8 +10196,7 @@
   "id": "19f1",
   "merged": "2026-12-24T08:16:15Z",
   "hours": 0.5,
-  "lines": 82874,
-  "libraries": 598
+  "lines": 82874
  },
  "108": {
   "systems": {
@@ -10559,8 +10503,7 @@
   "id": "19d2",
   "merged": "2026-12-24T09:20:17Z",
   "hours": 0.9,
-  "lines": 85137,
-  "libraries": 598
+  "lines": 85137
  },
  "111": {
   "systems": {
@@ -10866,8 +10809,7 @@
   "id": "18a5",
   "merged": "2026-12-24T10:26:13Z",
   "hours": 0.1,
-  "lines": 85137,
-  "libraries": 598
+  "lines": 85137
  },
  "115": {
   "systems": {
@@ -11174,8 +11116,7 @@
   "id": "19a3",
   "merged": "2026-12-24T13:01:09Z",
   "hours": 0.9,
-  "lines": 84767,
-  "libraries": 598
+  "lines": 84767
  },
  "116": {
   "systems": {
@@ -11482,8 +11423,7 @@
   "id": "19f3",
   "merged": "2026-12-24T14:04:24Z",
   "hours": 1.7,
-  "lines": 85426,
-  "libraries": 598
+  "lines": 85426
  },
  "114": {
   "systems": {
@@ -11805,7 +11745,6 @@
   "merged": "2026-12-24T16:24:34Z",
   "hours": 4.6,
   "lines": 88118,
-  "libraries": 598,
   "asked": true
  }
 }
