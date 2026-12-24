@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 06:17 UTC, after every CI run.
+Updated by itself on 2026-12-24 06:39 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -26,7 +26,10 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#104](https://github.com/henildevs/deskweave/pull/104) | 19c2: The window on Windows | in review | running |
+| [#103](https://github.com/henildevs/deskweave/pull/103) | 19d1: Menu and picture of the icon for more than one system | in review | passing |
 
 ## Every step
 
