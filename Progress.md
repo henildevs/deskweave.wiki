@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 09:14 UTC, after every CI run.
+Updated by itself on 2026-12-24 09:20 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -26,9 +26,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#108](https://github.com/henildevs/deskweave/pull/108) | 19d2: Windows: icon beside the clock, start at login, and connecting again after sleep | in review | passing |
+Nothing is open.
 
 ## Every step
 
