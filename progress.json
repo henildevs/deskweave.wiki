@@ -12407,11 +12407,340 @@
   "asked": true
  },
  "132": {
-  "systems": {},
+  "systems": {
+   "Linux": {
+    "rows": {
+     "Size, app": [
+      9598904,
+      9961472,
+      "bytes"
+     ],
+     "Memory, app": [
+      14639,
+      20480,
+      "KiB"
+     ],
+     "App: processor time to start": [
+      40,
+      200,
+      "ms"
+     ],
+     "App: processor time in 10 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "App: wakeups over 10 s, at rest": [
+      0,
+      5,
+      ""
+     ],
+     "App: processor time in 10 s, sending files": [
+      40,
+      200,
+      "ms"
+     ],
+     "Size, background part": [
+      5440584,
+      5767168,
+      "bytes"
+     ],
+     "Size, command": [
+      443760,
+      2621440,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      6992,
+      7680,
+      "KiB"
+     ],
+     "Own memory, at rest": [
+      528,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      7212,
+      7680,
+      "KiB"
+     ],
+     "Own memory, clipboard for a device that is away": [
+      548,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      7228,
+      7680,
+      "KiB"
+     ],
+     "Own memory, files for a device that is away": [
+      552,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, notifications of a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, notifications of a device that is away": [
+      7048,
+      7680,
+      "KiB"
+     ],
+     "Own memory, notifications of a device that is away": [
+      528,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, a connected computer may control this one": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, a connected computer may control this one": [
+      7288,
+      7680,
+      "KiB"
+     ],
+     "Own memory, a connected computer may control this one": [
+      612,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, this one may control a connected neighbour, pointer at home": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, this one may control a connected neighbour, pointer at home": [
+      7332,
+      7680,
+      "KiB"
+     ],
+     "Own memory, this one may control a connected neighbour, pointer at home": [
+      616,
+      1024,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "service": 857,
+     "app": 199
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51673406972/job/159731176887"
+   },
+   "Mac": {
+    "rows": {
+     "Size, background part": [
+      2669056,
+      4194304,
+      "bytes"
+     ],
+     "Size, command": [
+      420432,
+      2621440,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      3992,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      4200,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      4080,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, notifications of a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, notifications of a device that is away": [
+      4008,
+      8192,
+      "KiB"
+     ],
+     "Size, app": [
+      5967632,
+      9961472,
+      "bytes"
+     ],
+     "Memory, app": [
+      16844,
+      18432,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "service": 660,
+     "app": 189
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51673406972/job/159731176702"
+   },
+   "Windows": {
+    "rows": {
+     "Size, app": [
+      5949440,
+      6291456,
+      "bytes"
+     ],
+     "App: time until it shows": [
+      38,
+      250,
+      "ms"
+     ],
+     "App: processor time in 30 s, at rest": [
+      0,
+      35,
+      "ms"
+     ],
+     "Memory, app": [
+      25040,
+      27648,
+      "KiB"
+     ],
+     "Own memory, app": [
+      6904,
+      7680,
+      "KiB"
+     ],
+     "Size, background part": [
+      2700288,
+      2719744,
+      "bytes"
+     ],
+     "Size, command": [
+      318464,
+      327680,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      12612,
+      13312,
+      "KiB"
+     ],
+     "Own memory, at rest": [
+      2180,
+      2432,
+      "KiB"
+     ],
+     "Processor time in 30 s, icon off": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, icon off": [
+      8464,
+      10240,
+      "KiB"
+     ],
+     "Own memory, icon off": [
+      1460,
+      2048,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      12196,
+      12928,
+      "KiB"
+     ],
+     "Own memory, files for a device that is away": [
+      2168,
+      2304,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      10468,
+      11392,
+      "KiB"
+     ],
+     "Own memory, clipboard for a device that is away": [
+      1944,
+      2176,
+      "KiB"
+     ],
+     "Processor time in 30 s, be controlled by a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, be controlled by a device that is away": [
+      9712,
+      10624,
+      "KiB"
+     ],
+     "Own memory, be controlled by a device that is away": [
+      1792,
+      2048,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "app": 191,
+     "service": 697
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51673406972/job/159731176898"
+   }
+  },
   "number": 132,
   "id": "19f2",
   "merged": "2026-12-24T21:52:08Z",
   "hours": 2.0,
-  "lines": 93320
+  "lines": 93320,
+  "asked": true
  }
 }
