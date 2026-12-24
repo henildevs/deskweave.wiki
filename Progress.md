@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#117](https://github.com/henildevs/deskweave/pull/117) | The same text gets through again after a picture | in review | running |
-| [#116](https://github.com/henildevs/deskweave/pull/116) | 19f3: After a short break the rest of the files still arrives | in review | passing |
 | [#114](https://github.com/henildevs/deskweave/pull/114) | 19e: The clipboard on Windows, text and pictures | in work | failing |
 
 ## Every step
