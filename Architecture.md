@@ -1,24 +1,19 @@
-Every part below is marked by how far it has got. Numbers in brackets are
-[Roadmap](Roadmap) milestones. The source of truth is
-[`docs/architecture.md`](https://github.com/henildevs/deskweave/blob/main/docs/architecture.md)
-and [`docs/protocol.md`](https://github.com/henildevs/deskweave/blob/main/docs/protocol.md).
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/works-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/works-light.svg" width="100%" alt="How it works"></picture>
+
+- **Direct.** Your devices talk to each other in your own network. No account, no server.
+- **Private.** What your devices send each other is encrypted, and only those that you connected may do anything.
+- **Light.** One small program waits, and sleeps until something happens. It needs about 7 MB of memory; [TwinDesk](https://github.com/InukaAsith/TwinDesk) names 150 MB in its README. [The numbers](Progress)
+
+In the drawings, a dashed edge means: planned, not built yet. An orange edge shows what the drawing is about.
+
+## All devices speak one language
+
+It is the protocol of KDE Connect. So your phone needs no app of ours.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
-flowchart LR
-    B["built<br/>merged"] ~~~ P["proposed<br/>later milestones"]
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
-    class P proposed
-```
-
-## Every device speaks KDE Connect protocol 8
-
-```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     LX["Linux computer<br/>deskweaved"]
     MAC["Mac<br/>deskweaved"]
@@ -30,11 +25,11 @@ flowchart TB
     LX -.->|"payloads (07): TCP 1739-1764<br/>ADB and scrcpy-server (10)"| PH
     DISC[["Discovery on the local network<br/>UDP 1716 broadcast<br/>mDNS _kdeconnect._udp, port 5353"]]
     PH ~~~ DISC
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class LX,MAC focus
 ```
 
@@ -42,10 +37,16 @@ The phone runs the unchanged KDE Connect app. Computers add their own `deskweave
 which other KDE Connect clients ignore. Dotted arrows are proposed. The Mac links work the same
 way as the Linux ones; the diagram draws them once.
 
-## One small process stays on; heavy parts start only when needed
+</details>
+
+## A small part stays on
+
+The window is a program of its own, and runs only while you look at it.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     subgraph PC["One computer, one user"]
         CLI["deskweave<br/>command line"]
@@ -62,21 +63,27 @@ flowchart TB
     NET(["other devices"])
     DW <==> NET
     MD -.-> NET
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class DW focus
     class MD proposed
 ```
 
 Slint, wgpu, codecs and WebRTC are never linked into `deskweaved`.
 
-## Inside deskweaved: small modules on one thread
+</details>
+
+## Inside the small part
+
+It finds devices, connects them, and lets only the allowed ones through to the features.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     subgraph FIND["find devices"]
         direction LR
@@ -95,21 +102,27 @@ flowchart TB
     FIND --> CONN
     CONN --- HELP
     CONN -->|"paired links only"| FEAT
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class TLS focus
 ```
 
 Module names match the files in [`crates/`](https://github.com/henildevs/deskweave/tree/main/crates).
 The TLS layer is our own because `kdeconnect-proto` accepts any handshake signature.
 
-## A connection is checked before it is used
+</details>
+
+## Every connection is checked
+
+Both sides prove who they are before anything else is said.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 sequenceDiagram
     participant A as Opener (TCP client)
     participant B as Acceptor (TCP server)
@@ -118,7 +131,7 @@ sequenceDiagram
     Note over B: rate limit by address
     A->>B: plain-text identity with targetDeviceId
     Note over B: within 1 s, at most 8192 bytes<br/>target is us, protocol 8<br/>rate limit by device ID
-    rect rgb(221, 244, 255)
+    rect rgb(242, 243, 238)
     Note over A,B: TLS with roles swapped: the opener is the TLS server
     B->>A: TLS handshake, 5 s limit
     A->>B: encrypted identity
@@ -131,10 +144,16 @@ sequenceDiagram
 
 Built in 02. A failed check closes the connection and logs why.
 
-## Pairing needs a request, an accept and a matching code
+</details>
+
+## Connecting needs two people to say yes
+
+Or one person at both computers. The code shows that nobody sits in between.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 stateDiagram-v2
     [*] --> NotPaired
     NotPaired --> Requested: we send pair with timestamp
@@ -154,16 +173,22 @@ stateDiagram-v2
         Both screens show the same
         8-character code while pairing.
     end note
-    classDef focus stroke:#0969DA,stroke-width:2px
+    classDef focus stroke:#cf6547,stroke-width:2px
     class Paired focus
 ```
 
 Built in 02 as a pure state machine, tested without sockets.
 
-## Five layers stand between the network and your keys
+</details>
+
+## Five walls
+
+Who comes from the network has to get through all of them.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     IN(["incoming connection"]) --> L1["limits<br/>1 per 500 ms per address and per device<br/>at most 42 unpaired links<br/>identity within 1 s, at most 8192 bytes<br/>packets up to 1 MiB<br/>lockout after 5 pair failures in 10 min"]
     L1 --> L2["TLS<br/>handshake signature checked, rustls with ring"]
@@ -172,21 +197,27 @@ flowchart TB
     L4 --> L5[("on disk<br/>files 0600 in 0700 folders, atomic writes")]
     L1 & L2 & L3 -.->|"fails"| X(["closed and logged"])
     L4 -.->|"anything else"| Y(["dropped"])
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class L2 focus
 ```
 
 All five are built (02). A test proves that a stolen certificate without its private key is
 refused.
 
-## Keys and settings live in your user folders
+</details>
+
+## Where your things are
+
+In your own folders. Only your account can read the keys.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart LR
     subgraph LNX["Linux"]
         LC["config folder<br/>$XDG_CONFIG_HOME/deskweave<br/>or ~/.config/deskweave"]
@@ -209,41 +240,53 @@ flowchart LR
     MCD --> IDF
     MCD --> TRU
     MR --> SOCK
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class IDF focus
 ```
 
 `DESKWEAVE_CONFIG_DIR`, `DESKWEAVE_DATA_DIR` and `DESKWEAVE_RUNTIME_DIR` override each folder.
 
-## The phone: KDE Connect for everyday features, ADB for the screen
+</details>
+
+## The phone
+
+Messages, files and copied text go through KDE Connect. The screen of the phone comes later.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart LR
     PH(["Android phone"])
     KC["through the KDE Connect app, over TLS<br/><br/>ping (02)<br/>clipboard (03)<br/>share and files (07)<br/>notifications, battery, find my phone,<br/>media control, touchpad and keyboard,<br/>run command (08)<br/>SMS, call alerts, contacts (09)"]
     AD["through ADB and scrcpy-server,<br/>in deskweave-media<br/><br/>answer and end calls (09)<br/>phone screen (10)<br/>phone apps in windows (10)<br/>camera as webcam (10)<br/>mic and sound (10)"]
     PH --- KC
     PH --- AD
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class AD proposed
 ```
 
 There is no Weave phone app. Built so far: ping, clipboard, files and notifications. The rest comes last:
 Weave is first of all for computers.
 
-## Screens and sound will stream over WebRTC (proposed, 11 to 13)
+</details>
+
+## Screens and sound
+
+Not built yet. This is the idea.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     subgraph VD["extended display (12)"]
         direction LR
@@ -266,20 +309,26 @@ flowchart TB
     VD --> CAP --> ENC --> RTC
     SND --> RTC
     RTC --> OUT
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class V1,V2,V3,V4,C1,C2,C3,A1,A2,ENC,RTC,DEC,PLAY proposed
 ```
 
 All of it runs in `deskweave-media`, one process per session.
 
-## Idle means asleep: one thread, no polling
+</details>
+
+## Asleep means asleep
+
+Nothing looks around every second. The system wakes Weave when there is something to do.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     subgraph D["deskweaved: one thread"]
         RT["tokio current_thread<br/>no blocking pool"]
@@ -295,11 +344,11 @@ flowchart TB
         MD["deskweave-media<br/>codecs, WebRTC, wgpu"]
     end
     D -.->|"starts when needed"| H
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class MD proposed
 ```
 
@@ -317,3 +366,7 @@ A paired device may do nothing until you allow it. CI enforces these limits on e
 
 A change that goes over a limit fails CI. "All of it" includes the
 program file itself and system libraries that other programs share. Numbers of version 0.1.0, from 24 December 2026.
+
+</details>
+
+The whole truth is in [architecture.md](https://github.com/henildevs/deskweave/blob/main/docs/architecture.md) and [protocol.md](https://github.com/henildevs/deskweave/blob/main/docs/protocol.md). The numbers in brackets are from the [roadmap](Roadmap).

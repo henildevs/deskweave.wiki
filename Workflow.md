@@ -1,10 +1,15 @@
-Claude plans, writes and reviews the code, with separate agents for each job. CI checks every
-change. The owner decides what matters and tests on real devices.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/made-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/made-light.svg" width="100%" alt="How it is made"></picture>
 
-## Nobody reviews their own work
+Claude plans, writes and reviews the code, with a separate agent for each job. Every change is checked by machines. A person decides what matters, and tries it on real devices.
+
+## Nobody checks their own work
+
+Who wrote it does not review it.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     You(["Owner"])
     Arch(["Architect<br/>Claude"])
@@ -20,11 +25,11 @@ flowchart TB
     GH -- "the changes only" --> Rev
     Rev -- "findings" --> Arch
     Arch -- "fixes, approval,<br/>merge" --> GH
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class GH focus
 ```
 
@@ -39,21 +44,27 @@ flowchart TB
 Code comes from the account `henildevs`. Review fixes, approval and the merge come from `henilptel`,
 because GitHub does not let an account approve its own pull request.
 
+</details>
+
 ## Every change takes the same path
 
+Plan, code, review and checks, merge, and a try by hand.
+
+<details><summary>Show the details</summary><br>
+
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     A["Plan, and its review"] --> B["Code and tests"]
     B --> C["Independent review"] & D["CI checks"]
     C & D --> E("Any problem?")
     E -- "yes" --> F["Fix everything in one round,<br/>with a test for each.<br/>The finder checks it"] --> E
     E -- "no" --> G["Merge"] --> H["Hands-on test by the owner"]
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class G done
     class H focus
 ```
@@ -63,7 +74,13 @@ It is on the pull request under *Artifacts*.
 
 Before the merge one more look: is there a commit that no reviewer has seen? Then it is read first.
 
-## A plan has to hold before there is code
+</details>
+
+## First the plan
+
+A mistake in a plan is cheap. One in the code is not.
+
+<details><summary>Show the details</summary><br>
 
 | Step | What it is for |
 |---|---|
@@ -73,10 +90,16 @@ Before the merge one more look: is there a commit that no reviewer has seen? The
 | It is cut into parts that work alone, about 700 lines at most | a small change is read more carefully |
 | Somebody who did not write it looks for what is missing | a mistake in a plan is cheap, one in the code is not |
 
-## Several changes grow at once
+</details>
+
+## Several things at once
+
+Up to three changes are written side by side, and go in one after the other.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart LR
     subgraph W["At the same time"]
         direction TB
@@ -86,7 +109,7 @@ flowchart LR
         L4["Reviews of D"]
     end
     W --> Q["One line to the main branch:<br/>the next change goes up<br/>as soon as the one before is in"] --> M["Main branch,<br/>checked again after each merge"]
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
     class M done
 ```
 
@@ -108,7 +131,13 @@ What saves time, without leaving anything out:
 silicon often come late. On 23 December, 6 of the last 29 pull request runs that ran to their end
 failed: some found real mistakes, some failed by chance. How long a step takes is measured on [Progress](Progress).
 
-## The risk decides how many reviewers look at it
+</details>
+
+## More risk, more eyes
+
+What touches the network, your files or your keyboard gets four reviewers.
+
+<details><summary>Show the details</summary><br>
 
 | The change touches | Reviewers |
 |---|---|
@@ -130,10 +159,16 @@ failed: some found real mistakes, some failed by chance. How long a step takes i
 
 The complete rules are in [`docs/review.md`](https://github.com/henildevs/deskweave/blob/main/docs/review.md).
 
-## CI blocks any change that fails a check
+</details>
+
+## Machines say no
+
+A change that breaks a test, or makes Weave too large or too hungry, does not get in.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     PR(["Pull request"]) --> P["plan<br/>what changed?"]
     P --> A["lint, licences,<br/>every feature alone"]
@@ -143,11 +178,11 @@ flowchart TB
     A & B & C & D --> OK{"all green?"}
     OK -- "yes" --> M(["can be merged"])
     OK -- "no" --> X(["blocked"])
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
-    classDef wip fill:#9A6700,stroke:#9A6700,color:#FFFFFF
-    classDef focus stroke:#0969DA,stroke-width:2px
-    classDef later color:#59636E
-    classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
+    classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
+    classDef focus stroke:#cf6547,stroke-width:2px
+    classDef later color:#5d7487
+    classDef proposed color:#5d7487,stroke:#5d7487,stroke-dasharray:4 3
     class M done
 ```
 
@@ -156,22 +191,34 @@ after the merge. The full run repeats everything and adds Apple silicon. It is s
 is only built from a commit that passed it. The limits are on
 [Architecture](Architecture#idle-means-asleep-one-thread-no-polling).
 
-## From the main branch to a release
+</details>
+
+## From here to you
+
+How a release is made.
+
+<details><summary>Show the details</summary><br>
 
 ```mermaid
-%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1F2328", "primaryBorderColor": "#D1D9E0", "secondaryColor": "#F6F8FA", "tertiaryColor": "#F6F8FA", "lineColor": "#59636E", "textColor": "#1F2328", "clusterBkg": "#F6F8FA", "clusterBorder": "#D1D9E0", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#F6F8FA", "noteBorderColor": "#D1D9E0", "noteTextColor": "#1F2328", "actorBkg": "#FFFFFF", "actorBorder": "#D1D9E0", "actorTextColor": "#1F2328", "actorLineColor": "#D1D9E0", "signalColor": "#59636E", "signalTextColor": "#1F2328", "labelBoxBkgColor": "#F6F8FA", "labelBoxBorderColor": "#D1D9E0", "labelTextColor": "#1F2328", "loopTextColor": "#1F2328", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#59636E", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1F2328", "xAxisLabelColor": "#59636E", "yAxisLabelColor": "#59636E", "xAxisTitleColor": "#59636E", "yAxisTitleColor": "#59636E", "xAxisLineColor": "#D1D9E0", "yAxisLineColor": "#D1D9E0", "xAxisTickColor": "#D1D9E0", "yAxisTickColor": "#D1D9E0", "plotColorPalette": "#0969DA"}}}}%%
+%%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     A["Full run on one commit of main,<br/>with Apple silicon"] --> B["The files for Linux and Mac<br/>are built again from that commit"]
     B --> C["Each one is installed, started<br/>and removed on clean systems"]
     C --> D["A draft that nobody else sees:<br/>commit, checksums and origin are compared"]
     D --> E["Published"]
-    classDef done fill:#1A7F37,stroke:#1A7F37,color:#FFFFFF
+    classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
     class E done
 ```
 
 What is published cannot be changed any more. A mistake is repaired by a new version. Early versions say so in their text.
 
+</details>
+
 ## What this does not catch
+
+Authors and reviewers are all Claude, and they can miss the same thing. We know of no other person who has read the code yet.
+
+<details><summary>Show the details</summary><br>
 
 - **Authors and reviewers are all Claude.** Each starts fresh, but they can miss the same thing. We know of no other person who has read the
   code yet.
@@ -179,3 +226,23 @@ What is published cannot be changed any more. A mistake is repaired by a new ver
   only begun.
 - **Each review sees one change.** The architecture as a whole gets its own review before screen sharing is built.
 - **Some changes were larger than they should be.**
+
+</details>
+
+## Tried by hand
+
+Machines cannot show how it feels on a real desk. These devices cover what people have.
+
+<details><summary>Show the devices</summary><br>
+
+| Device | Why it matters |
+|---|---|
+| A Linux laptop | main development platform |
+| An Intel Mac | the Mac target |
+| A LineageOS phone | the main phone target: KDE Connect from F-Droid, no Google services |
+| A Samsung phone | Samsung's One UI, including older Android versions |
+| A phone with a strict vendor Android, for example vivo OriginOS | aggressive background-app killing |
+
+</details>
+
+The rules for a review: [review.md](https://github.com/henildevs/deskweave/blob/main/docs/review.md)

@@ -1,5 +1,15 @@
-Every image in this wiki is stored in the wiki's own repository, in `images/`, so nothing
-breaks if another site changes. Each file has a light and a dark version.
+Weave is free software under the [GPL-3.0](https://github.com/henildevs/deskweave/blob/main/LICENSE). [TwinDesk](https://github.com/InukaAsith/TwinDesk) is the reference for its features: Weave is a new implementation, not a fork.
+
+| What | From | Licence |
+|---|---|---|
+| The drawings in this wiki | made for Weave, by `images/draw.py` | GPL-3.0-only, like Weave |
+| The letters in them | the fonts of Weave | [SIL Open Font License](https://openfontlicense.org) |
+| The pictures of the window | Weave itself | GPL-3.0-only |
+| The diagrams | [Mermaid](https://mermaid.js.org), drawn by GitHub | |
+
+Mac, Windows, Linux and Android are trademarks of their owners. Weave is not connected to them.
+
+<details><summary>Older drawings, still stored in this wiki but not shown</summary><br>
 
 | Image | Files | Source | Licence |
 |---|---|---|---|
@@ -9,17 +19,9 @@ breaks if another site changes. Each file has a light and a dark version.
 | Linux platform icon: Tux | `platform-linux-*.svg` | shape from [Simple Icons](https://simpleicons.org) 16.41.0; Tux by Larry Ewing and The GIMP | free use with attribution, see [Tux on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tux.svg) |
 | Android platform icon: the Android robot | `platform-android-*.svg` | shape from Simple Icons 16.41.0 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. |
 | F-Droid logo | `platform-fdroid-*.svg` | shape from Simple Icons 16.41.0, F-Droid project | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); the recoloured files are shared under the same licence |
-| Badges | none stored | [shields.io](https://shields.io), loaded live because they show live data | generated on request; the shields.io software is [Apache-2.0](https://github.com/badges/shields/blob/master/LICENSE-APACHE) |
-| Diagrams and charts | none stored | written in [Mermaid](https://mermaid.js.org) on each page; GitHub draws them | page text |
 
-The Simple Icons collection is CC0, but some logos inside it carry their own licence; the table
-gives each one. Logos and names belong to their owners and are used only to say which platforms
-Weave runs on. The Apple logo is not used because its licence could not be confirmed.
 
-Colours and type follow GitHub's [Primer](https://primer.style) design system.
-
-<details>
-<summary>Octicons licence (MIT)</summary>
+**Octicons licence (MIT)**
 
 ```
 MIT License
