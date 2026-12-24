@@ -1,108 +1,89 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 15:54 UTC, after every CI run.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/numbers-dark.svg"><img alt="In numbers" src="images/numbers-light.svg" width="100%"></picture>
 
-| Speed | |
-|---|---|
-| Steps merged | **40** |
-| Of these, in the last 7 days | **40** |
-| Usual time from pull request to merge | **0.7 h** |
-| Roadmap | **11 of 26** done, 2 started |
+**Out now: Weave 0.1.0**, since 24 December 2026. [Get it](https://github.com/henildevs/deskweave/releases/latest)
 
-| Quality | |
-|---|---|
-| Main branch passed at the first try after a step was merged | **16 of 23** |
-| Automated tests | **1055** |
+## Are we on the road?
 
-| Lightness, on Linux | Now, and the limit |
-|---|---|
-| Memory while idle | **7.2 MB** of 7.9 MB |
-| Processor time used in 30 s of idling | **0 ms** of 20 ms |
-| Size of the program | **5.4 MB** of 5.8 MB |
+**12 of 26 milestones are built.** Now: Windows, 6 of 16 parts. [The whole road](Roadmap)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-dark.svg"><img alt="Steps merged, automated tests, memory and program size over time. The table below has the numbers." src="images/progress-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
-Quality holds if tests grow with the steps, and memory and size stay under their limits. CI rejects a change that goes over a limit. The dashed line shows each limit as it was at that step.
+<details><summary>How to read this</summary>
 
-## Being worked on
+- The dots wander down to the right as long as the work follows the road.
+- A bigger dot means more lines that went in that day. Lines are not effort: a hard repair can be one line.
+- Grey dots are work that belongs to no milestone.
+- "Built" means: in the program, and all checks passed. What people have tried by hand is in [Workflow](Workflow#tried-by-hand).
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#125](https://github.com/henildevs/deskweave/pull/125) | The progress page: the trend first, every measurement behind it | in work | passing |
-| [#114](https://github.com/henildevs/deskweave/pull/114) | 19e: The clipboard on Windows, text and pictures | in work | failing |
+</details>
 
-## Every step
+## Are we still light?
 
-| Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
-|---|---|---|---|---|---|---|---|
-| [02e: A lost device is called more than once](https://github.com/henildevs/deskweave/pull/105) | 24 Dec 07:35 | 0.6 h | 1055 | 7.2 MB | 0 ms | 5.4 MB | passed |
-| [18a: The release says that it is an early version](https://github.com/henildevs/deskweave/pull/99) | 24 Dec 03:19 | 0.0 h | 1035 | 7.1 MB | 0 ms | 5.4 MB | failed |
-| [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | 7.0 MB | 0 ms | 5.4 MB | passed |
-| [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | passed |
-| [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | 7.2 MB | 0 ms | 5.6 MB | passed |
-| [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
-| [03: Three small leftovers of the clipboard](https://github.com/henildevs/deskweave/pull/76) | 23 Dec 12:41 | 0.5 h | 898 | 7.1 MB | 0 ms | 5.6 MB | failed |
-| [03: Stopping Weave can no longer crash GNOME](https://github.com/henildevs/deskweave/pull/72) | 23 Dec 12:08 | 1.7 h | 896 | 7.1 MB | 0 ms | 5.6 MB | replaced |
-| [07d: Send folders from the window, by a button or by dropping them on a device](https://github.com/henildevs/deskweave/pull/74) | 23 Dec 11:29 | 0.5 h | 889 | 6.8 MB | 0 ms | 5.6 MB | replaced |
-| [18a: Plan of the first release, and Windows before screen sharing](https://github.com/henildevs/deskweave/pull/73) | 23 Dec 11:07 | 0.2 h | 871 | not measured | not measured | not measured | no result yet |
-| [04b: On GNOME, nothing stays stuck to the pointer after a drag to the edge](https://github.com/henildevs/deskweave/pull/71) | 23 Dec 10:43 | 0.5 h | 871 | 7.2 MB | 0 ms | 5.6 MB | replaced |
-| [04c: The mouse stays on the other computer after a push from a busy Mac](https://github.com/henildevs/deskweave/pull/70) | 23 Dec 09:46 | 0.3 h | 850 | 7.4 MB | 0 ms | 5.5 MB | replaced |
-| [07d: Send a whole folder: the daemon and the command](https://github.com/henildevs/deskweave/pull/68) | 23 Dec 09:21 | 1.5 h | 849 | 7.1 MB | 0 ms | 5.5 MB | replaced |
-| [04c: Keys and clipboard of a Mac: media keys, ISO keyboards, faster copying, Control and C](https://github.com/henildevs/deskweave/pull/65) | 23 Dec 08:09 | 1.3 h | 806 | 7.1 MB | 0 ms | 5.5 MB | failed |
-| [04c: A Mac controls the computer at its edge](https://github.com/henildevs/deskweave/pull/62) | 23 Dec 08:07 | 1.3 h | 790 | 7.0 MB | 0 ms | 5.5 MB | replaced |
-| [04c: A Mac is controlled by our own code](https://github.com/henildevs/deskweave/pull/55) | 23 Dec 05:38 | 1.2 h | 752 | 7.1 MB | 0 ms | 5.5 MB | replaced |
-| [06c: the last message of a phone, answered in the window](https://github.com/henildevs/deskweave/pull/48) | 23 Dec 01:33 | 1.9 h | 737 | 7.2 MB | 0 ms | 5.5 MB | passed |
-| [06d: say it when this desktop shows no icons in the panel](https://github.com/henildevs/deskweave/pull/47) | 22 Dec 23:03 | 0.9 h | 727 | 7.0 MB | 0 ms | 5.5 MB | passed |
-| [06b: The window is connected to Deskweave](https://github.com/henildevs/deskweave/pull/46) | 22 Dec 22:12 | 2.1 h | 724 | 7.0 MB | 0 ms | 5.5 MB | replaced |
-| [06b: The window, drawn, with made-up devices](https://github.com/henildevs/deskweave/pull/41) | 22 Dec 20:32 | 3.4 h | 614 | 6.8 MB | 0 ms | 5.4 MB | passed |
-| [06a: A pairing counts only after both have said yes](https://github.com/henildevs/deskweave/pull/44) | 22 Dec 19:54 | 1.0 h | 561 | 6.8 MB | 0 ms | 5.4 MB | replaced |
-| [06a: Everything off for now, and what the window needs to know](https://github.com/henildevs/deskweave/pull/43) | 22 Dec 18:30 | 0.8 h | 546 | 6.9 MB | 0 ms | 5.4 MB | replaced |
-| [06a: The daemon says what changed](https://github.com/henildevs/deskweave/pull/40) | 22 Dec 17:37 | 1.1 h | 531 | 6.9 MB | 0 ms | 5.4 MB | failed |
-| [05d: Each device is offered what fits it](https://github.com/henildevs/deskweave/pull/39) | 22 Dec 16:13 | 0.2 h | 516 | 6.7 MB | 0 ms | 5.4 MB | failed |
-| [05c: A choice of features for each device](https://github.com/henildevs/deskweave/pull/37) | 22 Dec 16:01 | 2.3 h | 503 | 6.7 MB | 0 ms | 5.4 MB | replaced |
-| [08b: Phone notifications pop up on Linux](https://github.com/henildevs/deskweave/pull/32) | 22 Dec 12:20 | 2.0 h | 462 | 6.5 MB | 0 ms | 5.3 MB | passed |
-| [04d: The way back from a Mac at its edge, and easier crossing](https://github.com/henildevs/deskweave/pull/30) | 22 Dec 09:50 | 0.5 h | 416 | 6.4 MB | 0 ms | 6.1 MB | passed |
-| [08a: Phone notifications in the terminal](https://github.com/henildevs/deskweave/pull/27) | 22 Dec 09:19 | 0.7 h | 411 | 6.3 MB | 0 ms | 6.1 MB | replaced |
-| [07b: Send files from the command line and the file manager](https://github.com/henildevs/deskweave/pull/28) | 22 Dec 09:07 | 0.5 h | 378 | 6.2 MB | 0 ms | 6.1 MB | failed |
-| [04b: One mouse and keyboard for two computers (Linux)](https://github.com/henildevs/deskweave/pull/26) | 22 Dec 07:52 | 0.1 h | 355 | 6.5 MB | 0 ms | 6.0 MB | passed |
-| [07a: Receive files, links and texts](https://github.com/henildevs/deskweave/pull/23) | 22 Dec 07:22 | 0.6 h | 260 | 6.3 MB | 0 ms | 5.4 MB | passed |
-| [05b: Feature switches, runtime and policy](https://github.com/henildevs/deskweave/pull/19) | 22 Dec 06:00 | 0.9 h | 222 | 6.2 MB | 0 ms | 5.3 MB | replaced |
-| [05a: Feature switches, build layer](https://github.com/henildevs/deskweave/pull/18) | 22 Dec 05:08 | 0.6 h | 198 | 6.1 MB | 0 ms | 5.2 MB | replaced |
-| [04a: Mouse and keyboard, receiving side and the wire](https://github.com/henildevs/deskweave/pull/14) | 22 Dec 04:15 | 2.4 h | 190 | 6.1 MB | 0 ms | 5.2 MB | passed |
-| [03b: Clipboard images, and payload transfers](https://github.com/henildevs/deskweave/pull/12) | 21 Dec 22:54 | 1.3 h | 149 | 4.7 MB | 0 ms | 3.0 MB | passed |
-| [03: Clipboard, text](https://github.com/henildevs/deskweave/pull/10) | 21 Dec 21:21 | 1.8 h | 124 | 4.7 MB | 0 ms | 2.9 MB | failed |
-| [02c: Interop with the real KDE Connect Android app, in an emulator](https://github.com/henildevs/deskweave/pull/8) | 21 Dec 19:10 | 0.3 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
-| [02b: Every network, network changes, mDNS, downloadable builds](https://github.com/henildevs/deskweave/pull/6) | 21 Dec 18:47 | 0.6 h | 102 | 4.4 MB | 0 ms | 2.5 MB | passed |
-| [02: Identity, connection and pairing (KDE Connect protocol 8)](https://github.com/henildevs/deskweave/pull/4) | 21 Dec 18:03 | 0.5 h | 87 | 4.0 MB | 0 ms | 2.3 MB | replaced |
-| [01: Workspace, daemon skeleton, control socket, CI and budgets](https://github.com/henildevs/deskweave/pull/2) | 21 Dec 16:50 | 0.4 h | 18 | 2.4 MB | 0 ms | 0.6 MB | passed |
+**Size**
 
-## Roadmap
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-size-dark.svg"><img alt="Linux: 15.5 MB everything, 5.4 MB background; Mac: 9.0 MB everything, 2.7 MB background; Windows: 8.5 MB everything, 2.3 MB background" src="images/progress-size-light.svg" width="100%"></picture>
 
-| | Entry | State |
-|---|---|---|
-| 01 | Workspace, daemon skeleton, control socket, CI and budgets | done |
-| 02 | Identity, discovery, connection and pairing | done |
-| 02b | Network changes, every interface, mDNS | done |
-| 02c | Real KDE Connect Android app in an emulator | done |
-| 03 | Clipboard, text | done |
-| 03b | Clipboard images, and payload transfers | done |
-| 04 | Mouse and keyboard (KVM) | started |
-| 05 | Feature switches | done |
-| 06 | Tray, settings window, autostart | done |
-| 07 | Files | done |
-| 08 | Notifications of the phone | done |
-| 09 | Messages, calls and contacts | open |
-| 10 | Phone screen, apps, camera and mic | open |
-| 11 | Screen sharing and remote screen | open |
-| 12 | Extended display | open |
-| 13 | Sound and microphone between computers | open |
-| 15 | Three or more devices (mesh) | open |
-| 18a | The first release, for Mac and Linux | done |
-| 18b | More packaging | open |
-| 19 | Windows | started |
-| 20 | Automatic updates | open |
-| 14 | The other computer's apps in their own windows | open |
-| 16 | Shared folders, terminal, ReZume | open |
-| 17 | Browser page for iPhone and others | open |
-| 08c | This computer's notifications on other devices | open |
-| 08d | Small phone features | open |
+**Memory**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-memory-dark.svg"><img alt="Linux: 22.2 MB app open, 7.1 MB app closed; Mac: 21.5 MB app open, 4.1 MB app closed; Windows: 38.3 MB app open, 12.6 MB app closed" src="images/progress-memory-light.svg" width="100%"></picture>
+
+<details><summary>All 26 measurements on Linux</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-linux-dark.svg"><img alt="App: processor time in 10 s, at rest: 0 ms of 20 ms; App: processor time in 10 s, sending files: 30 ms of 200 ms; App: processor time to start: 50 ms of 200 ms; App: wakeups over 10 s, at rest: 0 of 5; Memory, a connected computer may control this one: 7.3 MB of 7.9 MB; Memory, app: 15.1 MB of 21.0 MB; Memory, at rest: 7.1 MB of 7.9 MB; Memory, clipboard for a device that is away: 7.1 MB of 7.9 MB; Memory, files for a device that is away: 7.3 MB of 7.9 MB; Memory, notifications of a device that is away: 7.0 MB of 7.9 MB; Memory, this one may control a connected neighbour, pointer at home: 7.3 MB of 7.9 MB; Own memory, a connected computer may control this one: 623 KB of 1.0 MB; Own memory, at rest: 537 KB of 1.0 MB; Own memory, clipboard for a device that is away: 553 KB of 1.0 MB; Own memory, files for a device that is away: 565 KB of 1.0 MB; Own memory, notifications of a device that is away: 541 KB of 1.0 MB; Own memory, this one may control a connected neighbour, pointer at home: 639 KB of 1.0 MB; Processor time in 30 s, a connected computer may control this one: 0 ms of 20 ms; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Processor time in 30 s, this one may control a connected neighbour, pointer at home: 0 ms of 20 ms; Size, app: 9.6 MB of 10.0 MB; Size, background part: 5.4 MB of 5.8 MB; Size, command: 444 KB of 2.6 MB" src="images/progress-every-linux-light.svg" width="100%"></picture>
+
+</details>
+
+<details><summary>All 12 measurements on Mac</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-mac-dark.svg"><img alt="Memory, app: 17.4 MB of 18.9 MB; Memory, at rest: 4.1 MB of 8.4 MB; Memory, clipboard for a device that is away: 4.3 MB of 8.4 MB; Memory, files for a device that is away: 4.2 MB of 8.4 MB; Memory, notifications of a device that is away: 4.2 MB of 8.4 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Size, app: 6.0 MB of 10.0 MB; Size, background part: 2.7 MB of 4.2 MB; Size, command: 420 KB of 2.6 MB" src="images/progress-every-mac-light.svg" width="100%"></picture>
+
+</details>
+
+<details><summary>All 17 measurements on Windows</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-windows-dark.svg"><img alt="App: processor time in 30 s, at rest: 0 ms of 35 ms; App: time to start, with the daemon: 60 ms of 250 ms; App: time until it shows: 33 ms of 250 ms; Memory, app: 25.6 MB of 28.3 MB; Memory, at rest: 12.6 MB of 13.6 MB; Memory, files for a device that is away: 12.1 MB of 13.2 MB; Memory, icon off: 8.3 MB of 10.5 MB; Own memory, app: 7.1 MB of 7.9 MB; Own memory, at rest: 2.2 MB of 2.5 MB; Own memory, files for a device that is away: 2.1 MB of 2.4 MB; Own memory, icon off: 1.4 MB of 2.1 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, icon off: 0 ms of 20 ms; Size, app: 5.9 MB of 6.3 MB; Size, background part: 2.3 MB of 2.3 MB; Size, command: 318 KB of 328 KB" src="images/progress-every-windows-light.svg" width="100%"></picture>
+
+</details>
+
+<details><summary>How this is measured</summary>
+
+- By the checks of each step, on fresh computers at GitHub, not on computers that people use. The Mac there has an Intel chip.
+- "Background" is the part that always runs. "Everything" is that, the app and the command.
+- "App open" adds two measurements, the background part and the app. Pages that both share count twice.
+- Each system counts memory in its own way. Compare a system with its own past, not with the others.
+- Processor time comes in small steps, on Linux 10 ms. 0 ms means less than one of them.
+- A change over a limit does not go in. We have raised limits when a feature was worth it; that is a decision, never an accident.
+- The newest logs, for people with an account at GitHub: [Linux](https://github.com/henildevs/deskweave/actions/runs/51592450928/job/159461006662), [Mac](https://github.com/henildevs/deskweave/actions/runs/51592450928/job/159461006595), [Windows](https://github.com/henildevs/deskweave/actions/runs/51595091555/job/159483731499).
+
+</details>
+
+## Does it still work?
+
+**Tests that ran and passed**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-tests-dark.svg"><img alt="Linux: 1,015 passed; Mac: 810 passed; Windows: 546 passed" src="images/progress-tests-light.svg" width="100%"></picture>
+
+<details><summary>How this is counted</summary>
+
+- Different tests that really ran on that system, read from the logs. A change goes in only if all of them pass.
+- A log can lose pieces. So two runs are read, and the larger number is taken.
+- Tests cannot replace people: real mice, screens and networks are tried by hand.
+
+</details>
+
+## Are we growing too fast?
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 85,426 with tests; Libraries of others: 598 on all systems; Time to merge: 0.6 h last 10 steps" src="images/progress-grows-light.svg" width="100%"></picture>
+
+<details><summary>What this means</summary>
+
+- More code and more libraries mean more to look after. If they grow without a new feature, something is wrong.
+- The lines include tests, comments and empty lines. The libraries include those that are only used to build or to test.
+- The time is the median from the opened to the merged pull request.
+- The files of 0.1.0 were downloaded 36 times, our own trials included.
+
+</details>
+
+<sub>Written by itself on 24 December 2026, 16:12 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" role="img" font-family="Helvetica, Arial, sans-serif"><title>Weave in numbers</title><rect x="0.0" width="289.3" height="196" rx="14" fill="#f2f3ee"/>
+<text x="18.0" y="29.0" fill="#1b1f22" font-size="15" font-weight="700">Linux</text>
+<text x="18.0" y="182.0" fill="#5f656a" font-size="12" >21 Dec</text>
+<text x="185.3" y="182.0" fill="#5f656a" font-size="12" text-anchor="end">24 Dec</text>
+<text x="271.3" y="29.0" fill="#5f656a" font-size="12" text-anchor="end">+3 % in 10 steps</text>
+<path d="M83.0 100.0H86.8V88.7H88.9V88.4H94.7V87.4H104.3V86.2H110.1V82.8H110.2V81.6H113.0V77.2H114.0V77.2H116.2V75.0H117.2V75.0H118.0V73.2H118.7V72.7H119.5V72.3H120.8V72.1H122.2V71.8H127.3V71.6H128.9V71.6H134.6V71.5H135.1V69.2H140.4V68.7H142.9V66.8H143.7V65.9H147.1V65.9H148.8V63.3H152.0V63.3H153.7V63.3H155.1V61.0H155.2V61.0H161.0V61.0H162.1V61.0H162.9V60.9H164.4V60.6H165.1V60.4H166.7V60.0H169.2V59.7H171.8V59.7H177.9V59.3H180.3V58.0H185.3V162H83.0Z" fill="#4f7f9c" fill-opacity=".18"/>
+<path d="M83.0 100.0H86.8V88.7H88.9V88.4H94.7V87.4H104.3V86.2H110.1V82.8H110.2V81.6H113.0V77.2H114.0V77.2H116.2V75.0H117.2V75.0H118.0V73.2H118.7V72.7H119.5V72.3H120.8V72.1H122.2V71.8H127.3V71.6H128.9V71.6H134.6V71.5H135.1V69.2H140.4V68.7H142.9V66.8H143.7V65.9H147.1V65.9H148.8V63.3H152.0V63.3H153.7V63.3H155.1V61.0H155.2V61.0H161.0V61.0H162.1V61.0H162.9V60.9H164.4V60.6H165.1V60.4H166.7V60.0H169.2V59.7H171.8V59.7H177.9V59.3H180.3V58.0H185.3" fill="none" stroke="#4f7f9c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="185.3" cy="58.0" r="4" fill="#4f7f9c"/>
+<text x="196.3" y="62.0" fill="#1b1f22" font-size="16" font-weight="700">1,015</text>
+<text x="196.3" y="76.0" fill="#5f656a" font-size="12" >passed</text>
+<rect x="305.3" width="289.3" height="196" rx="14" fill="#f2f3ee"/>
+<text x="323.3" y="29.0" fill="#1b1f22" font-size="15" font-weight="700">Mac</text>
+<text x="323.3" y="182.0" fill="#5f656a" font-size="12" >21 Dec</text>
+<text x="490.7" y="182.0" fill="#5f656a" font-size="12" text-anchor="end">24 Dec</text>
+<text x="576.7" y="29.0" fill="#5f656a" font-size="12" text-anchor="end">+3 % in 10 steps</text>
+<path d="M388.3 109.3H392.2V101.1H394.2V100.9H400.1V99.9H409.6V98.5H415.5V94.6H415.5V93.0H418.3V88.9H419.3V88.8H421.5V88.4H422.5V88.4H423.3V86.9H424.1V86.5H424.9V86.5H426.2V86.4H427.5V86.1H429.7V86.1H432.6V85.9H434.2V85.9H439.9V85.8H440.4V83.0H445.7V82.5H448.3V82.2H449.1V82.2H452.4V82.2H454.2V82.2H457.3V82.2H459.1V82.2H460.4V81.7H460.5V81.7H466.3V81.7H467.4V81.7H468.3V81.7H469.8V81.4H470.5V81.2H472.1V80.8H474.6V80.7H477.2V80.7H483.2V80.3H485.7V79.0H490.7V162H388.3Z" fill="#4f7f9c" fill-opacity=".18"/>
+<path d="M388.3 109.3H392.2V101.1H394.2V100.9H400.1V99.9H409.6V98.5H415.5V94.6H415.5V93.0H418.3V88.9H419.3V88.8H421.5V88.4H422.5V88.4H423.3V86.9H424.1V86.5H424.9V86.5H426.2V86.4H427.5V86.1H429.7V86.1H432.6V85.9H434.2V85.9H439.9V85.8H440.4V83.0H445.7V82.5H448.3V82.2H449.1V82.2H452.4V82.2H454.2V82.2H457.3V82.2H459.1V82.2H460.4V81.7H460.5V81.7H466.3V81.7H467.4V81.7H468.3V81.7H469.8V81.4H470.5V81.2H472.1V80.8H474.6V80.7H477.2V80.7H483.2V80.3H485.7V79.0H490.7" fill="none" stroke="#4f7f9c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="490.7" cy="79.0" r="4" fill="#4f7f9c"/>
+<text x="501.7" y="83.0" fill="#1b1f22" font-size="16" font-weight="700">810</text>
+<text x="501.7" y="97.0" fill="#5f656a" font-size="12" >passed</text>
+<rect x="610.7" width="289.3" height="196" rx="14" fill="#f2f3ee"/>
+<text x="628.7" y="29.0" fill="#1b1f22" font-size="15" font-weight="700">Windows</text>
+<text x="628.7" y="182.0" fill="#5f656a" font-size="12" >21 Dec</text>
+<text x="796.0" y="182.0" fill="#5f656a" font-size="12" text-anchor="end">24 Dec</text>
+<text x="882.0" y="29.0" fill="#5f656a" font-size="12" text-anchor="end">+24 % in 6 steps</text>
+<path d="M775.1 116.7H775.8V116.8H777.4V110.1H779.9V107.6H782.5V107.6H788.5V107.2H791.0V106.1H796.0V162H775.1Z" fill="#4f7f9c" fill-opacity=".18"/>
+<path d="M775.1 116.7H775.8V116.8H777.4V110.1H779.9V107.6H782.5V107.6H788.5V107.2H791.0V106.1H796.0" fill="none" stroke="#4f7f9c" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="796.0" cy="106.1" r="4" fill="#4f7f9c"/>
+<text x="807.0" y="110.1" fill="#1b1f22" font-size="16" font-weight="700">546</text>
+<text x="807.0" y="124.1" fill="#5f656a" font-size="12" >passed</text>
+<line x1="628.6666666666666" x2="775.1" y1="162" y2="162" stroke="#5f656a" stroke-opacity=".5"/>
+<text x="701.9" y="136.0" fill="#5f656a" font-size="12" text-anchor="middle">measured since</text>
+<text x="701.9" y="152.0" fill="#5f656a" font-size="12" text-anchor="middle">24 December</text></svg>
