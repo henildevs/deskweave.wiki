@@ -1,18 +1,18 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 03:19 UTC, after every CI run.
+Updated by itself on 2026-12-24 03:20 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **38** |
-| Of these, in the last 7 days | **38** |
-| Usual time from pull request to merge | **0.8 h** |
+| Steps merged | **39** |
+| Of these, in the last 7 days | **39** |
+| Usual time from pull request to merge | **0.7 h** |
 | Roadmap | **11 of 26** done, 2 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **15 of 21** |
-| Automated tests | **1013** |
+| Automated tests | **1035** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -26,14 +26,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#99](https://github.com/henildevs/deskweave/pull/99) | 18a: The release says that it is an early version | in work | passing |
+Nothing is open.
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [18a: The release says that it is an early version](https://github.com/henildevs/deskweave/pull/99) | 24 Dec 03:19 | 0.0 h | 1035 | not measured | not measured | not measured | no result yet |
 | [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | 7.0 MB | 0 ms | 5.4 MB | passed |
 | [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | passed |
 | [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | 7.2 MB | 0 ms | 5.6 MB | passed |
