@@ -11486,12 +11486,326 @@
   "libraries": 598
  },
  "114": {
-  "systems": {},
+  "systems": {
+   "Mac": {
+    "rows": {
+     "Size, app": [
+      5959408,
+      9961472,
+      "bytes"
+     ],
+     "Memory, app": [
+      16732,
+      18432,
+      "KiB"
+     ],
+     "Size, background part": [
+      2660776,
+      4194304,
+      "bytes"
+     ],
+     "Size, command": [
+      420432,
+      2621440,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      4040,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      4152,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      4088,
+      8192,
+      "KiB"
+     ],
+     "Processor time in 30 s, notifications of a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, notifications of a device that is away": [
+      4044,
+      8192,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "service": 644,
+     "app": 185
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638384"
+   },
+   "Windows": {
+    "rows": {
+     "Size, app": [
+      5944320,
+      6291456,
+      "bytes"
+     ],
+     "App: time until it shows": [
+      40,
+      250,
+      "ms"
+     ],
+     "App: processor time in 30 s, at rest": [
+      0,
+      35,
+      "ms"
+     ],
+     "Memory, app": [
+      25060,
+      27648,
+      "KiB"
+     ],
+     "Own memory, app": [
+      6916,
+      7680,
+      "KiB"
+     ],
+     "Size, background part": [
+      2492416,
+      2498560,
+      "bytes"
+     ],
+     "Size, command": [
+      318464,
+      327680,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      12484,
+      13312,
+      "KiB"
+     ],
+     "Own memory, at rest": [
+      2236,
+      2432,
+      "KiB"
+     ],
+     "Processor time in 30 s, icon off": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, icon off": [
+      8268,
+      10240,
+      "KiB"
+     ],
+     "Own memory, icon off": [
+      1424,
+      2048,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      11964,
+      12928,
+      "KiB"
+     ],
+     "Own memory, files for a device that is away": [
+      2096,
+      2304,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      10244,
+      11392,
+      "KiB"
+     ],
+     "Own memory, clipboard for a device that is away": [
+      1908,
+      2176,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "service": 472,
+     "app": 187
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638523"
+   },
+   "Linux": {
+    "rows": {
+     "Size, app": [
+      9588152,
+      9961472,
+      "bytes"
+     ],
+     "Memory, app": [
+      14629,
+      20480,
+      "KiB"
+     ],
+     "App: processor time to start": [
+      30,
+      200,
+      "ms"
+     ],
+     "App: processor time in 10 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "App: wakeups over 10 s, at rest": [
+      0,
+      5,
+      ""
+     ],
+     "App: processor time in 10 s, sending files": [
+      30,
+      200,
+      "ms"
+     ],
+     "Size, background part": [
+      5429080,
+      5767168,
+      "bytes"
+     ],
+     "Size, command": [
+      443760,
+      2621440,
+      "bytes"
+     ],
+     "Processor time in 30 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, at rest": [
+      7008,
+      7680,
+      "KiB"
+     ],
+     "Own memory, at rest": [
+      524,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, clipboard for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, clipboard for a device that is away": [
+      7032,
+      7680,
+      "KiB"
+     ],
+     "Own memory, clipboard for a device that is away": [
+      552,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, files for a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, files for a device that is away": [
+      7300,
+      7680,
+      "KiB"
+     ],
+     "Own memory, files for a device that is away": [
+      556,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, notifications of a device that is away": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, notifications of a device that is away": [
+      7000,
+      7680,
+      "KiB"
+     ],
+     "Own memory, notifications of a device that is away": [
+      528,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, a connected computer may control this one": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, a connected computer may control this one": [
+      7160,
+      7680,
+      "KiB"
+     ],
+     "Own memory, a connected computer may control this one": [
+      612,
+      1024,
+      "KiB"
+     ],
+     "Processor time in 30 s, this one may control a connected neighbour, pointer at home": [
+      0,
+      20,
+      "ms"
+     ],
+     "Memory, this one may control a connected neighbour, pointer at home": [
+      7164,
+      7680,
+      "KiB"
+     ],
+     "Own memory, this one may control a connected neighbour, pointer at home": [
+      624,
+      1024,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "service": 839,
+     "app": 195
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51624261521/job/159567638483"
+   }
+  },
   "number": 114,
   "id": "19e",
   "merged": "2026-12-24T16:24:34Z",
   "hours": 4.6,
   "lines": 88118,
-  "libraries": 598
+  "libraries": 598,
+  "asked": true
  }
 }
