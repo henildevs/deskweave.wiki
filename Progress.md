@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#104](https://github.com/henildevs/deskweave/pull/104) | 19c2: The window on Windows | in review | running |
-| [#103](https://github.com/henildevs/deskweave/pull/103) | 19d1: Menu and picture of the icon for more than one system | in review | passing |
 
 ## Every step
 
