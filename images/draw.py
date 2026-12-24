@@ -2,7 +2,8 @@
 """Draws the pictures of this wiki.   python images/draw.py <folder of the deskweave repository>   (needs: pip install fonttools)
 
 When a step of the roadmap is done, change NOW (and STATIONS) below, run this, and change Roadmap.md.
-Text is drawn as shapes, because pictures in a wiki load no fonts. Each picture is complete without its movement."""
+Text is drawn as shapes, because pictures in a wiki load no fonts. Each picture is complete without its movement.
+The movement ends after about 15 seconds: without a graphics card it needs one or two processor cores. Never use "infinite"."""
 import math, os, sys
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -73,7 +74,7 @@ def lights(pts, w, k, wide=260, N=9):
     lay = ''.join(f'<use href="#{k}" stroke-dasharray="0 {n(wide / 2 - d / 2)} {n(d)} {n(APART - wide / 2 - d / 2)}"/>' for d in (wide * (i + 1) / N for i in range(N)))
     return f'<defs><path id="{k}" d="{line(pts)}"/></defs><g class="g" fill="none" stroke="#fff" stroke-opacity="0" stroke-width="{w}">{lay}</g>'
 
-RUN = f'.g{{animation:g 7s linear infinite}}@keyframes g{{0%{{stroke-dashoffset:0px;stroke-opacity:.07}}100%{{stroke-dashoffset:-{APART}px;stroke-opacity:.07}}}}'
+RUN = f'.g{{animation:g 7s linear 2}}@keyframes g{{0%{{stroke-dashoffset:0px;stroke-opacity:0}}5%,95%{{stroke-opacity:.07}}100%{{stroke-dashoffset:-{APART}px;stroke-opacity:0}}}}'
 
 def home(th):
     """The ribbon goes through the W, and each of its five bands leads to one page. The names are pictures of their own,
@@ -101,7 +102,7 @@ def title(th, i, key, text):
         if c == ' ': continue
         if k % 3 == 1: clip += f'M{n(a + 3)} 0H{n((nxt[0] if nxt else z) + 3)}V190H{n(a + 3)}Z'
         k += 1
-    save(f'{key}-{th["name"]}.svg', svg(186, text, f'{t}<path fill="{th["ink"]}" d="{d}"/><clipPath id="o"><path d="{clip}"/></clipPath><g clip-path="url(#o)">{t}</g>', f'.t{{animation:t 9s linear infinite}}@keyframes t{{to{{transform:translateX({wave}px)}}}}'))
+    save(f'{key}-{th["name"]}.svg', svg(186, text, f'{t}<path fill="{th["ink"]}" d="{d}"/><clipPath id="o"><path d="{clip}"/></clipPath><g clip-path="url(#o)">{t}</g>', f'.t{{animation:t 8s linear 2}}@keyframes t{{to{{transform:translateX({wave}px)}}}}'))
 
 def even(pts, step):
     """The same way, with points at equal distances."""
