@@ -10,4 +10,4 @@ window: clipboard, files, mouse and keyboard. In progress.
 
 | Decision | Needed by |
 |---|---|
-| The icon | 18a, first release |
+| The icon | open, whenever you like |

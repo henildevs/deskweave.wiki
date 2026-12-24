@@ -28,8 +28,8 @@ flowchart TB
     classDef later color:#59636E
     classDef proposed color:#59636E,stroke:#59636E,stroke-dasharray:4 3
     class M03,M04,M06,M07 wip
-    class M18a focus
-    class M08,M09,M10,M11,M12,M13,M15,M18b,M19 later
+    class M19 focus
+    class M08,M09,M10,M11,M12,M13,M15,M18b later
     class M14,M16,M17 proposed
 ```
 
@@ -60,7 +60,7 @@ Amber is in progress, the blue outline is next, a dashed outline waits until use
 
 | # | Milestone | What you get | Status |
 |---|---|---|---|
-| 18a | First release for Mac and Linux | installers for Linux and for both kinds of Mac, short instructions | in progress: the files for Linux and Mac and the way to a release are done; dragging files (07) comes before the first release |
+| 18a | First release for Mac and Linux | installers for Linux and for both kinds of Mac, short instructions | done: [0.1.0](https://github.com/henildevs/deskweave/releases/tag/v0.1.0), an early version, is out since 24 December 2026 |
 
 There is no paid Apple account, so a Mac warns when the downloaded app is opened for the first time.
 

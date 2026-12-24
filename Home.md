@@ -4,8 +4,8 @@
 
 Weave is one small Rust app that makes your computers and your Android phone work as one
 desk. It is still being built. Its window is here: connect two computers, then share the
-clipboard, files and folders, and one mouse and keyboard, in both directions. There are test
-builds only, no release yet. The command and this repository are called `deskweave`.
+clipboard, files and folders, and one mouse and keyboard, in both directions. **The first early version is out:
+[install Weave 0.1.0](https://github.com/henildevs/deskweave/blob/main/docs/install.md)** on Linux or a Mac. The command and this repository are called `deskweave`.
 
 ## What it will do
 
