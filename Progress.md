@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/numbers-dark.svg"><img alt="In numbers" src="images/numbers-light.svg" width="100%"></picture>
 
-**Out now: Weave 0.1.0**, since 24 December 2026. [Get it](https://github.com/henildevs/deskweave/releases/latest)
+**Out now: Weave 0.1.1**, since 24 December 2026. [Get it](https://github.com/henildevs/deskweave/releases/latest)
 
 ## Are we on the road?
 
@@ -82,8 +82,8 @@
 - More code and more libraries mean more to look after. If they grow without a new feature, something is wrong.
 - The lines include tests, comments and empty lines. The libraries include those that are only used to build or to test.
 - The time is the median from the opened to the merged pull request.
-- The files of 0.1.0 were downloaded 36 times, our own trials included.
+- The files of 0.1.1 were downloaded 0 times, our own trials included.
 
 </details>
 
-<sub>Written by itself on 24 December 2026, 16:45 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
+<sub>Written by itself on 24 December 2026, 16:47 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
