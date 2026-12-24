@@ -4,15 +4,15 @@ Updated by itself on 2026-12-24 02:43 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **37** |
-| Of these, in the last 7 days | **37** |
+| Steps merged | **38** |
+| Of these, in the last 7 days | **38** |
 | Usual time from pull request to merge | **0.8 h** |
-| Roadmap | **11 of 26** done, 1 started |
+| Roadmap | **11 of 26** done, 2 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **14 of 20** |
-| Automated tests | **936** |
+| Automated tests | **1013** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -28,13 +28,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 | Pull request | Step | State | Checks |
 |---|---|---|---|
-| [#98](https://github.com/henildevs/deskweave/pull/98) | 19b: Checks and budgets for Windows | in work | passing |
 | [#97](https://github.com/henildevs/deskweave/pull/97) | 07c2: Drag files from GNOME over the edge | in work | failing |
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | not measured | not measured | not measured | no result yet |
 | [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | passed |
 | [18a: Small things people meet when they install or update](https://github.com/henildevs/deskweave/pull/85) | 23 Dec 18:32 | 1.2 h | 904 | 7.2 MB | 0 ms | 5.6 MB | passed |
 | [07c: plan for dragging files over the edge](https://github.com/henildevs/deskweave/pull/80) | 23 Dec 14:11 | 0.1 h | 901 | not measured | not measured | not measured | no result yet |
@@ -96,7 +96,7 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | 15 | Three or more devices (mesh) | open |
 | 18a | The first release, for Mac and Linux | done |
 | 18b | More packaging | open |
-| 19 | Windows | open |
+| 19 | Windows | started |
 | 20 | Automatic updates | open |
 | 14 | The other computer's apps in their own windows | open |
 | 16 | Shared folders, terminal, ReZume | open |
