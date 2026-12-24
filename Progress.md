@@ -29,7 +29,6 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 | Pull request | Step | State | Checks |
 |---|---|---|---|
 | [#102](https://github.com/henildevs/deskweave/pull/102) | 19c1: Weave as a program of Windows: no console, a log, icon and version | in work | failing |
-| [#101](https://github.com/henildevs/deskweave/pull/101) | 19d0: The icons part of the daemon in one file | in review | passing |
 
 ## Every step
 
