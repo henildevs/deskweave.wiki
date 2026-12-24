@@ -1,6 +1,6 @@
 <!-- Written by scripts/progress.py. Changes made here are lost. -->
 
-Updated by itself on 2026-12-24 03:45 UTC, after every CI run.
+Updated by itself on 2026-12-24 05:31 UTC, after every CI run.
 
 | Speed | |
 |---|---|
@@ -26,7 +26,10 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-Nothing is open.
+| Pull request | Step | State | Checks |
+|---|---|---|---|
+| [#101](https://github.com/henildevs/deskweave/pull/101) | 19d0: The icons part of the daemon in one file | in work | failing |
+| [#100](https://github.com/henildevs/deskweave/pull/100) | After 0.1.0: the way to the installation, and rules that keep the code simple | in work | running |
 
 ## Every step
 
