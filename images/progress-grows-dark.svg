@@ -7,9 +7,9 @@
 <text x="170.0" y="127.0" fill="#a3a8ad" font-size="12.5" >+21 % since 23 Dec</text>
 <path d="M304 102.0H308V100.6H312V97.6H316V96.2H320V96.2H324V93.3H328V93.3H332V93.3H336V92.8H340V92.7H344V90.9H348V90.7H352V89.1H356V85.4H360V85.4H364V86.0H368V84.9H372V80.4H376V76.8H380V74.0" fill="none" stroke="#a9cbdf" stroke-width="2"/><circle cx="380" cy="74.0" r="3.5" fill="#a9cbdf"/>
 <text x="414.0" y="32.0" fill="#a3a8ad" font-size="13" >Changes</text>
-<text x="414.0" y="89.0" fill="#f2f3ee" font-size="21" font-weight="700">109</text>
+<text x="414.0" y="89.0" fill="#f2f3ee" font-size="21" font-weight="700">110</text>
 <text x="414.0" y="110.0" fill="#a3a8ad" font-size="12.5" >since the start</text>
-<text x="414.0" y="127.0" fill="#a3a8ad" font-size="12.5" >+38 % since 23 Dec</text>
+<text x="414.0" y="127.0" fill="#a3a8ad" font-size="12.5" >+39 % since 23 Dec</text>
 <path d="M548 102.0H552V100.5H556V99.1H560V97.6H564V96.1H568V94.6H572V93.2H576V91.7H580V90.2H584V88.7H588V87.3H592V85.8H596V84.3H600V82.8H604V81.4H608V79.9H612V78.4H616V76.9H620V75.5H624V74.0" fill="none" stroke="#a9cbdf" stroke-width="2"/><circle cx="624" cy="74.0" r="3.5" fill="#a9cbdf"/>
 <text x="658.0" y="32.0" fill="#a3a8ad" font-size="13" >Time to merge</text>
 <text x="658.0" y="89.0" fill="#f2f3ee" font-size="21" font-weight="700">0.8 h</text>
