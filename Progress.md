@@ -4,15 +4,15 @@ Updated by itself on 2026-12-24 07:35 UTC, after every CI run.
 
 | Speed | |
 |---|---|
-| Steps merged | **39** |
-| Of these, in the last 7 days | **39** |
+| Steps merged | **40** |
+| Of these, in the last 7 days | **40** |
 | Usual time from pull request to merge | **0.7 h** |
 | Roadmap | **11 of 26** done, 2 started |
 
 | Quality | |
 |---|---|
 | Main branch passed at the first try after a step was merged | **15 of 22** |
-| Automated tests | **1035** |
+| Automated tests | **1055** |
 
 | Lightness, on Linux | Now, and the limit |
 |---|---|
@@ -26,14 +26,13 @@ Quality holds if tests grow with the steps, and memory and size stay under their
 
 ## Being worked on
 
-| Pull request | Step | State | Checks |
-|---|---|---|---|
-| [#105](https://github.com/henildevs/deskweave/pull/105) | 02e: A lost device is called more than once | in review | passing |
+Nothing is open.
 
 ## Every step
 
 | Step | Merged (UTC) | Time to merge | Tests | Memory | Processor, 30 s idle | Size | Main after the merge |
 |---|---|---|---|---|---|---|---|
+| [02e: A lost device is called more than once](https://github.com/henildevs/deskweave/pull/105) | 24 Dec 07:35 | 0.6 h | 1055 | not measured | not measured | not measured | no result yet |
 | [18a: The release says that it is an early version](https://github.com/henildevs/deskweave/pull/99) | 24 Dec 03:19 | 0.0 h | 1035 | 7.1 MB | 0 ms | 5.4 MB | failed |
 | [19b: Checks and budgets for Windows](https://github.com/henildevs/deskweave/pull/98) | 24 Dec 02:43 | 0.3 h | 1013 | 7.0 MB | 0 ms | 5.4 MB | passed |
 | [06: Small repairs in the window, before the first release](https://github.com/henildevs/deskweave/pull/89) | 23 Dec 21:01 | 0.7 h | 936 | not measured | not measured | not measured | passed |

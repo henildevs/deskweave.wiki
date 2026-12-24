@@ -856,5 +856,15 @@
   "opened": "2026-12-24T03:18:06Z",
   "merged": "2026-12-24T03:19:48Z",
   "tests": 1035
+ },
+ "105": {
+  "main": null,
+  "budget": {},
+  "number": 105,
+  "id": "02e",
+  "title": "02e: A lost device is called more than once",
+  "opened": "2026-12-24T07:01:33Z",
+  "merged": "2026-12-24T07:35:05Z",
+  "tests": 1055
  }
 }
