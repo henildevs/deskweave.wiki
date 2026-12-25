@@ -5,15 +5,15 @@
 <path d="M18 216H754" stroke="#5f656a" stroke-opacity=".6"/>
 <text x="18.0" y="238.0" fill="#5f656a" font-size="12" >23 December</text>
 <text x="754.0" y="238.0" fill="#5f656a" font-size="12" text-anchor="end">today</text>
-<path d="M18.0 117.8H36.9V117.3H55.7V116.9H74.6V116.7H93.5V116.3H131.2V116.1H150.1V116.1H169.0V116.0H187.8V113.4H206.7V112.8H225.6V110.8H244.5V109.8H263.3V109.8H282.2V107.0H301.1V107.0H319.9V107.0H338.8V104.3H357.7V104.3H376.6V104.3H395.4V104.3H414.3V104.2H433.2V103.9H452.1V103.7H470.9V103.3H489.8V103.0H508.7V103.0H527.5V102.5H546.4V101.1H565.3V98.9H584.2V98.0H603.0V96.8H621.9V96.4H640.8V96.0H659.6V88.3H678.5V87.2H697.4V82.5H716.3V82.5H735.1V82.0H754" fill="none" stroke="#257de0" stroke-width="2.2"/><circle cx="754" cy="82.0" r="4" fill="#257de0" stroke="#f2f3ee" stroke-width="2"/>
-<path d="M18.0 133.0H36.9V132.5H55.7V132.5H74.6V132.4H93.5V132.1H112.4V132.1H131.2V131.9H150.1V131.9H169.0V131.7H187.8V128.7H206.7V128.1H225.6V127.8H244.5V127.8H263.3V127.8H282.2V127.8H301.1V127.8H319.9V127.8H338.8V127.2H357.7V127.2H376.6V127.2H395.4V127.2H414.3V127.2H433.2V126.9H452.1V126.7H470.9V126.3H489.8V126.2H508.7V126.2H527.5V125.7H546.4V124.3H565.3V122.1H584.2V121.4H603.0V120.2H621.9V119.9H640.8V119.6H659.6V114.3H678.5V113.3H697.4V108.8H716.3V108.8H735.1V106.4H754" fill="none" stroke="#f47230" stroke-width="2.2"/><circle cx="754" cy="106.4" r="4" fill="#f47230" stroke="#f2f3ee" stroke-width="2"/>
-<path d="M433.2 165.9H452.1V166.1H470.9V158.6H489.8V155.9H508.7V155.9H527.5V155.4H546.4V154.2H565.3V141.4H584.2V122.4H603.0V120.4H621.9V115.4H640.8V115.1H659.6V109.8H678.5V108.8H697.4V101.1H716.3V101.1H735.1V101.1H754" fill="none" stroke="#00b894" stroke-width="2.2"/><circle cx="754" cy="101.1" r="4" fill="#00b894" stroke="#f2f3ee" stroke-width="2"/>
+<path d="M18.0 121.0H36.9V120.4H55.7V120.1H74.6V119.9H93.5V119.5H131.2V119.3H150.1V119.3H169.0V119.2H187.8V116.7H206.7V116.1H225.6V114.2H244.5V113.2H263.3V113.2H282.2V110.4H301.1V110.4H319.9V110.4H338.8V107.9H357.7V107.9H376.6V107.9H395.4V107.9H414.3V107.8H433.2V107.5H452.1V107.3H470.9V106.9H489.8V106.6H508.7V106.6H527.5V106.2H546.4V104.7H565.3V102.6H584.2V101.8H603.0V100.6H621.9V100.2H640.8V99.8H659.6V92.3H678.5V91.4H697.4V86.8H716.3V86.8H735.1V86.3H754.0V82.0H754" fill="none" stroke="#257de0" stroke-width="2.2"/><circle cx="754" cy="82.0" r="4" fill="#257de0" stroke="#f2f3ee" stroke-width="2"/>
+<path d="M18.0 135.6H36.9V135.2H55.7V135.2H74.6V135.1H93.5V134.8H112.4V134.8H131.2V134.5H150.1V134.5H169.0V134.4H187.8V131.5H206.7V130.9H225.6V130.6H244.5V130.6H263.3V130.6H282.2V130.6H301.1V130.6H319.9V130.6H338.8V130.1H357.7V130.1H376.6V130.1H395.4V130.1H414.3V130.1H433.2V129.7H452.1V129.5H470.9V129.2H489.8V129.1H508.7V129.1H527.5V128.6H546.4V127.2H565.3V125.1H584.2V124.5H603.0V123.3H621.9V122.9H640.8V122.7H659.6V117.6H678.5V116.6H697.4V112.2H716.3V112.2H735.1V109.9H754.0V109.9H754" fill="none" stroke="#f47230" stroke-width="2.2"/><circle cx="754" cy="109.9" r="4" fill="#f47230" stroke="#f2f3ee" stroke-width="2"/>
+<path d="M433.2 167.5H452.1V167.7H470.9V160.4H489.8V157.8H508.7V157.8H527.5V157.4H546.4V156.1H565.3V143.8H584.2V125.3H603.0V123.5H621.9V118.7H640.8V118.3H659.6V113.2H678.5V112.2H697.4V104.7H716.3V104.7H735.1V104.7H754.0V104.7H754" fill="none" stroke="#00b894" stroke-width="2.2"/><circle cx="754" cy="104.7" r="4" fill="#00b894" stroke="#f2f3ee" stroke-width="2"/>
 <path d="M759 82.0L768 82.0" stroke="#5f656a" stroke-opacity=".4"/>
-<text x="772" y="83.0" font-size="12.5" fill="#5f656a"><tspan font-size="15" font-weight="700" fill="#1b1f22">1,183</tspan> Linux</text>
-<text x="772.0" y="98.0" fill="#5f656a" font-size="12" >+17 % since 24 Dec</text>
-<path d="M759 101.1L768 118.0" stroke="#5f656a" stroke-opacity=".4"/>
+<text x="772" y="83.0" font-size="12.5" fill="#5f656a"><tspan font-size="15" font-weight="700" fill="#1b1f22">1,222</tspan> Linux</text>
+<text x="772.0" y="98.0" fill="#5f656a" font-size="12" >+18 % since 24 Dec</text>
+<path d="M759 104.7L768 118.0" stroke="#5f656a" stroke-opacity=".4"/>
 <text x="772" y="119.0" font-size="12.5" fill="#5f656a"><tspan font-size="15" font-weight="700" fill="#1b1f22">1,015</tspan> Windows</text>
-<text x="772.0" y="134.0" fill="#5f656a" font-size="12" >+86 % since 24 Dec</text>
-<path d="M759 106.4L768 154.0" stroke="#5f656a" stroke-opacity=".4"/>
+<text x="772.0" y="134.0" fill="#5f656a" font-size="12" >+54 % since 24 Dec</text>
+<path d="M759 109.9L768 154.0" stroke="#5f656a" stroke-opacity=".4"/>
 <text x="772" y="155.0" font-size="12.5" fill="#5f656a"><tspan font-size="15" font-weight="700" fill="#1b1f22">968</tspan> Mac</text>
-<text x="772.0" y="170.0" fill="#5f656a" font-size="12" >+20 % since 24 Dec</text></svg>
+<text x="772.0" y="170.0" fill="#5f656a" font-size="12" >+17 % since 24 Dec</text></svg>
