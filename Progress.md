@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/numbers-dark.svg"><img alt="In numbers" src="images/numbers-light.svg" width="100%"></picture>
 
-**Out now: Weave 0.1.2**, since 25 December 2026. [Get it](https://github.com/henildevs/deskweave/releases/latest)
+**Out now: Weave 0.2.0**, since 25 December 2026. [Get it](https://github.com/henildevs/deskweave/releases/latest)
 
 ## Are we on the road?
 
@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 102,925, Changes: 128, Time to merge: 1.2 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 102,925, Changes: 129, Time to merge: 1.2 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
@@ -55,8 +55,8 @@
 - **Do not compare the memory of two systems.** Each counts it in its own way. With the app open, two measurements are added, and what both parts share counts twice.
 - **Small print of the measurements.** 0 ms means less than one step of the clock, on Linux 10 ms. "Own memory" leaves out the program file and what is shared with others. On Windows, "Files on" and "Clipboard on" are measured without the icon. In the charts each change takes the same width; under "Every measurement" it is real time.
 - **Tests cannot replace people.** Real mice, screens and networks are tried by hand.
-- **Downloads of 0.1.2:** 29, our own trials included.
+- **Downloads of 0.2.0:** 12, our own trials included.
 
 </details>
 
-<sub>Written by itself on 25 December 2026, 19:28 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
+<sub>Written by itself on 25 December 2026, 20:18 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
