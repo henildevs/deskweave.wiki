@@ -19,10 +19,11 @@ flowchart TB
     MAC["Mac or Windows computer<br/>deskweaved"]
     PH["Android phone<br/>KDE Connect app"]
     LX <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764<br/>plus deskweave.* packets"| MAC
-    LX -.->|"fast input lane (04)<br/>UDP, AES-256-GCM<br/>keys from the TLS exporter"| MAC
+    LX <==>|"fast input lane<br/>UDP, AES-256-GCM<br/>keys from the TLS exporter"| MAC
     LX <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764"| PH
     MAC <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764"| PH
-    LX -.->|"payloads (07): TCP 1739-1764<br/>ADB and scrcpy-server (10)"| PH
+    LX <==>|"files and pictures<br/>TCP 1739-1764"| PH
+    LX -.->|"ADB and scrcpy-server (10)"| PH
     DISC[["Discovery on the local network<br/>UDP 1716 broadcast<br/>mDNS _kdeconnect._udp, port 5353"]]
     PH ~~~ DISC
     classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF

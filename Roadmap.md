@@ -4,14 +4,13 @@
 
 ## Now: filling gaps
 
-**[Weave 0.2.0](https://github.com/henildevs/deskweave/releases/tag/v0.2.0) runs on Windows 11, too.** For Windows it is an early version. Nobody has signed the file, so Windows warns when you
+**[Weave 0.2.1](https://github.com/henildevs/deskweave/releases/tag/v0.2.1) is the newest version.** It runs on Linux, Mac and Windows 11. For Windows it is an early version. Nobody has signed the file, so Windows warns when you
 open it. GitHub's machines have tried it a lot, but nobody has used it on a real computer yet. [What to do, and what is missing](https://github.com/henildevs/deskweave/blob/main/docs/install.md#windows)
 
 These are being built now:
 
 - **Windows**: drag files over the edge to another computer (19)
-- **Linux**: being controlled goes through code of our own (04)
-- **Mac**: an icon in the menu bar (18b)
+- **Linux**: controlling other computers goes through code of our own (04)
 
 ## Then
 
