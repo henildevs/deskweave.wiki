@@ -145,17 +145,10 @@
 <circle cx="768" cy="444.1" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="440.0" fill="#f2f3ee" font-size="14" font-weight="700">16 ms</text>
 <text x="780.0" y="456.0" fill="#a3a8ad" font-size="12" >of 35 ms</text>
-<text x="240.0" y="484.0" fill="#a3a8ad" font-size="12" >Time to start, with background part</text>
+<text x="240.0" y="484.0" fill="#a3a8ad" font-size="12" >Time until it shows</text>
 <path d="M240 494.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M299.3 514.8H299.6V513.8H300.2V512.1H301.2V513.8H324.0V520H299.3Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M299.3 514.8H299.6V513.8H300.2V512.1H301.2V513.8H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
-<circle cx="324" cy="513.8" r="2.5" fill="#a9cbdf"/>
-<text x="336.0" y="504.0" fill="#f2f3ee" font-size="14" font-weight="700">60 ms</text>
-<text x="336.0" y="520.0" fill="#a3a8ad" font-size="12" >of 250 ms, +20 %</text>
-<text x="462.0" y="484.0" fill="#a3a8ad" font-size="12" >Time until it shows</text>
-<path d="M462 494.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M524.3 515.2H526.7V516.0H527.7V516.6H529.9V515.8H530.9V516.9H533.7V516.4H535.1V516.0H535.4V516.6H544.6V516.8H546.0V520H524.3Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M524.3 515.2H526.7V516.0H527.7V516.6H529.9V515.8H530.9V516.9H533.7V516.4H535.1V516.0H535.4V516.6H544.6V516.8H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
-<circle cx="546" cy="516.8" r="2.5" fill="#a9cbdf"/>
-<text x="558.0" y="504.0" fill="#f2f3ee" font-size="14" font-weight="700">31 ms</text>
-<text x="558.0" y="520.0" fill="#a3a8ad" font-size="12" >of 250 ms, -33 %</text></svg>
+<path d="M302.3 515.2H304.7V516.0H305.7V516.6H307.9V515.8H308.9V516.9H311.7V516.4H313.1V516.0H313.4V516.6H322.6V516.8H324.0V520H302.3Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M302.3 515.2H304.7V516.0H305.7V516.6H307.9V515.8H308.9V516.9H311.7V516.4H313.1V516.0H313.4V516.6H322.6V516.8H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<circle cx="324" cy="516.8" r="2.5" fill="#a9cbdf"/>
+<text x="336.0" y="504.0" fill="#f2f3ee" font-size="14" font-weight="700">31 ms</text>
+<text x="336.0" y="520.0" fill="#a3a8ad" font-size="12" >of 250 ms, -33 %</text></svg>

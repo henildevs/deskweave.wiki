@@ -6,7 +6,7 @@
 
 ## Are we on the road?
 
-**12 of 26 milestones are built.** Now: Windows, 12 of 17 parts. [The whole road](Roadmap)
+**12 of 26 milestones are built.** Now: Windows, 13 of 17 parts. [The whole road](Roadmap)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 98,546, Changes: 120, Time to merge: 0.9 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 98,739, Changes: 121, Time to merge: 0.9 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
@@ -41,9 +41,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-mac-dark.svg"><img alt="Memory, app: 17.2 MB of 18.9 MB; Memory, at rest: 4.1 MB of 8.4 MB; Memory, clipboard for a device that is away: 4.3 MB of 8.4 MB; Memory, files for a device that is away: 4.2 MB of 8.4 MB; Memory, notifications of a device that is away: 4.1 MB of 8.4 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, notifications of a device that is away: 0 ms of 20 ms; Size, app: 6.0 MB of 10.0 MB; Size, background part: 2.7 MB of 4.2 MB; Size, command: 420 KB of 2.6 MB" src="images/progress-every-mac-light.svg" width="100%"></picture>
 
-**Windows, 23 measurements**
+**Windows, 22 measurements**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-windows-dark.svg"><img alt="App: processor time in 30 s, at rest: 16 ms of 35 ms; App: time to start, with the daemon: 60 ms of 250 ms; App: time until it shows: 31 ms of 250 ms; Memory, app: 25.6 MB of 28.3 MB; Memory, at rest: 13.0 MB of 13.6 MB; Memory, be controlled by a device that is away: 10.0 MB of 10.9 MB; Memory, clipboard for a device that is away: 10.8 MB of 11.7 MB; Memory, files for a device that is away: 12.5 MB of 13.2 MB; Memory, icon off: 8.7 MB of 10.5 MB; Own memory, app: 7.0 MB of 7.9 MB; Own memory, at rest: 2.2 MB of 2.5 MB; Own memory, be controlled by a device that is away: 1.8 MB of 2.1 MB; Own memory, clipboard for a device that is away: 2.0 MB of 2.2 MB; Own memory, files for a device that is away: 2.2 MB of 2.4 MB; Own memory, icon off: 1.5 MB of 2.1 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, be controlled by a device that is away: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, icon off: 0 ms of 20 ms; Size, app: 5.9 MB of 6.3 MB; Size, background part: 2.7 MB of 2.7 MB; Size, command: 319 KB of 328 KB" src="images/progress-every-windows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-every-windows-dark.svg"><img alt="App: processor time in 30 s, at rest: 16 ms of 35 ms; App: time until it shows: 31 ms of 250 ms; Memory, app: 25.6 MB of 28.3 MB; Memory, at rest: 13.0 MB of 13.6 MB; Memory, be controlled by a device that is away: 10.0 MB of 10.9 MB; Memory, clipboard for a device that is away: 10.8 MB of 11.7 MB; Memory, files for a device that is away: 12.5 MB of 13.2 MB; Memory, icon off: 8.7 MB of 10.5 MB; Own memory, app: 7.0 MB of 7.9 MB; Own memory, at rest: 2.2 MB of 2.5 MB; Own memory, be controlled by a device that is away: 1.8 MB of 2.1 MB; Own memory, clipboard for a device that is away: 2.0 MB of 2.2 MB; Own memory, files for a device that is away: 2.2 MB of 2.4 MB; Own memory, icon off: 1.5 MB of 2.1 MB; Processor time in 30 s, at rest: 0 ms of 20 ms; Processor time in 30 s, be controlled by a device that is away: 0 ms of 20 ms; Processor time in 30 s, clipboard for a device that is away: 0 ms of 20 ms; Processor time in 30 s, files for a device that is away: 0 ms of 20 ms; Processor time in 30 s, icon off: 0 ms of 20 ms; Size, app: 5.9 MB of 6.3 MB; Size, background part: 2.7 MB of 2.7 MB; Size, command: 319 KB of 328 KB" src="images/progress-every-windows-light.svg" width="100%"></picture>
 
 
 </details>
