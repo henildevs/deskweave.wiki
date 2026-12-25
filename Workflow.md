@@ -189,7 +189,7 @@ flowchart TB
 The checks run side by side. One that already passed with exactly the same files is not repeated, also not
 after the merge. The full run repeats everything and adds Apple silicon. It is started by hand, and a release
 is only built from a commit that passed it. The limits are on
-[Architecture](Architecture#idle-means-asleep-one-thread-no-polling).
+[Architecture](Architecture#asleep-means-asleep).
 
 </details>
 
@@ -202,7 +202,7 @@ How a release is made.
 ```mermaid
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
-    A["Full run on one commit of main,<br/>with Apple silicon"] --> B["The files for Linux and Mac<br/>are built again from that commit"]
+    A["Full run on one commit of main,<br/>with Apple silicon"] --> B["The files for Linux, Mac and Windows<br/>are built again from that commit"]
     B --> C["Each one is installed, started<br/>and removed on clean systems"]
     C --> D["A draft that nobody else sees:<br/>commit, checksums and origin are compared"]
     D --> E["Published"]

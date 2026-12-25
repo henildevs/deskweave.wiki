@@ -1,15 +1,21 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/next-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/next-light.svg" width="100%" alt="What comes next"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-light.svg" width="100%" alt="The ribbon as a road. Done: connect, clipboard, mouse, files, window, messages, version 0.1. Now: Windows. Still to come: screens, more devices, calls and SMS, phone screen, second screen, sound"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-light.svg" width="100%" alt="The ribbon as a road. Done: connect, clipboard, mouse, files, window, messages, version 0.1, Windows, version 0.2. Now: filling gaps. Still to come: screens, more devices, calls and SMS, phone screen, second screen, sound"></picture>
 
-## Now: Windows
+## Now: filling gaps
 
-The window, single files, the icon beside the clock and starting at login are in. The clipboard is being built. Folders, mouse and keyboard, and the
-installer follow. [The plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md)
+**[Weave 0.2.0](https://github.com/henildevs/deskweave/releases/tag/v0.2.0) runs on Windows 11, too.** For Windows it is an early version. Nobody has signed the file, so Windows warns when you
+open it. GitHub's machines have tried it a lot, but nobody has used it on a real computer yet. [What to do, and what is missing](https://github.com/henildevs/deskweave/blob/main/docs/install.md#windows)
+
+These are being built now:
+
+- **Windows**: drag files over the edge to another computer (19)
+- **Linux**: being controlled goes through code of our own (04)
+- **Mac**: an icon in the menu bar (18b)
 
 ## Then
 
-- **Screens**: see and control the other computer (11)
+- **Screens**: see and control the other computer (11). Before it begins, all of Weave is reviewed
 - **More devices**: three or more computers on one desk (15)
 
 ## Later
@@ -42,6 +48,8 @@ They are large, so they wait until somebody needs them. [Do you?](https://github
 | 08 | Messages of the phone | see them and answer | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/08-notifications.md) |
 | 18a | First release | for Mac and Linux | [0.1.0](https://github.com/henildevs/deskweave/releases/tag/v0.1.0), 24 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/18a-release.md) |
 | | Second release | back sooner after sleep, and the Mac keeps its permission after an update | [0.1.1](https://github.com/henildevs/deskweave/releases/tag/v0.1.1), 24 December 2026 | [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.1.1) |
+| | Third release | a new picture of your desk, pop-ups for dragged files, a new logo | [0.1.2](https://github.com/henildevs/deskweave/releases/tag/v0.1.2), 25 December 2026 | [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.1.2) |
+| 19 | Windows | mouse and keyboard, clipboard, files and an installer for Windows 11. Early: not signed, and not yet used on a real computer | [0.2.0](https://github.com/henildevs/deskweave/releases/tag/v0.2.0), 25 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md), [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.2.0) |
 
 </details>
 

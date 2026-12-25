@@ -1,6 +1,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/start-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/start-light.svg" width="100%" alt="In three steps"></picture>
 
-[Install Weave](https://github.com/henildevs/deskweave/blob/main/docs/install.md) on both computers first. Both have to be in the same network.
+[Install Weave](https://github.com/henildevs/deskweave/blob/main/docs/install.md) on both computers first: Linux, Mac or Windows 11. Both have to be in the same network.
+
+On Windows this is an early version, and nobody has signed it. So Windows warns when you open the file. [What it means](https://github.com/henildevs/deskweave/blob/main/docs/install.md#windows-warns-at-the-first-start)
 
 ## 1. Open it on both
 
@@ -49,6 +51,7 @@ Many phones put apps to sleep. Change this for KDE Connect:
 
 - Are both in the same network? A guest network often keeps devices apart.
 - On a Mac, allow "Local Network" for Weave: System Settings, "Privacy & Security".
+- On Windows, allow private networks for Weave: Windows Security, "Firewall & network protection". [Step by step](https://github.com/henildevs/deskweave/blob/main/docs/install.md#the-question-of-the-firewall)
 - On Linux with a firewall, open the ports 1716 to 1764. [The commands](https://github.com/henildevs/deskweave/blob/main/docs/install.md#linux)
 
 </details>
@@ -57,13 +60,18 @@ Many phones put apps to sleep. Change this for KDE Connect:
 
 - Both sides have to say yes: "Mouse and keyboard" on the one, "Its mouse and keyboard" on the other.
 - A Mac also has to allow "Accessibility" for Weave: System Settings, "Privacy & Security".
-- It is known that the mouse of a controlled computer cannot go over the edge on Wayland: [#119](https://github.com/henildevs/deskweave/issues/119)
+- On Windows the pointer stays, on purpose, while the computer is locked, while it asks "Do you want to allow", or while a program opened as
+  administrator is in front. The app says why.
 
 </details>
 
 <details><summary><b>There is no icon in the panel</b></summary><br>
 
-GNOME needs the extension "AppIndicator and KStatusNotifierItem Support". Ubuntu has it already. On a Mac there is no icon yet.
+GNOME needs the extension "AppIndicator and KStatusNotifierItem Support". Ubuntu has it already.
+
+On Windows it is behind the small arrow beside the clock. Drag it from there to the clock to see it always.
+
+On a Mac there is no icon yet.
 
 </details>
 

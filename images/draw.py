@@ -11,8 +11,8 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 STATIONS = ['Connect', 'Clipboard', 'Mouse', 'Files', 'Window', 'Messages', 'Version 0.1', 'Windows',
-            'Screens', 'More devices', 'Calls, SMS', 'Phone screen', 'Second screen', 'Sound']
-NOW = 7  # the station that is being worked on; all before it are done
+            'Version 0.2', 'Filling gaps', 'Screens', 'More devices', 'Calls, SMS', 'Phone screen', 'Second screen', 'Sound']
+NOW = 9  # the station that is being worked on; all before it are done
 
 HERE = os.path.dirname(os.path.abspath(__file__)); F = sys.argv[1] + '/crates/deskweave-ui/ui/'
 HEAD = TTFont(F + 'headings.ttf'); TEXT = instantiateVariableFont(TTFont(F + 'font.ttf'), {'wght': 560})
@@ -138,7 +138,8 @@ def road(th):
     for b in range(5): out += f'<defs><path id="n{b}" d="{line(q[b][max(0, k - 9):len(pts) - [6, 0, 9, 3, 5][b]])}"/></defs>' + band(b, 'n', th['grey'][b])
     for b in range(5): out += band(b, 'r', th['b'][b]) + lights(q[b][:k - [4, 0, 6, 2, 3][b]], T, f'r{b}', 320, 14)
     for i, ((x, y), name) in enumerate(zip(at, STATIONS)):
-        out += say(name, 40 if i != NOW else 46, x, y - 46, th['ink'] if i <= NOW else th['dim'], HEAD if i == NOW else TEXT, 'c')
+        aside = 26 if i and i % 8 == 0 else 0  # there the ribbon comes from above, and a long name would touch it
+        out += say(name, 40 if i != NOW else 46, x + aside, y - 46, th['ink'] if i <= NOW else th['dim'], HEAD if i == NOW else TEXT, 'c')
         if i == NOW: out += f'<path d="M0 0V30L8 22.5H23Z" transform="translate({x - 6} {y - 8}) scale(2.1)" fill="#fff" stroke="#1b1f22" stroke-width="2.4" stroke-linejoin="round"/>'
     save(f'road-{th["name"]}.svg', svg(top + 2 * R * (rows - 1) + 60, f'Done: {", ".join(STATIONS[:NOW])}. Now: {STATIONS[NOW]}. Still to come: {", ".join(STATIONS[NOW + 1:])}.', out, RUN.replace('.07', '.045')))
 

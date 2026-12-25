@@ -2,7 +2,7 @@
 
 - **Direct.** Your devices talk to each other in your own network. No account, no server.
 - **Private.** What your devices send each other is encrypted, and only those that you connected may do anything.
-- **Light.** One small program waits, and sleeps until something happens. It needs about 7 MB of memory; [TwinDesk](https://github.com/InukaAsith/TwinDesk) names 150 MB in its README. [The numbers](Progress)
+- **Light.** One small program waits, and sleeps until something happens. It needs about 7 MB of memory on Linux, 4 MB on a Mac and 13 MB on Windows; [TwinDesk](https://github.com/InukaAsith/TwinDesk) names 150 MB in its README. [The numbers](Progress)
 
 In the drawings, a dashed edge means: planned, not built yet. An orange edge shows what the drawing is about.
 
@@ -16,7 +16,7 @@ It is the protocol of KDE Connect. So your phone needs no app of ours.
 %%{init: {"theme": "base", "flowchart": {"wrappingWidth": 320}, "fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif", "themeVariables": {"fontSize": "14px", "primaryColor": "#FFFFFF", "primaryTextColor": "#1b1f22", "primaryBorderColor": "#93a9b8", "secondaryColor": "#f2f3ee", "tertiaryColor": "#f2f3ee", "lineColor": "#5d7487", "textColor": "#1b1f22", "clusterBkg": "#f2f3ee", "clusterBorder": "#93a9b8", "edgeLabelBackground": "#FFFFFF", "noteBkgColor": "#f2f3ee", "noteBorderColor": "#93a9b8", "noteTextColor": "#1b1f22", "actorBkg": "#FFFFFF", "actorBorder": "#93a9b8", "actorTextColor": "#1b1f22", "actorLineColor": "#93a9b8", "signalColor": "#5d7487", "signalTextColor": "#1b1f22", "labelBoxBkgColor": "#f2f3ee", "labelBoxBorderColor": "#93a9b8", "labelTextColor": "#1b1f22", "loopTextColor": "#1b1f22", "sequenceNumberColor": "#FFFFFF", "transitionColor": "#5d7487", "xyChart": {"backgroundColor": "#FFFFFF", "titleColor": "#1b1f22", "xAxisLabelColor": "#5d7487", "yAxisLabelColor": "#5d7487", "xAxisTitleColor": "#5d7487", "yAxisTitleColor": "#5d7487", "xAxisLineColor": "#93a9b8", "yAxisLineColor": "#93a9b8", "xAxisTickColor": "#93a9b8", "yAxisTickColor": "#93a9b8", "plotColorPalette": "#cf6547"}}}}%%
 flowchart TB
     LX["Linux computer<br/>deskweaved"]
-    MAC["Mac<br/>deskweaved"]
+    MAC["Mac or Windows computer<br/>deskweaved"]
     PH["Android phone<br/>KDE Connect app"]
     LX <==>|"KDE Connect 8 over TLS<br/>TCP 1716-1764<br/>plus deskweave.* packets"| MAC
     LX -.->|"fast input lane (04)<br/>UDP, AES-256-GCM<br/>keys from the TLS exporter"| MAC
@@ -34,8 +34,8 @@ flowchart TB
 ```
 
 The phone runs the unchanged KDE Connect app. Computers add their own `deskweave.*` packets,
-which other KDE Connect clients ignore. Dotted arrows are proposed. The Mac links work the same
-way as the Linux ones; the diagram draws them once.
+which other KDE Connect clients ignore. Dotted arrows are proposed. All computers are connected
+in the same way, also two of the same kind; the diagram draws it once.
 
 </details>
 
@@ -72,7 +72,8 @@ flowchart TB
     class MD proposed
 ```
 
-Slint, wgpu, codecs and WebRTC are never linked into `deskweaved`.
+Slint, wgpu, codecs and WebRTC are never linked into `deskweaved`. On Windows the control socket is a named pipe that only
+you can open, and the icon, the clipboard and the mouse have threads of their own.
 
 </details>
 
@@ -98,7 +99,7 @@ flowchart TB
         direction LR
         ID["identity<br/>device ID, P-384 key,<br/>certificate"] ~~~ LIM["limits<br/>rate limiter,<br/>pair-failure lockout"] ~~~ DAE["daemon<br/>control socket server"] ~~~ CORE["deskweave-core<br/>ipc, paths"]
     end
-    FEAT["features, only for paired devices you allow<br/>kvm: mouse and keyboard (04)<br/>clipboard (03)<br/>files (07)<br/>notifications (08)<br/>icon in the Linux panel (06)"]
+    FEAT["features, only for paired devices you allow<br/>kvm: mouse and keyboard (04)<br/>clipboard (03)<br/>files (07)<br/>notifications (08)<br/>icon in the Linux panel<br/>or beside the clock of Windows (06)"]
     FIND --> CONN
     CONN --- HELP
     CONN -->|"paired links only"| FEAT
@@ -228,6 +229,10 @@ flowchart LR
         MCD["config and data folder<br/>~/Library/Application Support/deskweave"]
         MR["runtime folder<br/>$TMPDIR/deskweave"]
     end
+    subgraph WIN["Windows"]
+        WCD["config and data folder<br/>%LOCALAPPDATA%\deskweave"]
+        WR["no runtime folder:<br/>a named pipe in place of the socket"]
+    end
     CFG["config.json<br/>device name<br/>announceTo, mdns"]
     IDF["identity/<br/>key.pem, cert.pem"]
     TRU["trusted/<br/>one .json per paired device"]
@@ -240,6 +245,9 @@ flowchart LR
     MCD --> IDF
     MCD --> TRU
     MR --> SOCK
+    WCD --> CFG
+    WCD --> IDF
+    WCD --> TRU
     classDef done fill:#4f6b3f,stroke:#4f6b3f,color:#FFFFFF
     classDef wip fill:#a8432b,stroke:#a8432b,color:#FFFFFF
     classDef focus stroke:#cf6547,stroke-width:2px
@@ -354,18 +362,18 @@ flowchart TB
 
 A paired device may do nothing until you allow it. CI enforces these limits on every pull request:
 
-| Measured in CI | Limit | Linux | Intel Mac |
-|---|---|---|---|
-| Memory while idle, all of it | 7.5 MiB on Linux, 8 MiB on Mac | 6.8 MiB | 3.8 MiB |
-| Memory while idle, only its own | 1 MiB | 0.5 MiB | not checked |
-| CPU used over 30 s idle | 20 ms | 0 ms | 0 ms |
-| Threads | exactly 1 | 1 | not checked |
-| Background program size | 5.5 MiB on Linux, 4 MiB on Mac | 5.2 MiB | 2.5 MiB |
-| Window: size | 9.5 MiB | 9.1 MiB | under the limit |
-| Window: memory while open | 20 MiB | 14.2 MiB | not checked |
+| Measured in CI | Linux | Limit | Intel Mac | Limit | Windows | Limit |
+|---|---|---|---|---|---|---|
+| Memory while idle, all of it | 6.7 MiB | 7.5 MiB | 3.9 MiB | 8 MiB | 12.3 MiB | 13 MiB |
+| Memory while idle, only its own | 0.5 MiB | 1 MiB | not checked | | 2.2 MiB | 2.4 MiB |
+| CPU used over 30 s idle | 0 ms | 20 ms | 0 ms | 20 ms | 0 ms | 20 ms |
+| Threads | 1 | exactly 1 | not checked | | not checked | |
+| Background program size | 5.2 MiB | 5.5 MiB | 2.5 MiB | 4 MiB | 2.60 MiB | 2.63 MiB |
+| App: size | 9.2 MiB | 9.5 MiB | 5.7 MiB | 9.5 MiB | 5.7 MiB | 6 MiB |
+| App: memory while open | 14.1 MiB | 20 MiB | 16.9 MiB | 18 MiB | 24.5 MiB | 27 MiB |
 
 A change that goes over a limit fails CI. "All of it" includes the
-program file itself and system libraries that other programs share. Numbers of version 0.1.0, from 24 December 2026.
+program file itself and system libraries that other programs share. Measured on 25 December 2026, right before version 0.2.0. [The newest numbers](Progress)
 
 </details>
 
