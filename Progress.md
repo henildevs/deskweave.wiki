@@ -6,7 +6,7 @@
 
 ## Are we on the road?
 
-**12 of 26 milestones are built.** Now: Mouse and keyboard (KVM), 5 of 6 parts and Windows, 14 of 17 parts. [The whole road](Roadmap)
+**13 of 26 milestones are built.** Now: Windows, 14 of 17 parts. [The whole road](Roadmap)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 104,229, Changes: 131, Time to merge: 1.2 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 107,142, Changes: 132, Time to merge: 1.2 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
