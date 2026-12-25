@@ -49,7 +49,7 @@ They are large, so they wait until somebody needs them. [Do you?](https://github
 | 18a | First release | for Mac and Linux | [0.1.0](https://github.com/henildevs/deskweave/releases/tag/v0.1.0), 24 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/18a-release.md) |
 | | Second release | back sooner after sleep, and the Mac keeps its permission after an update | [0.1.1](https://github.com/henildevs/deskweave/releases/tag/v0.1.1), 24 December 2026 | [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.1.1) |
 | | Third release | a new picture of your desk, pop-ups for dragged files, a new logo | [0.1.2](https://github.com/henildevs/deskweave/releases/tag/v0.1.2), 25 December 2026 | [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.1.2) |
-| 19 | Windows | mouse and keyboard, clipboard, files and an installer for Windows 11. Early: not signed, and not yet used on a real computer | [0.2.0](https://github.com/henildevs/deskweave/releases/tag/v0.2.0), 25 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md), [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.2.0) |
+| 19 | Windows | mouse and keyboard, clipboard, files and an installer for Windows 11. Early: not signed, and not yet used on a real computer | [0.2.0](https://github.com/henildevs/deskweave/releases/tag/v0.2.0), 26 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/19-windows.md), [what is new](https://github.com/henildevs/deskweave/releases/tag/v0.2.0) |
 
 </details>
 
