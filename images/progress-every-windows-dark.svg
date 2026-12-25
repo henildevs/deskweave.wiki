@@ -4,22 +4,22 @@
 <text x="18.0" y="70.0" fill="#f2f3ee" font-size="15" font-weight="700">Size</text>
 <text x="240.0" y="70.0" fill="#a3a8ad" font-size="12" >App</text>
 <path d="M240 80.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M306.0 81.5H306.4V81.5H307.1V81.4H308.2V81.4H309.4V81.4H312.1V81.4H313.2V81.4H315.7V81.4H316.7V81.4H319.9V81.4H321.5V81.4H321.8V81.4H324.0V106H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M306.0 81.5H306.4V81.5H307.1V81.4H308.2V81.4H309.4V81.4H312.1V81.4H313.2V81.4H315.7V81.4H316.7V81.4H319.9V81.4H321.5V81.4H321.8V81.4H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M306.0 81.5H306.3V81.5H307.0V81.4H308.2V81.4H309.3V81.4H312.0V81.4H313.2V81.4H315.6V81.4H316.6V81.4H319.8V81.4H321.4V81.4H321.7V81.4H324.0V106H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M306.0 81.5H306.3V81.5H307.0V81.4H308.2V81.4H309.3V81.4H312.0V81.4H313.2V81.4H315.6V81.4H316.6V81.4H319.8V81.4H321.4V81.4H321.7V81.4H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="81.4" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="90.0" fill="#f2f3ee" font-size="14" font-weight="700">5.9 MB</text>
 <text x="336.0" y="106.0" fill="#a3a8ad" font-size="12" >of 6.3 MB</text>
 <text x="462.0" y="70.0" fill="#a3a8ad" font-size="12" >Background part</text>
 <path d="M462 80.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M523.2 87.1H523.8V87.1H523.9V87.1H526.5V87.1H527.0V86.7H527.4V86.7H528.0V86.7H528.4V86.7H529.1V85.1H530.2V84.4H531.4V84.4H534.1V84.5H535.2V84.4H537.7V82.2H538.7V80.6H541.9V80.4H543.5V80.2H543.8V80.2H546.0V106H523.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M523.2 87.1H523.8V87.1H523.9V87.1H526.5V87.1H527.0V86.7H527.4V86.7H528.0V86.7H528.4V86.7H529.1V85.1H530.2V84.4H531.4V84.4H534.1V84.5H535.2V84.4H537.7V82.2H538.7V80.6H541.9V80.4H543.5V80.2H543.8V80.2H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M523.2 87.1H523.8V87.1H523.8V87.1H526.4V87.1H526.9V86.7H527.3V86.7H528.0V86.7H528.3V86.7H529.0V85.1H530.2V84.4H531.3V84.4H534.0V84.5H535.2V84.4H537.6V82.2H538.6V80.6H541.8V80.4H543.4V80.2H543.7V80.2H546.0V106H523.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M523.2 87.1H523.8V87.1H523.8V87.1H526.4V87.1H526.9V86.7H527.3V86.7H528.0V86.7H528.3V86.7H529.0V85.1H530.2V84.4H531.3V84.4H534.0V84.5H535.2V84.4H537.6V82.2H538.6V80.6H541.8V80.4H543.4V80.2H543.7V80.2H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="80.2" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="90.0" fill="#f2f3ee" font-size="14" font-weight="700">2.7 MB</text>
 <text x="558.0" y="106.0" fill="#a3a8ad" font-size="12" >of 2.7 MB, +34 %</text>
 <text x="684.0" y="70.0" fill="#a3a8ad" font-size="12" >Command</text>
 <path d="M684 80.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M745.2 82.7H745.8V82.7H745.9V82.7H748.5V82.7H749.0V80.8H749.4V80.8H750.0V80.8H750.4V80.8H751.1V80.7H752.2V80.8H753.4V80.8H756.1V80.8H757.2V80.8H759.7V80.7H760.7V80.7H763.9V80.7H765.5V80.7H765.8V80.7H768.0V106H745.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M745.2 82.7H745.8V82.7H745.9V82.7H748.5V82.7H749.0V80.8H749.4V80.8H750.0V80.8H750.4V80.8H751.1V80.7H752.2V80.8H753.4V80.8H756.1V80.8H757.2V80.8H759.7V80.7H760.7V80.7H763.9V80.7H765.5V80.7H765.8V80.7H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M745.2 82.7H745.8V82.7H745.8V82.7H748.4V82.7H748.9V80.8H749.3V80.8H750.0V80.8H750.3V80.8H751.0V80.7H752.2V80.8H753.3V80.8H756.0V80.8H757.2V80.8H759.6V80.7H760.6V80.7H763.8V80.7H765.4V80.7H765.7V80.7H768.0V106H745.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M745.2 82.7H745.8V82.7H745.8V82.7H748.4V82.7H748.9V80.8H749.3V80.8H750.0V80.8H750.3V80.8H751.0V80.7H752.2V80.8H753.3V80.8H756.0V80.8H757.2V80.8H759.6V80.7H760.6V80.7H763.8V80.7H765.4V80.7H765.7V80.7H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="80.7" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="90.0" fill="#f2f3ee" font-size="14" font-weight="700">318 KB</text>
 <text x="780.0" y="106.0" fill="#a3a8ad" font-size="12" >of 328 KB</text>
@@ -29,133 +29,133 @@
 <text x="684.0" y="150.0" fill="#a3a8ad" font-size="12" >Processor time in 30 s</text>
 <text x="18.0" y="182.0" fill="#f2f3ee" font-size="13" >At rest</text>
 <path d="M240 166.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M301.2 175.6H301.8V175.6H301.9V175.6H304.5V175.6H305.0V176.5H305.4V176.6H306.0V176.6H306.4V176.6H307.1V176.4H308.2V167.8H309.4V167.9H312.1V167.8H313.2V167.9H315.7V167.6H316.7V167.6H319.9V167.4H321.5V167.4H321.8V167.3H324.0V192H301.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M301.2 175.6H301.8V175.6H301.9V175.6H304.5V175.6H305.0V176.5H305.4V176.6H306.0V176.6H306.4V176.6H307.1V176.4H308.2V167.8H309.4V167.9H312.1V167.8H313.2V167.9H315.7V167.6H316.7V167.6H319.9V167.4H321.5V167.4H321.8V167.3H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M301.2 175.6H301.8V175.6H301.8V175.6H304.4V175.6H304.9V176.5H305.3V176.6H306.0V176.6H306.3V176.6H307.0V176.4H308.2V167.8H309.3V167.9H312.0V167.8H313.2V167.9H315.6V167.6H316.6V167.6H319.8V167.4H321.4V167.4H321.7V167.3H324.0V192H301.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M301.2 175.6H301.8V175.6H301.8V175.6H304.4V175.6H304.9V176.5H305.3V176.6H306.0V176.6H306.3V176.6H307.0V176.4H308.2V167.8H309.3V167.9H312.0V167.8H313.2V167.9H315.6V167.6H316.6V167.6H319.8V167.4H321.4V167.4H321.7V167.3H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="167.3" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="176.0" fill="#f2f3ee" font-size="14" font-weight="700">12.9 MB</text>
 <text x="336.0" y="192.0" fill="#a3a8ad" font-size="12" >of 13.6 MB, +60 %</text>
 <path d="M462 166.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M523.2 176.5H523.8V176.7H523.9V176.6H526.5V176.8H527.0V177.3H527.4V177.3H528.0V177.7H528.4V177.3H529.1V177.5H530.2V169.1H531.4V169.3H534.1V168.9H535.2V169.4H537.7V168.1H538.7V169.1H541.9V168.4H543.5V168.7H543.8V168.3H546.0V192H523.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M523.2 176.5H523.8V176.7H523.9V176.6H526.5V176.8H527.0V177.3H527.4V177.3H528.0V177.7H528.4V177.3H529.1V177.5H530.2V169.1H531.4V169.3H534.1V168.9H535.2V169.4H537.7V168.1H538.7V169.1H541.9V168.4H543.5V168.7H543.8V168.3H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M523.2 176.5H523.8V176.7H523.8V176.6H526.4V176.8H526.9V177.3H527.3V177.3H528.0V177.7H528.3V177.3H529.0V177.5H530.2V169.1H531.3V169.3H534.0V168.9H535.2V169.4H537.6V168.1H538.6V169.1H541.8V168.4H543.4V168.7H543.7V168.3H546.0V192H523.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M523.2 176.5H523.8V176.7H523.8V176.6H526.4V176.8H526.9V177.3H527.3V177.3H528.0V177.7H528.3V177.3H529.0V177.5H530.2V169.1H531.3V169.3H534.0V168.9H535.2V169.4H537.6V168.1H538.6V169.1H541.8V168.4H543.4V168.7H543.7V168.3H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="168.3" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="176.0" fill="#f2f3ee" font-size="14" font-weight="700">2.3 MB</text>
 <text x="558.0" y="192.0" fill="#a3a8ad" font-size="12" >of 2.5 MB, +62 %</text>
 <path d="M684 166.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M745.2 192.0H745.8V192.0H745.9V192.0H748.5V192.0H749.0V192.0H749.4V192.0H750.0V192.0H750.4V192.0H751.1V192.0H752.2V192.0H753.4V192.0H756.1V192.0H757.2V192.0H759.7V192.0H760.7V192.0H763.9V192.0H765.5V192.0H765.8V192.0H768.0V192H745.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M745.2 192.0H745.8V192.0H745.9V192.0H748.5V192.0H749.0V192.0H749.4V192.0H750.0V192.0H750.4V192.0H751.1V192.0H752.2V192.0H753.4V192.0H756.1V192.0H757.2V192.0H759.7V192.0H760.7V192.0H763.9V192.0H765.5V192.0H765.8V192.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M745.2 192.0H745.8V192.0H745.8V192.0H748.4V192.0H748.9V192.0H749.3V192.0H750.0V192.0H750.3V192.0H751.0V192.0H752.2V192.0H753.3V192.0H756.0V192.0H757.2V192.0H759.6V192.0H760.6V192.0H763.8V192.0H765.4V192.0H765.7V192.0H768.0V192H745.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M745.2 192.0H745.8V192.0H745.8V192.0H748.4V192.0H748.9V192.0H749.3V192.0H750.0V192.0H750.3V192.0H751.0V192.0H752.2V192.0H753.3V192.0H756.0V192.0H757.2V192.0H759.6V192.0H760.6V192.0H763.8V192.0H765.4V192.0H765.7V192.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="192.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="176.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="192.0" fill="#a3a8ad" font-size="12" >of 20 ms</text>
 <text x="18.0" y="220.0" fill="#f2f3ee" font-size="13" >Be controlled by a device that</text>
 <text x="18.0" y="236.0" fill="#f2f3ee" font-size="13" >is away</text>
 <path d="M240 212.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M319.9 214.3H321.5V214.2H321.8V214.3H324.0V238H319.9Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M319.9 214.3H321.5V214.2H321.8V214.3H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M319.8 214.3H321.4V214.2H321.7V214.3H324.0V238H319.8Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M319.8 214.3H321.4V214.2H321.7V214.3H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="214.3" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="222.0" fill="#f2f3ee" font-size="14" font-weight="700">9.9 MB</text>
 <text x="336.0" y="238.0" fill="#a3a8ad" font-size="12" >of 10.9 MB</text>
 <path d="M462 212.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M541.9 215.1H543.5V215.2H543.8V215.9H546.0V238H541.9Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M541.9 215.1H543.5V215.2H543.8V215.9H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M541.8 215.1H543.4V215.2H543.7V215.9H546.0V238H541.8Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M541.8 215.1H543.4V215.2H543.7V215.9H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="215.9" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="222.0" fill="#f2f3ee" font-size="14" font-weight="700">1.8 MB</text>
 <text x="558.0" y="238.0" fill="#a3a8ad" font-size="12" >of 2.1 MB, -3 %</text>
 <path d="M684 212.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M763.9 238.0H765.5V238.0H765.8V238.0H768.0V238H763.9Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M763.9 238.0H765.5V238.0H765.8V238.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M763.8 238.0H765.4V238.0H765.7V238.0H768.0V238H763.8Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M763.8 238.0H765.4V238.0H765.7V238.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="238.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="222.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="238.0" fill="#a3a8ad" font-size="12" >of 20 ms</text>
 <text x="18.0" y="274.0" fill="#f2f3ee" font-size="13" >Clipboard on, device away</text>
 <path d="M240 258.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M315.7 260.6H316.7V260.5H319.9V260.2H321.5V260.1H321.8V260.2H324.0V284H315.7Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M315.7 260.6H316.7V260.5H319.9V260.2H321.5V260.1H321.8V260.2H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M315.6 260.6H316.6V260.5H319.8V260.2H321.4V260.1H321.7V260.2H324.0V284H315.6Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M315.6 260.6H316.6V260.5H319.8V260.2H321.4V260.1H321.7V260.2H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="260.2" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="268.0" fill="#f2f3ee" font-size="14" font-weight="700">10.7 MB</text>
 <text x="336.0" y="284.0" fill="#a3a8ad" font-size="12" >of 11.7 MB, +2 %</text>
 <path d="M462 258.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M537.7 261.2H538.7V262.3H541.9V260.6H543.5V260.8H543.8V261.9H546.0V284H537.7Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M537.7 261.2H538.7V262.3H541.9V260.6H543.5V260.8H543.8V261.9H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M537.6 261.2H538.6V262.3H541.8V260.6H543.4V260.8H543.7V261.9H546.0V284H537.6Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M537.6 261.2H538.6V262.3H541.8V260.6H543.4V260.8H543.7V261.9H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="261.9" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="268.0" fill="#f2f3ee" font-size="14" font-weight="700">1.9 MB</text>
 <text x="558.0" y="284.0" fill="#a3a8ad" font-size="12" >of 2.2 MB, -3 %</text>
 <path d="M684 258.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M759.7 284.0H760.7V284.0H763.9V284.0H765.5V284.0H765.8V284.0H768.0V284H759.7Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M759.7 284.0H760.7V284.0H763.9V284.0H765.5V284.0H765.8V284.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M759.6 284.0H760.6V284.0H763.8V284.0H765.4V284.0H765.7V284.0H768.0V284H759.6Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M759.6 284.0H760.6V284.0H763.8V284.0H765.4V284.0H765.7V284.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="284.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="268.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="284.0" fill="#a3a8ad" font-size="12" >of 20 ms</text>
 <text x="18.0" y="320.0" fill="#f2f3ee" font-size="13" >Files on, device away</text>
 <path d="M240 304.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M307.1 306.6H308.2V306.1H309.4V306.1H312.1V306.1H313.2V306.1H315.7V305.9H316.7V305.7H319.9V305.6H321.5V305.5H321.8V305.5H324.0V330H307.1Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M307.1 306.6H308.2V306.1H309.4V306.1H312.1V306.1H313.2V306.1H315.7V305.9H316.7V305.7H319.9V305.6H321.5V305.5H321.8V305.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M307.0 306.6H308.2V306.1H309.3V306.1H312.0V306.1H313.2V306.1H315.6V305.9H316.6V305.7H319.8V305.6H321.4V305.5H321.7V305.5H324.0V330H307.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M307.0 306.6H308.2V306.1H309.3V306.1H312.0V306.1H313.2V306.1H315.6V305.9H316.6V305.7H319.8V305.6H321.4V305.5H321.7V305.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="305.5" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="314.0" fill="#f2f3ee" font-size="14" font-weight="700">12.5 MB</text>
 <text x="336.0" y="330.0" fill="#a3a8ad" font-size="12" >of 13.2 MB, +4 %</text>
 <path d="M462 304.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M529.1 307.8H530.2V306.5H531.4V306.5H534.1V306.4H535.2V306.5H537.7V306.3H538.7V306.8H541.9V305.9H543.5V305.5H543.8V306.1H546.0V330H529.1Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M529.1 307.8H530.2V306.5H531.4V306.5H534.1V306.4H535.2V306.5H537.7V306.3H538.7V306.8H541.9V305.9H543.5V305.5H543.8V306.1H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M529.0 307.8H530.2V306.5H531.3V306.5H534.0V306.4H535.2V306.5H537.6V306.3H538.6V306.8H541.8V305.9H543.4V305.5H543.7V306.1H546.0V330H529.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M529.0 307.8H530.2V306.5H531.3V306.5H534.0V306.4H535.2V306.5H537.6V306.3H538.6V306.8H541.8V305.9H543.4V305.5H543.7V306.1H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="306.1" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="314.0" fill="#f2f3ee" font-size="14" font-weight="700">2.2 MB</text>
 <text x="558.0" y="330.0" fill="#a3a8ad" font-size="12" >of 2.4 MB, +8 %</text>
 <path d="M684 304.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M751.1 330.0H752.2V330.0H753.4V330.0H756.1V330.0H757.2V330.0H759.7V330.0H760.7V330.0H763.9V330.0H765.5V330.0H765.8V330.0H768.0V330H751.1Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M751.1 330.0H752.2V330.0H753.4V330.0H756.1V330.0H757.2V330.0H759.7V330.0H760.7V330.0H763.9V330.0H765.5V330.0H765.8V330.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M751.0 330.0H752.2V330.0H753.3V330.0H756.0V330.0H757.2V330.0H759.6V330.0H760.6V330.0H763.8V330.0H765.4V330.0H765.7V330.0H768.0V330H751.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M751.0 330.0H752.2V330.0H753.3V330.0H756.0V330.0H757.2V330.0H759.6V330.0H760.6V330.0H763.8V330.0H765.4V330.0H765.7V330.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="330.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="314.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="330.0" fill="#a3a8ad" font-size="12" >of 20 ms</text>
 <text x="18.0" y="366.0" fill="#f2f3ee" font-size="13" >Icon off</text>
 <path d="M240 350.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M308.2 355.2H309.4V355.1H312.1V355.2H313.2V355.3H315.7V355.0H316.7V354.9H319.9V354.6H321.5V354.5H321.8V354.5H324.0V376H308.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M308.2 355.2H309.4V355.1H312.1V355.2H313.2V355.3H315.7V355.0H316.7V354.9H319.9V354.6H321.5V354.5H321.8V354.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M308.2 355.2H309.3V355.1H312.0V355.2H313.2V355.3H315.6V355.0H316.6V354.9H319.8V354.6H321.4V354.5H321.7V354.5H324.0V376H308.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M308.2 355.2H309.3V355.1H312.0V355.2H313.2V355.3H315.6V355.0H316.6V354.9H319.8V354.6H321.4V354.5H321.7V354.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="354.5" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="360.0" fill="#f2f3ee" font-size="14" font-weight="700">8.7 MB</text>
 <text x="336.0" y="376.0" fill="#a3a8ad" font-size="12" >of 10.5 MB, +3 %</text>
 <path d="M462 350.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M530.2 358.5H531.4V357.8H534.1V358.1H535.2V358.8H537.7V357.9H538.7V358.0H541.9V357.5H543.5V357.5H543.8V357.4H546.0V376H530.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M530.2 358.5H531.4V357.8H534.1V358.1H535.2V358.8H537.7V357.9H538.7V358.0H541.9V357.5H543.5V357.5H543.8V357.4H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M530.2 358.5H531.3V357.8H534.0V358.1H535.2V358.8H537.6V357.9H538.6V358.0H541.8V357.5H543.4V357.5H543.7V357.4H546.0V376H530.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M530.2 358.5H531.3V357.8H534.0V358.1H535.2V358.8H537.6V357.9H538.6V358.0H541.8V357.5H543.4V357.5H543.7V357.4H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="357.4" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="360.0" fill="#f2f3ee" font-size="14" font-weight="700">1.5 MB</text>
 <text x="558.0" y="376.0" fill="#a3a8ad" font-size="12" >of 2.1 MB, +7 %</text>
 <path d="M684 350.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M752.2 376.0H753.4V376.0H756.1V376.0H757.2V376.0H759.7V376.0H760.7V376.0H763.9V376.0H765.5V376.0H765.8V376.0H768.0V376H752.2Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M752.2 376.0H753.4V376.0H756.1V376.0H757.2V376.0H759.7V376.0H760.7V376.0H763.9V376.0H765.5V376.0H765.8V376.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M752.2 376.0H753.3V376.0H756.0V376.0H757.2V376.0H759.6V376.0H760.6V376.0H763.8V376.0H765.4V376.0H765.7V376.0H768.0V376H752.2Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M752.2 376.0H753.3V376.0H756.0V376.0H757.2V376.0H759.6V376.0H760.6V376.0H763.8V376.0H765.4V376.0H765.7V376.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="376.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="360.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="376.0" fill="#a3a8ad" font-size="12" >of 20 ms</text>
 <text x="18.0" y="420.0" fill="#f2f3ee" font-size="15" font-weight="700">App</text>
 <text x="240.0" y="420.0" fill="#a3a8ad" font-size="12" >Memory</text>
 <path d="M240 430.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M306.0 432.5H306.4V432.5H307.1V432.5H308.2V432.5H309.4V432.5H312.1V432.4H313.2V432.4H315.7V432.4H316.7V432.4H319.9V432.5H321.5V432.5H321.8V432.5H324.0V456H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M306.0 432.5H306.4V432.5H307.1V432.5H308.2V432.5H309.4V432.5H312.1V432.4H313.2V432.4H315.7V432.4H316.7V432.4H319.9V432.5H321.5V432.5H321.8V432.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M306.0 432.5H306.3V432.5H307.0V432.5H308.2V432.5H309.3V432.5H312.0V432.4H313.2V432.4H315.6V432.4H316.6V432.4H319.8V432.5H321.4V432.5H321.7V432.5H324.0V456H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M306.0 432.5H306.3V432.5H307.0V432.5H308.2V432.5H309.3V432.5H312.0V432.4H313.2V432.4H315.6V432.4H316.6V432.4H319.8V432.5H321.4V432.5H321.7V432.5H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="432.5" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="440.0" fill="#f2f3ee" font-size="14" font-weight="700">25.6 MB</text>
 <text x="336.0" y="456.0" fill="#a3a8ad" font-size="12" >of 28.3 MB</text>
 <text x="462.0" y="420.0" fill="#a3a8ad" font-size="12" >Own memory</text>
 <path d="M462 430.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M528.0 432.7H528.4V432.8H529.1V432.6H530.2V432.6H531.4V432.6H534.1V432.4H535.2V432.6H537.7V432.6H538.7V432.5H541.9V432.7H543.5V432.6H543.8V432.6H546.0V456H528.0Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M528.0 432.7H528.4V432.8H529.1V432.6H530.2V432.6H531.4V432.6H534.1V432.4H535.2V432.6H537.7V432.6H538.7V432.5H541.9V432.7H543.5V432.6H543.8V432.6H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M528.0 432.7H528.3V432.8H529.0V432.6H530.2V432.6H531.3V432.6H534.0V432.4H535.2V432.6H537.6V432.6H538.6V432.5H541.8V432.7H543.4V432.6H543.7V432.6H546.0V456H528.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M528.0 432.7H528.3V432.8H529.0V432.6H530.2V432.6H531.3V432.6H534.0V432.4H535.2V432.6H537.6V432.6H538.6V432.5H541.8V432.7H543.4V432.6H543.7V432.6H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="432.6" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="440.0" fill="#f2f3ee" font-size="14" font-weight="700">7.1 MB</text>
 <text x="558.0" y="456.0" fill="#a3a8ad" font-size="12" >of 7.9 MB, +1 %</text>
 <text x="684.0" y="420.0" fill="#a3a8ad" font-size="12" >Processor time in 30 s, at rest</text>
 <path d="M684 430.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M750.0 444.1H750.4V444.1H751.1V444.1H752.2V456.0H753.4V456.0H756.1V456.0H757.2V456.0H759.7V456.0H760.7V456.0H763.9V456.0H765.5V456.0H765.8V456.0H768.0V456H750.0Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M750.0 444.1H750.4V444.1H751.1V444.1H752.2V456.0H753.4V456.0H756.1V456.0H757.2V456.0H759.7V456.0H760.7V456.0H763.9V456.0H765.5V456.0H765.8V456.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M750.0 444.1H750.3V444.1H751.0V444.1H752.2V456.0H753.3V456.0H756.0V456.0H757.2V456.0H759.6V456.0H760.6V456.0H763.8V456.0H765.4V456.0H765.7V456.0H768.0V456H750.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M750.0 444.1H750.3V444.1H751.0V444.1H752.2V456.0H753.3V456.0H756.0V456.0H757.2V456.0H759.6V456.0H760.6V456.0H763.8V456.0H765.4V456.0H765.7V456.0H768.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="768" cy="456.0" r="2.5" fill="#a9cbdf"/>
 <text x="780.0" y="440.0" fill="#f2f3ee" font-size="14" font-weight="700">0 ms</text>
 <text x="780.0" y="456.0" fill="#a3a8ad" font-size="12" >of 35 ms, -100 %</text>
 <text x="240.0" y="484.0" fill="#a3a8ad" font-size="12" >Time to start, with background part</text>
 <path d="M240 494.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M306.0 514.8H306.4V513.8H307.1V512.1H308.2V513.8H324.0V520H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M306.0 514.8H306.4V513.8H307.1V512.1H308.2V513.8H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M306.0 514.8H306.3V513.8H307.0V512.1H308.2V513.8H324.0V520H306.0Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M306.0 514.8H306.3V513.8H307.0V512.1H308.2V513.8H324.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="324" cy="513.8" r="2.5" fill="#a9cbdf"/>
 <text x="336.0" y="504.0" fill="#f2f3ee" font-size="14" font-weight="700">60 ms</text>
 <text x="336.0" y="520.0" fill="#a3a8ad" font-size="12" >of 250 ms, +20 %</text>
 <text x="462.0" y="484.0" fill="#a3a8ad" font-size="12" >Time until it shows</text>
 <path d="M462 494.0h84" stroke="#a3a8ad" stroke-dasharray="3 2"/>
-<path d="M531.4 515.2H534.1V516.0H535.2V516.6H537.7V515.8H538.7V516.9H541.9V516.4H543.5V516.0H543.8V516.6H546.0V520H531.4Z" fill="#a9cbdf" fill-opacity=".25"/>
-<path d="M531.4 515.2H534.1V516.0H535.2V516.6H537.7V515.8H538.7V516.9H541.9V516.4H543.5V516.0H543.8V516.6H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
+<path d="M531.3 515.2H534.0V516.0H535.2V516.6H537.6V515.8H538.6V516.9H541.8V516.4H543.4V516.0H543.7V516.6H546.0V520H531.3Z" fill="#a9cbdf" fill-opacity=".25"/>
+<path d="M531.3 515.2H534.0V516.0H535.2V516.6H537.6V515.8H538.6V516.9H541.8V516.4H543.4V516.0H543.7V516.6H546.0" fill="none" stroke="#a9cbdf" stroke-width="1.5"/>
 <circle cx="546" cy="516.6" r="2.5" fill="#a9cbdf"/>
 <text x="558.0" y="504.0" fill="#f2f3ee" font-size="14" font-weight="700">33 ms</text>
 <text x="558.0" y="520.0" fill="#a3a8ad" font-size="12" >of 250 ms, -28 %</text></svg>
