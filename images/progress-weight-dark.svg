@@ -10,13 +10,13 @@
 <path d="M216.2 145.2H223.2V145.2H230.3V143.8H237.4V143.2H244.5V143.2H251.5V143.2H258.6V143.1H265.7V141.1H272.8V139.8H279.8V139.5H286.9V139.3H294.0V139.3H294" fill="none" stroke="#00a888" stroke-width="2.2"/><circle cx="294" cy="139.3" r="4" fill="#00a888" stroke="#1b2026" stroke-width="2"/>
 <path d="M299 83.6L308 83.6" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="84.6" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">15.5 MB</tspan> Linux</text>
-<text x="312.0" y="99.6" fill="#a3a8ad" font-size="12" >+1 % since 23 Dec</text>
+<text x="312.0" y="99.6" fill="#a3a8ad" font-size="12" >steady since 24 Dec</text>
 <path d="M299 138.6L308 138.6" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="139.6" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">9.1 MB</tspan> Mac</text>
-<text x="312.0" y="154.6" fill="#a3a8ad" font-size="12" >steady since 23 Dec</text>
+<text x="312.0" y="154.6" fill="#a3a8ad" font-size="12" >steady since 24 Dec</text>
 <path d="M299 139.3L308 174.6" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="175.6" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">9.0 MB</tspan> Windows</text>
-<text x="312.0" y="190.6" fill="#a3a8ad" font-size="12" >+8 % today</text>
+<text x="312.0" y="190.6" fill="#a3a8ad" font-size="12" >+8 % since 24 Dec</text>
 <rect x="460" y="0" width="440" height="250" rx="14" fill="#1b2026"/>
 <text x="478.0" y="30.0" fill="#f2f3ee" font-size="16" font-weight="700">Size, background</text>
 <text x="478.0" y="50.0" fill="#a3a8ad" font-size="13" >the part that always runs</text>
@@ -29,13 +29,13 @@
 <path d="M633.7 168.9H640.8V168.9H647.8V168.9H654.9V168.9H662.0V167.9H669.1V167.9H676.2V167.9H683.2V167.8H690.3V163.9H697.4V162.2H704.5V162.2H711.5V162.3H718.6V162.1H725.7V156.5H732.8V152.7H739.8V152.1H746.9V151.6H754.0V151.6H754" fill="none" stroke="#00a888" stroke-width="2.2"/><circle cx="754" cy="151.6" r="4" fill="#00a888" stroke="#1b2026" stroke-width="2"/>
 <path d="M759 86.1L768 86.1" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="87.1" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">5.4 MB</tspan> Linux</text>
-<text x="772.0" y="102.1" fill="#a3a8ad" font-size="12" >+3 % since 23 Dec</text>
+<text x="772.0" y="102.1" fill="#a3a8ad" font-size="12" >steady since 24 Dec</text>
 <path d="M759 151.6L768 151.6" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="152.6" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">2.7 MB</tspan> Windows</text>
-<text x="772.0" y="167.6" fill="#a3a8ad" font-size="12" >+37 % today</text>
+<text x="772.0" y="167.6" fill="#a3a8ad" font-size="12" >+34 % since 24 Dec</text>
 <path d="M759 152.3L768 187.6" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="188.6" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">2.7 MB</tspan> Mac</text>
-<text x="772.0" y="203.6" fill="#a3a8ad" font-size="12" >+1 % since 23 Dec</text>
+<text x="772.0" y="203.6" fill="#a3a8ad" font-size="12" >+1 % since 24 Dec</text>
 <rect x="0" y="270" width="440" height="250" rx="14" fill="#1b2026"/>
 <text x="18.0" y="300.0" fill="#f2f3ee" font-size="16" font-weight="700">Memory, app open</text>
 <text x="18.0" y="320.0" fill="#a3a8ad" font-size="13" >while you look at it</text>
@@ -48,13 +48,13 @@
 <path d="M216.2 368.9H223.2V368.9H230.3V368.6H237.4V353.0H244.5V353.3H251.5V352.8H258.6V353.0H265.7V352.4H272.8V352.4H279.8V352.3H286.9V352.0H294.0V352.1H294" fill="none" stroke="#00a888" stroke-width="2.2"/><circle cx="294" cy="352.1" r="4" fill="#00a888" stroke="#1b2026" stroke-width="2"/>
 <path d="M299 352.1L308 352.1" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="353.1" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">38.5 MB</tspan> Windows</text>
-<text x="312.0" y="368.1" fill="#a3a8ad" font-size="12" >+14 % today</text>
+<text x="312.0" y="368.1" fill="#a3a8ad" font-size="12" >+14 % since 24 Dec</text>
 <path d="M299 409.0L308 409.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="410.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">22.2 MB</tspan> Linux</text>
-<text x="312.0" y="425.0" fill="#a3a8ad" font-size="12" >+1 % since 23 Dec</text>
+<text x="312.0" y="425.0" fill="#a3a8ad" font-size="12" >+1 % since 24 Dec</text>
 <path d="M299 411.8L308 445.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="312" y="446.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">21.4 MB</tspan> Mac</text>
-<text x="312.0" y="461.0" fill="#a3a8ad" font-size="12" >steady since 23 Dec</text>
+<text x="312.0" y="461.0" fill="#a3a8ad" font-size="12" >+1 % since 24 Dec</text>
 <rect x="460" y="270" width="440" height="250" rx="14" fill="#1b2026"/>
 <text x="478.0" y="300.0" fill="#f2f3ee" font-size="16" font-weight="700">Memory, app closed</text>
 <text x="478.0" y="320.0" fill="#a3a8ad" font-size="13" >what stays all day</text>
@@ -67,10 +67,10 @@
 <path d="M633.7 396.8H640.8V396.9H647.8V396.9H654.9V397.0H662.0V401.8H669.1V402.2H676.2V402.3H683.2V402.2H690.3V401.3H697.4V354.8H704.5V355.1H711.5V354.8H718.6V355.2H725.7V353.6H732.8V353.4H739.8V352.2H746.9V352.2H754.0V352.0H754" fill="none" stroke="#00a888" stroke-width="2.2"/><circle cx="754" cy="352.0" r="4" fill="#00a888" stroke="#1b2026" stroke-width="2"/>
 <path d="M759 352.0L768 352.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="353.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">12.9 MB</tspan> Windows</text>
-<text x="772.0" y="368.0" fill="#a3a8ad" font-size="12" >+50 % today</text>
+<text x="772.0" y="368.0" fill="#a3a8ad" font-size="12" >+60 % since 24 Dec</text>
 <path d="M759 410.3L768 410.3" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="411.3" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">7.3 MB</tspan> Linux</text>
-<text x="772.0" y="426.3" fill="#a3a8ad" font-size="12" >+5 % since 23 Dec</text>
+<text x="772.0" y="426.3" fill="#a3a8ad" font-size="12" >+2 % since 24 Dec</text>
 <path d="M759 443.3L768 446.3" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="447.3" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">4.1 MB</tspan> Mac</text>
-<text x="772.0" y="462.3" fill="#a3a8ad" font-size="12" >+2 % since 23 Dec</text></svg>
+<text x="772.0" y="462.3" fill="#a3a8ad" font-size="12" >steady since 24 Dec</text></svg>

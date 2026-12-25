@@ -1,61 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 478" role="img" font-family="Helvetica, Arial, sans-serif"><title>Work on each milestone, day by day</title><rect width="900" height="478" rx="14" fill="#1b2026"/>
 <text x="18.0" y="30.0" fill="#a3a8ad" font-size="13" >The bigger, the more was written</text>
-<text x="707.5" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">24 Dec</text>
-<text x="582.5" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">23 Dec</text>
-<text x="457.5" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">22 Dec</text>
-<text x="332.5" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">21 Dec</text>
+<text x="720.0" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">25 Dec</text>
+<text x="620.0" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">24 Dec</text>
+<text x="520.0" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">23 Dec</text>
+<text x="420.0" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">22 Dec</text>
+<text x="320.0" y="30.0" fill="#a3a8ad" font-size="13" text-anchor="middle">21 Dec</text>
 <line x1="270" x2="770" y1="71.0" y2="71.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="76.0" fill="#f2f3ee" font-size="15" >Foundation</text>
 <text x="882.0" y="76.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="332.5" cy="71.0" r="5.0" fill="#a9cbdf"/>
+<circle cx="320.0" cy="71.0" r="5.0" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="109.0" y2="109.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="114.0" fill="#f2f3ee" font-size="15" >Connecting</text>
 <text x="882.0" y="114.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="332.5" cy="109.0" r="12.1" fill="#a9cbdf"/>
-<circle cx="707.5" cy="109.0" r="3.0" fill="#a9cbdf"/>
+<circle cx="320.0" cy="109.0" r="12.1" fill="#a9cbdf"/>
+<circle cx="620.0" cy="109.0" r="3.0" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="147.0" y2="147.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="152.0" fill="#f2f3ee" font-size="15" >Clipboard</text>
 <text x="882.0" y="152.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="332.5" cy="147.0" r="11.4" fill="#a9cbdf"/>
-<circle cx="582.5" cy="147.0" r="3.2" fill="#a9cbdf"/>
+<circle cx="320.0" cy="147.0" r="11.4" fill="#a9cbdf"/>
+<circle cx="520.0" cy="147.0" r="3.2" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="185.0" y2="185.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="190.0" fill="#f2f3ee" font-size="15" >Mouse and keyboard</text>
 <text x="882.0" y="190.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="457.5" cy="185.0" r="13.8" fill="#a9cbdf"/>
-<circle cx="582.5" cy="185.0" r="11.2" fill="#a9cbdf"/>
-<circle cx="707.5" cy="185.0" r="5.7" fill="#a9cbdf"/>
+<circle cx="420.0" cy="185.0" r="13.8" fill="#a9cbdf"/>
+<circle cx="520.0" cy="185.0" r="11.2" fill="#a9cbdf"/>
+<circle cx="620.0" cy="185.0" r="5.7" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="223.0" y2="223.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="228.0" fill="#f2f3ee" font-size="15" >Feature switches</text>
 <text x="882.0" y="228.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="457.5" cy="223.0" r="12.5" fill="#a9cbdf"/>
+<circle cx="420.0" cy="223.0" r="12.5" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="261.0" y2="261.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="266.0" fill="#f2f3ee" font-size="15" >App and icon</text>
 <text x="882.0" y="266.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="457.5" cy="261.0" r="16.6" fill="#a9cbdf"/>
-<circle cx="582.5" cy="261.0" r="4.5" fill="#a9cbdf"/>
+<circle cx="420.0" cy="261.0" r="16.6" fill="#a9cbdf"/>
+<circle cx="520.0" cy="261.0" r="4.5" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="299.0" y2="299.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="304.0" fill="#f2f3ee" font-size="15" >Files</text>
 <text x="882.0" y="304.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="457.5" cy="299.0" r="10.9" fill="#a9cbdf"/>
-<circle cx="582.5" cy="299.0" r="13.1" fill="#a9cbdf"/>
-<circle cx="707.5" cy="299.0" r="5.9" fill="#a9cbdf"/>
+<circle cx="420.0" cy="299.0" r="10.9" fill="#a9cbdf"/>
+<circle cx="520.0" cy="299.0" r="13.1" fill="#a9cbdf"/>
+<circle cx="620.0" cy="299.0" r="5.9" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="337.0" y2="337.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="342.0" fill="#f2f3ee" font-size="15" >Notifications of the phone</text>
 <text x="882.0" y="342.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="457.5" cy="337.0" r="9.1" fill="#a9cbdf"/>
+<circle cx="420.0" cy="337.0" r="9.1" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="375.0" y2="375.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="380.0" fill="#f2f3ee" font-size="15" >The first release</text>
 <text x="882.0" y="380.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="582.5" cy="375.0" r="6.8" fill="#a9cbdf"/>
-<circle cx="707.5" cy="375.0" r="3.0" fill="#a9cbdf"/>
+<circle cx="520.0" cy="375.0" r="6.8" fill="#a9cbdf"/>
+<circle cx="620.0" cy="375.0" r="3.0" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="413.0" y2="413.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="418.0" fill="#f2f3ee" font-size="15" font-weight="700">Windows</text>
 <text x="882.0" y="418.0" fill="#f2f3ee" font-size="13" text-anchor="end">11 of 17 parts</text>
-<circle cx="582.5" cy="413.0" r="4.4" fill="#a9cbdf"/>
-<circle cx="707.5" cy="413.0" r="17.0" fill="#a9cbdf"/>
+<circle cx="520.0" cy="413.0" r="4.4" fill="#a9cbdf"/>
+<circle cx="620.0" cy="413.0" r="17.0" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="451.0" y2="451.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="456.0" fill="#a3a8ad" font-size="15" >Checks, documents, repairs</text>
 <text x="882.0" y="456.0" fill="#a3a8ad" font-size="13" text-anchor="end"></text>
-<circle cx="457.5" cy="451.0" r="11.5" fill="#a3a8ad"/>
-<circle cx="582.5" cy="451.0" r="9.3" fill="#a3a8ad"/>
-<circle cx="707.5" cy="451.0" r="9.5" fill="#a3a8ad"/></svg>
+<circle cx="420.0" cy="451.0" r="11.5" fill="#a3a8ad"/>
+<circle cx="520.0" cy="451.0" r="9.3" fill="#a3a8ad"/>
+<circle cx="620.0" cy="451.0" r="9.5" fill="#a3a8ad"/></svg>

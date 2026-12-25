@@ -10,10 +10,10 @@
 <path d="M546.4 160.1H565.3V160.3H584.2V151.9H603.0V148.9H621.9V148.9H640.8V148.4H659.6V147.0H678.5V132.7H697.4V111.5H716.3V109.3H735.1V103.8H754.0V103.4H754" fill="none" stroke="#00a888" stroke-width="2.2"/><circle cx="754" cy="103.4" r="4" fill="#00a888" stroke="#1b2026" stroke-width="2"/>
 <path d="M759 82.0L768 82.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="83.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">1,060</tspan> Linux</text>
-<text x="772.0" y="98.0" fill="#a3a8ad" font-size="12" >+13 % since 23 Dec</text>
+<text x="772.0" y="98.0" fill="#a3a8ad" font-size="12" >+7 % since 24 Dec</text>
 <path d="M759 103.4L768 118.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="119.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">891</tspan> Windows</text>
-<text x="772.0" y="134.0" fill="#a3a8ad" font-size="12" >+102 % today</text>
+<text x="772.0" y="134.0" fill="#a3a8ad" font-size="12" >+102 % since 24 Dec</text>
 <path d="M759 108.5L768 154.0" stroke="#a3a8ad" stroke-opacity=".4"/>
 <text x="772" y="155.0" font-size="12.5" fill="#a3a8ad"><tspan font-size="15" font-weight="700" fill="#f2f3ee">851</tspan> Mac</text>
-<text x="772.0" y="170.0" fill="#a3a8ad" font-size="12" >+9 % since 23 Dec</text></svg>
+<text x="772.0" y="170.0" fill="#a3a8ad" font-size="12" >+8 % since 24 Dec</text></svg>
