@@ -55,8 +55,8 @@
 - **Do not compare the memory of two systems.** Each counts it in its own way. With the app open, two measurements are added, and what both parts share counts twice.
 - **Small print of the measurements.** 0 ms means less than one step of the clock, on Linux 10 ms. "Own memory" leaves out the program file and what is shared with others. On Windows, "Files on" and "Clipboard on" are measured without the icon. In the charts each change takes the same width; under "Every measurement" it is real time.
 - **Tests cannot replace people.** Real mice, screens and networks are tried by hand.
-- **Downloads of 0.1.2:** 10, our own trials included.
+- **Downloads of 0.1.2:** 11, our own trials included.
 
 </details>
 
-<sub>Written by itself on 25 December 2026, 10:12 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
+<sub>Written by itself on 25 December 2026, 10:25 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
