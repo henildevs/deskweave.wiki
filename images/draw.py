@@ -10,7 +10,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
-STATIONS = ['Connect', 'Clipboard', 'Mouse', 'Files', 'Window', 'Messages', 'Version 0.1', 'Windows',
+STATIONS = ['Connect', 'Clipboard', 'Mouse', 'Files', 'App', 'Messages', 'Version 0.1', 'Windows',
             'Version 0.2', 'Filling gaps', 'Screens', 'More devices', 'Calls, SMS', 'Phone screen', 'Second screen', 'Sound']
 NOW = 9  # the station that is being worked on; all before it are done
 

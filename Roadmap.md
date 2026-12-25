@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/next-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/next-light.svg" width="100%" alt="What comes next"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-light.svg" width="100%" alt="The ribbon as a road. Done: connect, clipboard, mouse, files, window, messages, version 0.1, Windows, version 0.2. Now: filling gaps. Still to come: screens, more devices, calls and SMS, phone screen, second screen, sound"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-dark.svg"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/road-light.svg" width="100%" alt="The ribbon as a road. Done: connect, clipboard, mouse, files, app, messages, version 0.1, Windows, version 0.2. Now: filling gaps. Still to come: screens, more devices, calls and SMS, phone screen, second screen, sound"></picture>
 
 ## Now: filling gaps
 
@@ -43,7 +43,7 @@ They are large, so they wait until somebody needs them. [Do you?](https://github
 | 03b | Clipboard images, payload transfers | pictures across devices; the transfer channel that files reuse | done | issue [#11](https://github.com/henildevs/deskweave/issues/11), PR [#12](https://github.com/henildevs/deskweave/pull/12) |
 | 04, 05 | Mouse and keyboard | Linux and the Mac control each other | in 0.1.0 | [plans](https://github.com/henildevs/deskweave/tree/main/docs/plan) |
 | 05c | A choice for each device | you decide what each one may do | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/05c-choice-per-device.md) |
-| 06 | Window, icon, start at login | usable every day | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/06-window.md) |
+| 06 | App, icon, start at login | usable every day | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/06-window.md) |
 | 07 | Files and folders | send, receive, drag over the edge | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/07-files.md) |
 | 08 | Messages of the phone | see them and answer | in 0.1.0 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/08-notifications.md) |
 | 18a | First release | for Mac and Linux | [0.1.0](https://github.com/henildevs/deskweave/releases/tag/v0.1.0), 24 December 2026 | [plan](https://github.com/henildevs/deskweave/blob/main/docs/plan/18a-release.md) |
