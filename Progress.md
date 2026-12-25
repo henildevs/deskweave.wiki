@@ -6,7 +6,7 @@
 
 ## Are we on the road?
 
-**12 of 26 milestones are built.** Now: Windows, 13 of 17 parts. [The whole road](Roadmap)
+**12 of 26 milestones are built.** Now: Windows, 14 of 17 parts. [The whole road](Roadmap)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 98,739, Changes: 126, Time to merge: 0.9 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 102,918, Changes: 127, Time to merge: 1.2 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
@@ -59,4 +59,4 @@
 
 </details>
 
-<sub>Written by itself on 25 December 2026, 14:53 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
+<sub>Written by itself on 25 December 2026, 15:00 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
