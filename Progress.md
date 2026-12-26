@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 116,907, Changes: 164, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 116,907, Changes: 165, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
@@ -59,4 +59,4 @@
 
 </details>
 
-<sub>Written by itself on 26 December 2026, 13:11 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
+<sub>Written by itself on 26 December 2026, 13:12 UTC, after every run of the checks. [How](https://github.com/henildevs/deskweave/blob/main/scripts/progress.py) · [All changes](https://github.com/henildevs/deskweave/pulls?q=is%3Apr+is%3Amerged)</sub>
