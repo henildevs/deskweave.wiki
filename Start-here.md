@@ -25,6 +25,8 @@ Nothing is shared until you turn it on. Each device has its own switches, and ea
 To use one mouse on both, turn on "Mouse and keyboard" here, and "Its mouse and keyboard" on the other computer.
 Then push the pointer over the edge. **To bring it back at once, press the right Alt key twice, quickly.**
 
+Is somebody else's mouse on your computer? Push your own mouse to the edge that leads to the other computer, and it is yours again. On Windows, a Mac and Linux with X11, moving your mouse is enough.
+
 ## Your phone
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/phone-dark.png"><img src="https://raw.githubusercontent.com/wiki/henildevs/deskweave/images/phone-light.png" width="100%" alt="The switches for a phone: notifications, clipboard, files"></picture>
