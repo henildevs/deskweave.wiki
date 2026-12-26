@@ -24,7 +24,7 @@
 <text x="18.0" y="190.0" fill="#f2f3ee" font-size="15" >Mouse and keyboard</text>
 <text x="882.0" y="190.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
 <circle cx="395.0" cy="185.0" r="13.5" fill="#a9cbdf"/>
-<circle cx="478.3" cy="185.0" r="11.0" fill="#a9cbdf"/>
+<circle cx="478.3" cy="185.0" r="10.9" fill="#a9cbdf"/>
 <circle cx="561.7" cy="185.0" r="5.6" fill="#a9cbdf"/>
 <circle cx="645.0" cy="185.0" r="8.3" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="223.0" y2="223.0" stroke="#a3a8ad" stroke-opacity=".3"/>
@@ -34,7 +34,7 @@
 <line x1="270" x2="770" y1="261.0" y2="261.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="266.0" fill="#f2f3ee" font-size="15" >App and icon</text>
 <text x="882.0" y="266.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="395.0" cy="261.0" r="16.2" fill="#a9cbdf"/>
+<circle cx="395.0" cy="261.0" r="16.1" fill="#a9cbdf"/>
 <circle cx="478.3" cy="261.0" r="4.4" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="299.0" y2="299.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="304.0" fill="#f2f3ee" font-size="15" font-weight="700">The app tells how things are</text>
@@ -44,12 +44,12 @@
 <text x="18.0" y="342.0" fill="#f2f3ee" font-size="15" >Files</text>
 <text x="882.0" y="342.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
 <circle cx="395.0" cy="337.0" r="10.6" fill="#a9cbdf"/>
-<circle cx="478.3" cy="337.0" r="12.8" fill="#a9cbdf"/>
+<circle cx="478.3" cy="337.0" r="12.7" fill="#a9cbdf"/>
 <circle cx="561.7" cy="337.0" r="5.8" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="375.0" y2="375.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="380.0" fill="#f2f3ee" font-size="15" >Notifications of the phone</text>
 <text x="882.0" y="380.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
-<circle cx="395.0" cy="375.0" r="8.9" fill="#a9cbdf"/>
+<circle cx="395.0" cy="375.0" r="8.8" fill="#a9cbdf"/>
 <line x1="270" x2="770" y1="413.0" y2="413.0" stroke="#a3a8ad" stroke-opacity=".3"/>
 <text x="18.0" y="418.0" fill="#f2f3ee" font-size="15" >The first release</text>
 <text x="882.0" y="418.0" fill="#a3a8ad" font-size="13" text-anchor="end">built</text>
