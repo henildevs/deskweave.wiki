@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 109,085, Changes: 151, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 109,085, Changes: 152, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 
