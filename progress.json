@@ -15977,11 +15977,104 @@
   "asked": true
  },
  "177": {
-  "systems": {},
+  "systems": {
+   "Mac": {
+    "rows": {
+     "Size, app": [
+      5955696,
+      6553600,
+      "bytes"
+     ],
+     "Memory, app": [
+      16476,
+      18432,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "app": 230,
+     "service": 785
+    },
+    "log": "https://github.com/henildevs/deskweave/actions/runs/51931748060/job/160562237704"
+   },
+   "Linux": {
+    "rows": {
+     "Size, app": [
+      9602232,
+      9961472,
+      "bytes"
+     ],
+     "Memory, app": [
+      14511,
+      16384,
+      "KiB"
+     ],
+     "App: processor time to start": [
+      40,
+      200,
+      "ms"
+     ],
+     "App: processor time in 10 s, at rest": [
+      0,
+      20,
+      "ms"
+     ],
+     "App: wakeups over 10 s, at rest": [
+      0,
+      5,
+      ""
+     ],
+     "App: processor time in 10 s, sending files": [
+      50,
+      200,
+      "ms"
+     ]
+    },
+    "tests": {
+     "app": 240
+    },
+    "log": ""
+   },
+   "Windows": {
+    "rows": {
+     "Size, app": [
+      5945856,
+      6291456,
+      "bytes"
+     ],
+     "App: time until it shows": [
+      40,
+      250,
+      "ms"
+     ],
+     "App: processor time in 30 s, at rest": [
+      0,
+      35,
+      "ms"
+     ],
+     "Memory, app": [
+      25020,
+      27648,
+      "KiB"
+     ],
+     "Own memory, app": [
+      6904,
+      7680,
+      "KiB"
+     ]
+    },
+    "tests": {
+     "app": 232,
+     "service": 829
+    },
+    "log": ""
+   }
+  },
   "number": 177,
   "id": "21a",
   "merged": "2026-12-26T10:13:32Z",
   "hours": 1.7,
-  "lines": 113673
+  "lines": 113673,
+  "asked": true
  }
 }
