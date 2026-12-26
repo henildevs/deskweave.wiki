@@ -186,6 +186,8 @@ flowchart TB
     class M done
 ```
 
+Pull requests try GNOME 46, sway 1.9 and the newest KDE. Before each release, also the newest GNOME and sway, and a Mac that locks.
+
 The checks run side by side. One that already passed with exactly the same files is not repeated, also not
 after the merge. The full run repeats everything and adds Apple silicon. It is started by hand, and a release
 is only built from a commit that passed it. The limits are on

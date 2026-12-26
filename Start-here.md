@@ -23,6 +23,8 @@ Both show the same code? Say yes on both. If not, say no: then something else an
 Nothing is shared until you turn it on. Each device has its own switches, and each computer decides for itself.
 
 To use one mouse on both, turn on "Mouse and keyboard" here, and "Its mouse and keyboard" on the other computer.
+Weave asks where the other computer stands: left, right, above or below. With GNOME and KDE your desktop then asks, too. On GNOME, turn on the switch there and press "Share".
+
 Then push the pointer over the edge. **To bring it back at once, press the right Alt key twice, quickly.**
 
 Is somebody else's mouse on your computer? Push your own mouse to the edge that leads to the other computer, and it is yours again. On Windows, a Mac and Linux with X11, moving your mouse is enough.
@@ -64,6 +66,13 @@ Many phones put apps to sleep. Change this for KDE Connect:
 - A Mac also has to allow "Accessibility" for Weave: System Settings, "Privacy & Security".
 - On Windows the pointer stays, on purpose, while the computer is locked, while it asks "Do you want to allow", or while a program opened as
   administrator is in front. The app says why.
+
+</details>
+
+<details><summary><b>GNOME shows an orange sign for sharing</b></summary><br>
+
+Your computer is ready to be controlled by a computer that you allowed. The menu of the icon says by which one, and whether it does so right now. A minute after the
+last one has gone, the sign goes, too. With GNOME 48 to 50 that takes ten minutes.
 
 </details>
 
