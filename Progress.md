@@ -6,7 +6,7 @@
 
 ## Are we on the road?
 
-**13 of 27 milestones are built.** Now: The app tells how things are, 1 of 6 parts and Windows, 14 of 17 parts. [The whole road](Roadmap)
+**14 of 28 milestones are built.** Now: The app tells how things are, 1 of 6 parts and Windows, 14 of 17 parts. [The whole road](Roadmap)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-road-dark.svg"><img alt="Work on each milestone, day by day" src="images/progress-road-light.svg" width="100%"></picture>
 
@@ -29,7 +29,7 @@
 
 ## Growing too fast?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 113,673, Changes: 159, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/progress-grows-dark.svg"><img alt="Lines of code: 115,087, Changes: 160, Time to merge: 1.4 h" src="images/progress-grows-light.svg" width="100%"></picture>
 
 <details><summary><b>Every measurement</b></summary>
 

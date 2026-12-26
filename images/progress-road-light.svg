@@ -56,6 +56,7 @@
 <circle cx="478.3" cy="413.0" r="6.7" fill="#4f7f9c"/>
 <circle cx="561.7" cy="413.0" r="3.0" fill="#4f7f9c"/>
 <circle cx="645.0" cy="413.0" r="5.5" fill="#4f7f9c"/>
+<circle cx="728.3" cy="413.0" r="4.0" fill="#4f7f9c"/>
 <line x1="270" x2="770" y1="451.0" y2="451.0" stroke="#5f656a" stroke-opacity=".3"/>
 <text x="18.0" y="456.0" fill="#1b1f22" font-size="15" font-weight="700">Windows</text>
 <text x="882.0" y="456.0" fill="#1b1f22" font-size="13" text-anchor="end">14 of 17 parts</text>
