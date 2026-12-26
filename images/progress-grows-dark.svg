@@ -9,7 +9,7 @@
 <text x="414.0" y="32.0" fill="#a3a8ad" font-size="13" >Changes</text>
 <text x="414.0" y="89.0" fill="#f2f3ee" font-size="21" font-weight="700">139</text>
 <text x="414.0" y="110.0" fill="#a3a8ad" font-size="12.5" >since the start</text>
-<text x="414.0" y="127.0" fill="#a3a8ad" font-size="12.5" >+22 % since 24 Dec</text>
+<text x="414.0" y="127.0" fill="#a3a8ad" font-size="12.5" >+8 % since 25 Dec</text>
 <path d="M548 102.0H552V100.5H556V99.1H560V97.6H564V96.1H568V94.6H572V93.2H576V91.7H580V90.2H584V88.7H588V87.3H592V85.8H596V84.3H600V82.8H604V81.4H608V79.9H612V78.4H616V76.9H620V75.5H624V74.0" fill="none" stroke="#a9cbdf" stroke-width="2"/><circle cx="624" cy="74.0" r="3.5" fill="#a9cbdf"/>
 <text x="658.0" y="32.0" fill="#a3a8ad" font-size="13" >Time to merge</text>
 <text x="658.0" y="89.0" fill="#f2f3ee" font-size="21" font-weight="700">1.4 h</text>
